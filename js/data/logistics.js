@@ -6,232 +6,240 @@
     "section": "logistics",
     "icon": "scrap",
     "title": "Scrap to Frontline",
-    "seoTitle": "Foxhole Logistics: Scrap Gathering to Frontline Supply",
-    "metaDescription": "Foxhole logistics guide: gathering scrap and salvage, refining it, and moving the result to the front line.",
-    "tagline": "Where every supply chain begins.",
-    "summary": "The whole war starts with scrap. Players harvest salvage, it becomes basic materials, materials become gear, and gear reaches the front. This page walks the chain from the very first node.",
-    "teaches": [
-      "Where scrap comes from",
-      "Why raw resources matter",
-      "The full gather-to-front path",
-      "How to avoid breaking the chain"
-    ],
+    "seoTitle": "Foxhole Soldier Supplies Calculator and Truck Checklist",
+    "metaDescription": "Plan a Soldier Supplies delivery in Foxhole. Calculate Salvage, Basic Materials, Medical orders and truck loads for each leg, then print a driver checklist.",
+    "tagline": "Calculate production and truck loads for a Soldier Supplies delivery.",
+    "summary": "Enter the shortage in shirts. If the base asks for crates, multiply by 10 first. Count ready crates at dispatch and loose Basic Materials (Bmats) at the Factory separately.",
+    "delivery": true,
     "sections": [
       {
-        "heading": "What scrap is",
+        "heading": "From the request to the truck",
         "body": [
-          "Scrap, or salvage, is the raw resource gathered from salvage fields and resource nodes scattered across the map. It is the seed material for almost everything the war consumes.",
-          "Gathering scrap is unglamorous, low-risk work that absolutely anyone can do, including brand-new players."
-        ]
-      },
-      {
-        "heading": "Why the first node matters",
-        "body": [
-          "If nobody gathers, nothing downstream exists — no materials, no crates, no shirts at the front. Scrap gathering is the foundation the rest of the chain stands on.",
-          "Backline regions usually have safe salvage fields, making this a perfect first job."
-        ]
-      },
-      {
-        "heading": "The gather-to-front path",
-        "body": [
-          "The chain is a clear sequence. Learn it once and the rest of logistics makes sense.",
+          "Plan for the R-1 Hauler or Dunne Transport. Each has 15 slots. Deduct any occupied slots first. Salvage and loose Basic Materials (Bmats) each stack to 100 per slot. Every finished crate occupies a whole slot.",
+          "Suppose a base requests 157 shirts. This example assumes two crates are ready and 120 Bmats are set aside.",
           {
             "list": [
-              "Harvest scrap and components at salvage fields",
-              "Deliver scrap to a refinery to produce basic materials",
-              "Use materials at a factory to produce crates of gear",
-              "Load crates onto a truck or into containers",
-              "Drive to a frontline base and submit the supplies"
+              "Round 157 shirts up to 16 crates. That sends 160 shirts, three over the request. If you already have two crates, make 14.",
+              "At 80 Bmats per crate, 14 crates cost 1,120 Bmats. Subtract the 120 loose Bmats already at the Factory. You need 1,000 more.",
+              "The Refinery uses two Salvage per Bmat. Gather 2,000 Salvage. With 15 free slots, haul 1,500 and then 500. The 1,000 Bmats fit in one load.",
+              "Produce the 14 new crates in four Medical orders of 4, 4, 4 and 2. Send 15 crates on one run and the final crate on another. If a second driver can take it, agree on the handoff before leaving."
             ]
           }
         ]
       },
       {
-        "heading": "Common mistakes",
+        "heading": "Where to collect each load",
         "body": [
-          "Gathering huge piles of scrap and leaving them in the backline. Scrap that never moves forward does nothing.",
-          "Skipping the delivery step because the front looks dangerous. Hand off to another driver rather than abandoning the run."
+          "Mine Salvage at a Salvage Field with a Hammer. At the Refinery choose the Basic Materials recipe. Use Personal output if you intend to collect the materials yourself. Retrieve them loose and bring them to the Factory.",
+          "In the standard Factory, open Medical and select Soldier Supplies. Each click adds one crate, up to four per order. Start the order with the materials available. A player can have only one order in a category at this Factory. Collect the completed crates before placing another Medical order.",
+          "The sheet gives minimum loads and orders independently. If the truck has fewer than four free slots, make sure you have room elsewhere to collect and stage an order, or queue smaller batches. For large jobs, collect materials as you go so the Refinery output has room."
         ]
       },
       {
-        "heading": "When to gather and when not to",
+        "heading": "Close the request",
         "body": [
-          "Gather when backline stockpiles or refineries are low and the front is quiet. Switch to delivery or defence when the front is collapsing and bases are empty.",
-          "Read the war: the chain needs whichever node is currently starved."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Continue with the Refinery and Factory Loop, then Public Stockpiles to see where deliveries land."
+          "At the agreed base, open its menu from the driver’s seat. Right-click the crate and use Submit to Stockpile. Select only the crates for this stop. Check the recent entries in the stockpile actions log before calling the delivery complete.",
+          "If the request changes, enter the remaining shortage and count only the crates still available. For example, after the first 15 crates above, a seven-shirt shortage takes one more full crate. A fresh request for zero needs no run."
         ]
       }
     ],
-    "mistake": "Stockpiling raw scrap as if it were the goal. Scrap is worthless until it is refined, produced, and delivered.",
-    "tip": "If you only learn one logistics job, learn this one. A single completed scrap-to-front run is real, visible war effort.",
+    "tip": "Carrying one slot of other cargo? With 14 free slots, split the example’s 16 crates into 14 and two. The final leg still takes two runs, but the second truck has less spare room.",
+    "scope": "Foxhole 1.68 · Standard Factory and loose material loads. The example assumes all finished crates are gathered at one dispatch point.",
+    "lastUpdated": "2026-12-17",
+    "references": [
+      {
+        "label": "Update 68 release notes from Siege Camp",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Soldier Supplies · respawning, production and storage",
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies"
+      },
+      {
+        "label": "Salvage · harvesting, conversion and stack size",
+        "url": "https://foxhole.wiki.gg/wiki/Salvage"
+      },
+      {
+        "label": "Basic Materials · conversion, recipes and slot size",
+        "url": "https://foxhole.wiki.gg/wiki/Basic_Materials"
+      },
+      {
+        "label": "Refinery · output options, capacity and collection",
+        "url": "https://foxhole.wiki.gg/wiki/Refinery"
+      },
+      {
+        "label": "Factory · Medical recipes, order limits and collection",
+        "url": "https://foxhole.wiki.gg/wiki/Factory"
+      },
+      {
+        "label": "Crate · one per inventory slot",
+        "url": "https://foxhole.wiki.gg/wiki/Crate"
+      },
+      {
+        "label": "R-1 Hauler · cargo capacity",
+        "url": "https://foxhole.wiki.gg/wiki/R-1_Hauler"
+      },
+      {
+        "label": "Dunne Transport · cargo capacity",
+        "url": "https://foxhole.wiki.gg/wiki/Dunne_Transport"
+      },
+      {
+        "label": "Stockpile · selection, submissions and logs",
+        "url": "https://foxhole.wiki.gg/wiki/Stockpile"
+      },
+      {
+        "label": "Base · inventory, stockpile and access from a truck",
+        "url": "https://foxhole.wiki.gg/wiki/Base"
+      }
+    ],
     "related": [
       "logistics/refinery-factory-loop",
-      "logistics/public-stockpiles",
-      "guides/logistics-quickstart",
-      "vehicles/logistics-trucks"
-    ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Resource node types and yields are adjusted between updates; the chain structure is stable."
+      "logistics/public-stockpiles"
+    ]
   },
   {
     "slug": "refinery-factory-loop",
     "section": "logistics",
     "icon": "factory",
     "title": "Refinery and Factory Loop",
-    "seoTitle": "Foxhole Refinery and Factory Guide",
-    "metaDescription": "How Foxhole refineries and factories work: turning scrap into materials and materials into crates of usable gear.",
-    "tagline": "Turning raw materials into war.",
-    "summary": "Refineries convert raw resources into materials; factories convert materials into crated equipment. This middle of the supply chain is where logistics labour becomes usable gear.",
-    "teaches": [
-      "What refineries do",
-      "What factories do",
-      "The basic vs refined material split",
-      "How to keep the loop efficient"
-    ],
+    "seoTitle": "Foxhole Refinery and Factory Guide for Medical Orders",
+    "metaDescription": "Find missing Bmats, recover personal Refinery output and split an oversized Foxhole Medical order into batches you can collect.",
+    "tagline": "Find missing Bmats and keep Medical orders moving.",
+    "summary": "If a Factory order will not start, check three things first. Do you have the right loose material, is the order small enough, and is your previous Medical order still open?",
     "sections": [
       {
-        "heading": "What the loop is",
+        "heading": "Find the output you made",
         "body": [
-          "The refinery-factory loop is the processing stage of logistics. Raw scrap and components go in; basic materials, refined materials, and crates of gear come out.",
-          "It sits between gathering and delivery, and it is where most of a faction's equipment is actually born."
+          "At the Refinery, follow the recipe arrow from input to output. Two Salvage produce one Basic Material. Components feed a different recipe for Refined Materials. Use the Basic Materials icon for a shirts order.",
+          "If you chose Personal, select the output icon to retrieve loose materials into available inventory space. Public production goes to the Refinery stockpile. A driver looking only in public storage can miss a finished personal order.",
+          "Check the order location as well. Hover over the Refinery icon on the map to see the status of your work there. At the building, inspect the remaining input and output before gathering more."
         ]
       },
       {
-        "heading": "Refineries",
+        "heading": "Fit the order to the materials",
         "body": [
-          "Refineries take raw resources and produce materials. Basic materials cover common needs like construction and simple gear; refined materials feed more advanced production.",
-          "Refining takes time, so feeding refineries early keeps the rest of the chain from stalling."
+          "Suppose a base asks for 41 shirts and you have 350 loose Bmats. The standard Factory produces Soldier Supplies in crates of 10, so five crates cover the request. Five cost 400 Bmats.",
+          "Start four crates for 320 Bmats. You have 30 left. To pay 80 Bmats for the fifth crate, refine 100 Salvage into the missing 50 Bmats. If you already have one full crate of Soldier Supplies to send, skip that extra production.",
+          "The example leaves nine surplus shirts if you send all five crates. Check that the destination wants the extra supply when another driver is also filling the same request."
         ]
       },
       {
-        "heading": "Factories",
+        "heading": "Clear a blocked Medical order",
         "body": [
-          "Factories consume materials to produce crates of equipment: weapons, ammo, uniforms, medical supplies, and more. A crate is the unit you actually haul to the front.",
-          "Producing the right mix matters — a stack of crates the front does not need is wasted material."
-        ]
-      },
-      {
-        "heading": "Basic vs refined materials",
-        "body": [
-          "Basic materials are the workhorse resource for everyday gear and construction. Refined materials are scarcer and feed higher-tier equipment and facilities.",
-          "Spend refined materials deliberately; they represent far more upstream work than basic ones."
-        ]
-      },
-      {
-        "heading": "Common mistakes",
-        "body": [
-          "Producing only what is fun to make. The front needs shirts, ammo, and bandages far more than niche equipment.",
-          "Letting a refinery sit empty while scrap piles up beside it. Keep the inputs flowing."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Feed the loop with Scrap to Frontline, then move output through Shipping and Containers and into Public Stockpiles. Facilities extend this into advanced production."
+          "At the Factory, put the required materials in your inventory or the Factory inventory. In Medical, select Soldier Supplies and check the cost on screen before starting. A standard Factory order holds at most four crates.",
+          "You can place only one order per category at that Factory. The category processes orders one at a time. Check the queue if the order has been accepted but production has not begun.",
+          "Use the completed order’s green checkmark to collect the crates with enough free space. If you ordered Personal output, collect it yourself. Once you have the first four crates, place the last order."
         ]
       }
     ],
-    "mistake": "Burning refined materials on vanity equipment while frontline bases sit short of basic shirts and ammo.",
-    "tip": "Check what frontline bases are missing before you queue production. Make what the war needs, not what is interesting.",
+    "tip": "A four-crate order needs four clear slots at pickup. If the truck is carrying other cargo, count the empty slots before choosing a batch size.",
+    "scope": "Foxhole 1.68 · Basic Materials and Soldier Supplies at a standard Factory. The worked order uses hypothetical stock and demand.",
+    "lastUpdated": "2026-12-17",
+    "references": [
+      {
+        "label": "Update 68 release notes from Siege Camp",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Refinery · output options, capacity and collection",
+        "url": "https://foxhole.wiki.gg/wiki/Refinery"
+      },
+      {
+        "label": "Factory · Medical recipes, order limits and collection",
+        "url": "https://foxhole.wiki.gg/wiki/Factory"
+      },
+      {
+        "label": "Soldier Supplies · respawning, production and storage",
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies"
+      },
+      {
+        "label": "Basic Materials · conversion, recipes and slot size",
+        "url": "https://foxhole.wiki.gg/wiki/Basic_Materials"
+      },
+      {
+        "label": "Crate · one per inventory slot",
+        "url": "https://foxhole.wiki.gg/wiki/Crate"
+      }
+    ],
     "related": [
       "logistics/scrap-to-frontline",
-      "logistics/shipping",
-      "logistics/public-stockpiles",
-      "facilities/production-chains"
-    ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Production recipes and material costs change between updates; confirm current crate costs in patch notes."
+      "logistics/public-stockpiles"
+    ]
   },
   {
     "slug": "public-stockpiles",
     "section": "logistics",
     "icon": "crate",
     "title": "Public Stockpiles",
-    "seoTitle": "Foxhole Public Stockpiles Guide",
-    "metaDescription": "How Foxhole public stockpiles work: shared reserves at bases, submitting supplies, and using them without draining the war.",
-    "tagline": "Shared reserves that strangers fight from.",
-    "summary": "Public stockpiles are the shared supply pools held in bases. They let players who never met equip each other. Filling them is generous; draining them carelessly is how regions fall.",
-    "teaches": [
-      "What public stockpiles are",
-      "How submitting supplies works",
-      "Fair-use etiquette",
-      "How stockpile health predicts a region's fate"
-    ],
+    "seoTitle": "Foxhole Public Stockpiles and Base Delivery Guide",
+    "metaDescription": "Choose public depot storage or a frontline base in Foxhole. Split mixed cargo safely, check the actions log and confirm what a delivery supplied.",
+    "tagline": "Decide whether to store crates or supply a base.",
+    "summary": "For a base that needs shirts now, submit Soldier Supplies there. For another driver to collect sealed crates later, use the agreed Storage Depot stockpile. These two stops leave different things available.",
     "sections": [
       {
-        "heading": "What public stockpiles are",
+        "heading": "Identify the destination",
         "body": [
-          "A public stockpile is the supply reserve inside a base that any friendly player can draw from. It holds uniforms, weapons, ammo, medical supplies, materials, and more.",
-          "It is the mechanism that lets a soldier spawn fully equipped without knowing who manufactured the gear."
+          "A Storage Depot keeps item crates intact. Its default storage is public. Check the selected stockpile before transferring anything, especially if you can also access a Reserve Stockpile.",
+          "A base accepts ordinary Soldier Supplies crates into its stockpile as individual supplies. The base uses them for respawns. Leaving crates in the inventory skips the stockpile submission step.",
+          "Ask where the next person needs to find the goods. If a driver is waiting at the depot, submitting the whole cargo to a base defeats the handoff."
         ]
       },
       {
-        "heading": "Why they matter",
+        "heading": "Split a mixed truck safely",
         "body": [
-          "Public stockpiles are the difference between a base that can sustain a fight and one that collapses. A frontline base with a healthy stockpile absorbs losses; an empty one cannot.",
-          "Submitting supplies into them is one of the most direct ways to strengthen a region."
-        ]
-      },
-      {
-        "heading": "Submitting supplies",
-        "body": [
-          "When you deliver crates to a base, you submit them into its stockpile so others can use them. Always confirm the supplies registered before you leave.",
-          "Submitting to the right base — a struggling frontline one, not a comfortable backline one — multiplies the impact."
-        ]
-      },
-      {
-        "heading": "Fair-use etiquette",
-        "body": [
-          "Public stockpiles belong to the war effort, not to individuals.",
+          "Imagine a truck with eight crates of shirts. Three are for a base and five are promised to a second driver at the public depot.",
           {
             "list": [
-              "Take what your current job needs, not a personal reserve",
-              "Do not strip a frontline base to stock a private base",
-              "Do not pull vehicles you cannot crew, protect, or return",
-              "If you over-pull, put the surplus back"
+              "Open the base menu from the driver’s seat. Right-click the Soldier Supplies crate and choose Submit to Stockpile. Select three crates.",
+              "Check the stockpile actions log and the five crates left aboard. The three accepted crates supply 30 shirts. Respawns can change the visible stock while you unload.",
+              "At the agreed Storage Depot, select the public stockpile and submit the remaining five crates. Tell the next driver which depot and how many crates to collect."
             ]
-          }
+          },
+          "Use Submit All to Stockpile only when every eligible item aboard belongs at this stop. In this example it could send all eight crates to the first base and leave none for the handoff."
         ]
       },
       {
-        "heading": "Reading stockpile health",
+        "heading": "When the count looks wrong",
         "body": [
-          "Stockpile levels are a forecast. A frontline region with empty bases is about to be in trouble regardless of how the shooting looks right now.",
-          "Logistics players watch stockpiles the way generals watch the map."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This connects to How to Not Waste Supplies, the Logistics Quickstart, and Trains for moving bulk supply into stockpiles."
+          "Check the building and selected stockpile. Look at the icon and unit before comparing counts. Five crates in depot storage represent 50 shirts once submitted to a base.",
+          "Read the recent actions for that stockpile. Compare what left your truck with what the destination accepted. If the two disagree, report only the amount you can verify.",
+          "If the team needs a Reserve Stockpile, agree on it before unloading. A crate placed in public storage loses its eligibility for a Reserve Stockpile. Check the crate’s reservable label before relying on private storage."
         ]
       }
     ],
-    "mistake": "Emptying a public stockpile to outfit a private base or garage. That is taking the war's shared reserves for personal use.",
-    "tip": "When a delivery run finishes, glance at the base stockpile. If it is thin on shirts or ammo, that is your next run.",
+    "tip": "In a handoff message, include the building, selected stockpile, item and unit. “Five crates of Soldier Supplies in the public depot” is clearer than “five shirts.”",
+    "scope": "Foxhole 1.68 · Ordinary Soldier Supplies crates at a friendly base or Storage Depot. The two-stop run is an example.",
+    "lastUpdated": "2026-12-17",
+    "references": [
+      {
+        "label": "Update 68 release notes from Siege Camp",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Storage Depot · public storage and crate handling",
+        "url": "https://foxhole.wiki.gg/wiki/Storage_Depot"
+      },
+      {
+        "label": "Stockpile · selection, submissions and logs",
+        "url": "https://foxhole.wiki.gg/wiki/Stockpile"
+      },
+      {
+        "label": "Base · inventory, stockpile and access from a truck",
+        "url": "https://foxhole.wiki.gg/wiki/Base"
+      },
+      {
+        "label": "Soldier Supplies · respawning, production and storage",
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies"
+      },
+      {
+        "label": "Reserve Stockpile · access and reservation rules",
+        "url": "https://foxhole.wiki.gg/wiki/Reserve_Stockpile"
+      }
+    ],
     "related": [
-      "guides/how-to-not-waste-supplies",
-      "guides/logistics-quickstart",
-      "logistics/trains",
-      "building/field-bases"
-    ],
-    "sources": [
-      "official-wiki",
-      "subreddit",
-      "discord"
-    ],
-    "updateNotes": "Stockpile capacity and submission rules are periodically adjusted; the etiquette is constant."
+      "logistics/scrap-to-frontline",
+      "logistics/refinery-factory-loop"
+    ]
   },
   {
     "slug": "shipping",

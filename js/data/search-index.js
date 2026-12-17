@@ -134,7 +134,7 @@
     "eyebrow": "Logistics",
     "sectionKey": "logistics",
     "kind": "detail",
-    "desc": "Where every supply chain begins."
+    "desc": "Calculate production and truck loads for a Soldier Supplies delivery."
   },
   {
     "id": "logistics/refinery-factory-loop",
@@ -143,7 +143,7 @@
     "eyebrow": "Logistics",
     "sectionKey": "logistics",
     "kind": "detail",
-    "desc": "Turning raw materials into war."
+    "desc": "Find missing Bmats and keep Medical orders moving."
   },
   {
     "id": "logistics/public-stockpiles",
@@ -152,7 +152,7 @@
     "eyebrow": "Logistics",
     "sectionKey": "logistics",
     "kind": "detail",
-    "desc": "Shared reserves that strangers fight from."
+    "desc": "Decide whether to store crates or supply a base."
   },
   {
     "id": "logistics/shipping",

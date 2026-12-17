@@ -138,6 +138,8 @@ global.setTimeout = (fn) => fn();
 DATA_CHUNKS.forEach((chunk) => require(`./js/data/${chunk}.js`));
 require('./js/data.js');
 const D = window.WikiData;
+const DELIVERY_ROUTE = '/logistics/scrap-to-frontline';
+window.dispatchSheet = readPartial('delivery');
 
 function buildSearchIndex() {
   const index = [];
@@ -318,7 +320,7 @@ function pageHtml(route, rendered) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  ${['/404', '/about', '/privacy-policy', '/contact'].includes(route) ? '' : '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428" crossorigin="anonymous"></script>'}
+  ${route === DELIVERY_ROUTE ? '<link rel="stylesheet" href="/css/delivery.css" /><script defer src="/js/delivery.js"></script>' : ['/404', '/about', '/privacy-policy', '/contact'].includes(route) ? '' : '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428" crossorigin="anonymous"></script>'}
   <style>
     svg{display:block;max-width:100%;flex:none}
     .brand-mark,.brand-mark svg{width:34px;height:34px}
@@ -389,7 +391,11 @@ routeList().forEach(writeRoute);
 const allRoutes = routeList();
 const urls = allRoutes
   .filter((route) => route !== '/404')
-  .map((route) => `  <url><loc>${BASE_URL}${route === '/' ? '/' : route + '/'}</loc></url>`)
+  .map((route) => {
+    const article = D.logistics.find((page) => page.route === route);
+    const updated = article?.lastUpdated ? `<lastmod>${article.lastUpdated}</lastmod>` : '';
+    return `  <url><loc>${BASE_URL}${route === '/' ? '/' : route + '/'}</loc>${updated}</url>`;
+  })
   .join('\n');
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
 

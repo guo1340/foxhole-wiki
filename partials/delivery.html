@@ -1,0 +1,54 @@
+<section class="dispatch" id="delivery" aria-labelledby="delivery-title">
+  <div class="dispatch-head">
+    <span>Logistics / 1.68</span>
+    <h2 id="delivery-title">Soldier Supplies dispatch sheet</h2>
+  </div>
+  <form id="delivery-form" novalidate hidden autocomplete="off">
+    <div class="dispatch-fields">
+      <label>Shirts requested<input name="shirts" inputmode="numeric" value="157" required aria-describedby="delivery-error"></label>
+      <label>Crates ready to send<input name="crates" inputmode="numeric" value="2" required aria-describedby="delivery-error"></label>
+      <label>Loose Bmats at Factory<input name="bmats" inputmode="numeric" value="120" required aria-describedby="delivery-error"></label>
+      <label>Free slots per leg<input name="slots" inputmode="numeric" value="15" required aria-describedby="delivery-error"></label>
+    </div>
+    <p class="dispatch-hint">Count only supplies available for this job. Use the same 1–15 free truck slots on every leg. Editing a quantity clears your checkmarks.</p>
+    <div class="dispatch-actions">
+      <button type="submit">Check plan</button>
+      <button type="reset">Reset example</button>
+      <button id="delivery-print" type="button">Print sheet</button>
+    </div>
+    <p id="delivery-error" role="alert" hidden></p>
+  </form>
+  <noscript><p>Sample order below. Recalculate using the worked example after the checklist. You can tick the boxes and print from your browser.</p></noscript>
+  <div id="delivery-result" role="status" aria-atomic="true">
+    <p id="delivery-note">157 shirts requested · 2 crates ready · 120 Bmats on site · 15 free slots</p>
+    <dl class="dispatch-pick">
+      <div><dt>Crates to send</dt><dd data-result="send">16</dd></div>
+      <div><dt>Extra shirts</dt><dd data-result="extra">3</dd></div>
+      <div><dt>Crates to make</dt><dd data-result="make">14</dd></div>
+      <div><dt>Min. orders</dt><dd data-result="orders">4</dd></div>
+    </dl>
+    <p class="dispatch-cost">Total Factory cost <strong data-result="cost">1,120</strong> Bmats</p>
+    <dl class="dispatch-materials">
+      <div><dt>Salvage to gather</dt><dd data-result="salvage">2,000</dd></div>
+      <div><dt>Bmats to refine</dt><dd data-result="refine">1,000</dd></div>
+    </dl>
+    <h3>Minimum loaded runs by leg</h3>
+    <dl class="dispatch-runs">
+      <div><dt>Field → Refinery</dt><dd data-result="rawLoads">2</dd></div>
+      <div><dt>Refinery → Factory</dt><dd data-result="materialLoads">1</dd></div>
+      <div><dt>Dispatch → Base</dt><dd data-result="deliveryLoads">2</dd></div>
+    </dl>
+    <p id="delivery-summary">Refine the shortfall, then collect each Medical order before starting the next.</p>
+  </div>
+  <fieldset id="delivery-steps">
+    <legend>Driver checklist</legend>
+    <label><input type="checkbox">Confirm the base, current shortage and other inbound deliveries.</label>
+    <label><input type="checkbox">Set aside the ready crates. Check truck slots and route.</label>
+    <label><input type="checkbox">Gather any Salvage needed. Select Basic Materials at the Refinery.</label>
+    <label><input type="checkbox">Bring loose Bmats to the Factory. Collect any new shirts in crates.</label>
+    <label><input type="checkbox">Count the crates on each run. Recheck the destination before unloading.</label>
+    <label><input type="checkbox">Submit the intended crates, check the stockpile log and report what arrived.</label>
+  </fieldset>
+  <p class="dispatch-hint">Counts assume room to stage cargo, full loads when possible and an ordinary Factory. Skip zero legs. Empty returns, fuel, delays and losses are excluded.</p>
+  <div class="dispatch-paper">Destination ____________________ &nbsp; Crates accepted __________ &nbsp; Time __________</div>
+</section>

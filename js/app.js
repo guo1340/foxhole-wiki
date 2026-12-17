@@ -163,6 +163,7 @@
     };
     if (opts.schemaType === "Article") {
       ld.headline = opts.title;
+      if (opts.modified) ld.dateModified = opts.modified;
       ld.publisher = { "@type": "Organization", "name": D.site.name };
     }
     var s = document.getElementById("jsonld");
@@ -206,6 +207,8 @@
   /* ---------------- Detail / static page ---------------- */
   function renderDetailLike(entry) {
     var pg = entry.page;
+    // The pre-rendered dispatch sheet contains the working paper checklist.
+    if (pg.delivery && window.__GW_STATIC__ && document.getElementById("delivery")) return;
     var secMeta = sectionMeta(entry.sectionKey);
     var main = document.getElementById("main");
     var trail = [{ label: "Manual", route: "/" }];
@@ -214,16 +217,17 @@
 
     var html = breadcrumb(trail);
     html += '<div class="page-command">';
-    html += '<div class="hero-icon">' + icon(pg.icon, "") + '</div>';
+    if (!pg.delivery) html += '<div class="hero-icon">' + icon(pg.icon, "") + '</div>';
     html += '<span class="page-eyebrow">' + esc(entry.eyebrow) + '</span>';
     html += '<h1 class="page-title">' + esc(pg.title) + '</h1>';
-    if (pg.tagline) html += '<p class="page-tagline">' + esc(pg.tagline) + '</p>';
+    if (pg.tagline && !pg.delivery) html += '<p class="page-tagline">' + esc(pg.tagline) + '</p>';
     html += '<p class="page-summary">' + esc(pg.summary) + '</p>';
     html += '</div>';
     if (pg.route === "/contact") {
       html += '<p><a class="btn btn-primary" href="mailto:contact@gamewikihub.com?subject=Foxhole%20wiki">contact@gamewikihub.com</a></p>';
     }
-    html += mediaPanel(entry.sectionKey, pg.title);
+    if (pg.delivery) html += window.dispatchSheet || "";
+    else if (!pg.references) html += mediaPanel(entry.sectionKey, pg.title);
 
     if (pg.teaches && pg.teaches.length) {
       html += '<div class="teaches"><h2>What this page teaches</h2><ul>' +
@@ -247,6 +251,14 @@
         '<p>' + esc(pg.tip) + '</p></div>';
     }
 
+    if (pg.references) {
+      html += '<section class="section-block"><h2>Sources and scope</h2><p>' + esc(pg.scope) +
+        ' Updated <time datetime="' + esc(pg.lastUpdated) + '">' + esc(pg.lastUpdated) +
+        '</time>.</p><ul>' + pg.references.map(function (s) {
+          return '<li><a href="' + esc(s.url) + '">' + esc(s.label) + '</a></li>';
+        }).join("") + '</ul><a href="/contact/">Report a correction</a></section>';
+    }
+
     // Related
     if (pg.related && pg.related.length) {
       var rel = pg.related.map(resolveRef).filter(Boolean);
@@ -267,7 +279,7 @@
     setMeta({
       title: pg.seoTitle || (pg.title + " — " + D.site.name),
       description: pg.metaDescription || pg.summary,
-      route: pg.route, schemaType: "Article"
+      route: pg.route, schemaType: "Article", modified: pg.lastUpdated
     });
   }
 
@@ -278,6 +290,7 @@
     // On-page contents
     if (pg.sections && pg.sections.length) {
       html += '<div class="side-card"><h4>On this page</h4>';
+      if (pg.delivery) html += '<a class="toc-link" href="#delivery">Dispatch sheet</a><a class="toc-link" href="#delivery-steps">Driver checklist</a>';
       html += pg.sections.map(function (s, i) {
         return '<a class="toc-link" href="#sec-' + i + '">' + esc(s.heading) + '</a>';
       }).join("");
@@ -285,7 +298,7 @@
     }
 
     // Ad slot
-    if (["/contact", "/about", "/privacy-policy"].indexOf(pg.route) === -1) html += adSlot();
+    if (!pg.delivery && ["/contact", "/about", "/privacy-policy"].indexOf(pg.route) === -1) html += adSlot();
 
     // Sources / dossier
     if (pg.sources && pg.sources.length) {

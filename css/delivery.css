@@ -1,0 +1,90 @@
+/* Only the dispatch sheet route loads this stylesheet. */
+.page-command .page-summary { font-size: 1rem; margin: 0; padding: 0; border: 0; background: none; }
+.page-command .page-title { font-size: clamp(1.35rem, 5.9vw, 2rem); margin-bottom: 8px; }
+#delivery, #delivery-steps { scroll-margin-top: calc(var(--topbar-h) + 16px); }
+.dispatch {
+  margin: 20px 0;
+  padding: clamp(12px, 3vw, 22px);
+  border: 1px solid var(--line-strong);
+  background: var(--panel);
+  border-radius: var(--radius);
+}
+.dispatch [hidden] { display: none; }
+.dispatch-head span, .dispatch dt, #delivery-note {
+  font: 500 .78rem/1.45 var(--font-mono);
+  color: var(--paper);
+}
+.dispatch-head span { letter-spacing: .1em; text-transform: uppercase; }
+.dispatch-head h2 { margin: 4px 0 14px; font-size: 1.6rem; }
+.dispatch-fields, .dispatch dl {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 10px;
+}
+.dispatch-fields label { display: flex; flex-direction: column; font-size: .9rem; }
+.dispatch-fields input, .dispatch button {
+  color: var(--text);
+  border-radius: var(--radius);
+  border: 1px solid #748073;
+  background: var(--bg-2);
+  min-height: 44px;
+  padding: 8px 10px;
+  font: 500 1rem var(--font-mono);
+}
+.dispatch-fields input { margin-top: auto; min-width: 0; width: 100%; }
+.dispatch-fields [aria-invalid="true"] { border-color: #ff9a84; }
+.dispatch :focus-visible { outline: 3px solid var(--paper); outline-offset: 2px; }
+.dispatch-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.dispatch button { cursor: pointer; font: 600 .9rem var(--font-body); }
+.dispatch button:hover { border-color: var(--paper); }
+.dispatch button[type="submit"] { color: var(--bg); background: var(--accent); }
+.dispatch button:disabled { opacity: .5; cursor: default; }
+.dispatch p { margin: 12px 0; font-size: .92rem; }
+.dispatch .dispatch-hint { color: var(--muted); font-size: .86rem; }
+.dispatch #delivery-error { color: #ffb9a8; }
+.dispatch dl { margin: 10px 0; gap: 4px; }
+.dispatch dl div { background: var(--panel-2); padding: 9px 10px; }
+.dispatch dd { font: 600 1.5rem var(--font-head); margin: 3px 0 0; }
+.dispatch #delivery-result { border-top: 1px solid var(--line-strong); margin-top: 16px; }
+.dispatch #delivery-result h3 { font-size: 1.12rem; margin: 16px 0 6px; }
+.dispatch .dispatch-pick > div:first-child { box-shadow: inset 3px 0 var(--accent); }
+.dispatch .dispatch-runs { display: block; }
+.dispatch .dispatch-runs div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 5px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.dispatch .dispatch-runs dd { font-size: 1.18rem; }
+.dispatch fieldset { border: 1px solid var(--line-strong); min-width: 0; margin: 16px 0 0; padding: 4px 12px 9px; }
+.dispatch legend { color: var(--paper); font: 600 1.12rem var(--font-head); padding: 0 6px; }
+.dispatch fieldset label { cursor: pointer; display: flex; align-items: flex-start; gap: 10px; padding: 9px 0; font-size: .94rem; }
+.dispatch fieldset input { cursor: pointer; flex: none; accent-color: var(--accent); width: 18px; height: 18px; margin: 3px 0 0; }
+.dispatch fieldset label + label { border-top: 1px solid var(--line); }
+.dispatch-paper { display: none; }
+@media (max-width: 500px) {
+  .dispatch .dispatch-fields { grid-template-columns: minmax(0,1fr); }
+}
+@media print {
+  @page { margin: 14mm; }
+  body, .layout, main.content {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+    background: white !important;
+    color: black !important;
+  }
+  body > :not(.layout), .layout > :not(#main), #main > :not(#delivery),
+  #delivery-form > :not(#delivery-error) { display: none !important; }
+  .dispatch { padding: 0; border: none; margin: 0; break-inside: avoid; }
+  .dispatch, .dispatch * { color: black !important; background: transparent !important; box-shadow: none !important; font-family: sans-serif !important; }
+  .dispatch .dispatch-pick { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .dispatch dl div { border: 1px solid #777; padding: 4px 7px; }
+  .dispatch p, .dispatch fieldset label { font-size: 10pt; }
+  .dispatch fieldset label { padding: 6px 0; }
+  .dispatch fieldset input { margin: 0; width: 14px; height: 14px; }
+  .dispatch-paper { display: block; font-size: 10pt; margin-top: 24px; }
+}
