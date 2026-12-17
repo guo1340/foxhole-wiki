@@ -4,83 +4,97 @@
   {
     "slug": "first-deployment",
     "section": "guides",
+    "lastUpdated": "2026-12-18",
+    "scope": "Foxhole Update 68, World Conquest on PC. Keys assume the default bindings.",
     "icon": "helmet",
     "title": "First Deployment Guide",
-    "seoTitle": "Foxhole Beginner Guide: First Deployment Field Manual",
-    "metaDescription": "Step-by-step Foxhole beginner guide for your first deployment: spawning, loadout, reaching the front, and being useful from minute one.",
-    "tagline": "Your first hour, done right.",
-    "summary": "Your first job is not to be a hero. Your first job is to arrive at the front with a rifle, ammo, a bandage, and enough awareness not to drain shirts from a base by dying every thirty seconds.",
-    "teaches": [
-      "How to choose where to spawn",
-      "A cheap, effective starting loadout",
-      "How to travel to the front",
-      "How to avoid being a resource drain"
-    ],
+    "seoTitle": "Foxhole First Deployment Guide | Rifles, Ammo and Respawns",
+    "metaDescription": "Deploy from the Home Region, load a Loughcaster or Argenti and choose a spawn point. Learn why the base still needs shirts after you arrive.",
+    "tagline": "Pick a deployment point, load your rifle and set a spawn.",
+    "summary": "Leave the shirts in the base. Your first trip from the Home Region uses none. If you die, the base spends one Soldier Supplies item each time you respawn there.",
     "sections": [
       {
-        "heading": "What 'deployment' means",
+        "heading": "Find your squad’s base",
         "body": [
-          "Deployment is simply the act of getting yourself from a spawn point to where you are needed. In Foxhole there is no lobby and no respawn timer to fight your way past — there is a map, a stockpile, and a long walk or drive.",
-          "Treat your first deployment as a logistics problem about one soldier: you. Get equipped, get to the front, and get there without wasting anything."
-        ]
-      },
-      {
-        "heading": "Why it matters",
-        "body": [
-          "Everything you take from a base — a uniform, a rifle, ammo, bandages — was manufactured and delivered by another player. A new player who spawns, sprints into fire, and dies has spent someone's work for nothing.",
-          "Doing deployment well is the first sign of a player veterans will trust with bigger jobs."
-        ]
-      },
-      {
-        "heading": "Step-by-step beginner flow",
-        "body": [
-          "Pick a region that is active but not the hottest frontline on the map. A region one step back from the worst fighting is a forgiving place to learn.",
-          "At a spawn base, take a basic loadout and reserve uniforms.",
+          "After choosing a faction, click DEPLOY to enter its Home Region. Ask your squad for a region and a base name. If you’re playing solo, try an available Town Base near the fighting.",
           {
             "list": [
-              "A rifle and a few magazines of the matching ammo",
-              "At least one bandage, ideally two or three",
-              "A couple of spare uniforms (shirts) so a death does not strand you",
-              "A radio if you have one, for map intel"
+              "Press M to find a deployment area. Walk there and press E to open the deployment screen.",
+              "Hover over a black diamond to check its region. Select the point you want. If you enter a queue, stay in the Home Region while you wait.",
+              "A point with zero Garrison Size cannot take a deployment, even with shirts on hand. If your point is unavailable, choose a nearby one and tell your squad where you’ll meet."
             ]
-          },
-          "Then move toward the front on foot or by hitching a ride on a logistics vehicle. Watch the map, follow other friendly players, and stay off open ground."
+          }
         ]
       },
       {
-        "heading": "Common mistakes",
+        "heading": "Match the magazine to the rifle",
         "body": [
-          "New players over-equip, grabbing expensive gear they cannot use well, or under-equip and arrive with no ammo or bandages. Both waste a trip.",
-          "The other classic error is rushing. Sprinting solo into a contested town gets you killed before you learn anything."
+          "You arrive with a hammer, an unloaded pistol and two 8mm magazines. Save those magazines for the pistol. Both the Warden No.2 Loughcaster and the Colonial Argenti r.II Rifle take 7.62mm.",
+          {
+            "list": [
+              "Press E at the base. Check for both the rifle and its ammunition before taking either. Click to retrieve one rifle and two matching magazines, allowing time for each item.",
+              "Close the stockpile. Press Tab, click the rifle in your backpack and press Tab again. Press 1 to draw it, then R to reload.",
+              "If the rifle stays empty, check the backpack again. You may still have both pistol magazines but no 7.62mm for your rifle."
+            ]
+          }
         ]
       },
       {
-        "heading": "When to push and when to wait",
+        "heading": "Move your spawn when you move up",
         "body": [
-          "Push when you are with a group, have cover to move between, and a medic or fallback base behind you. Wait when you are alone, low on supplies, or cannot see where the enemy is.",
-          "There is no penalty for spending your first ten minutes simply observing how the front behaves."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Once you can deploy reliably, learn Frontline Basics for behaviour at the front, and the Logistics Quickstart so you understand where your gear came from."
+          "The deployment point becomes one of your spawn points. If your squad moves to a different friendly Town Base, press E there and click the house icon to assign your home spawn there.",
+          "Suppose the stockpile has two shirts when you deploy from the Home Region. Both remain. Two successful respawns there leave zero, assuming no other changes. The next casualty will need another spawn option or a resupply.",
+          "On the death screen, wait out the respawn timer and check the available bases. Ask for a shirt delivery if your position has run dry."
         ]
       }
     ],
-    "mistake": "Spawning, immediately sprinting at the enemy, dying, and repeating. Each loop burns a uniform and teaches you nothing.",
-    "tip": "Before you leave a base, ask yourself: rifle, ammo, bandage, shirts. If any are missing, fix it now — not after you are pinned down.",
+    "tip": "Take a bandage if one is available. If you start bleeding, equip it, press 3 and left-click. This stops the bleeding. You still need treatment for lost health.",
     "related": [
-      "guides/frontline-basics",
       "guides/logistics-quickstart",
-      "combat/infantry-basics",
-      "getting-started"
+      "logistics/public-stockpiles"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Spawn mechanics and starting loadouts are stable across updates, but available equipment shifts with faction balance passes."
+    "references": [
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Getting started · default controls and equipment",
+        "url": "https://foxhole.wiki.gg/wiki/Community_Guides/Getting_Started"
+      },
+      {
+        "label": "Deployment · garrison size and starting gear",
+        "url": "https://foxhole.wiki.gg/wiki/Deployment"
+      },
+      {
+        "label": "Pistol · 8mm magazines",
+        "url": "https://foxhole.wiki.gg/wiki/Pistol"
+      },
+      {
+        "label": "No.2 Loughcaster · ammunition",
+        "url": "https://foxhole.wiki.gg/wiki/No.2_Loughcaster"
+      },
+      {
+        "label": "Argenti r.II Rifle · ammunition",
+        "url": "https://foxhole.wiki.gg/wiki/Argenti_r.II_Rifle"
+      },
+      {
+        "label": "Bandages · stopping blood loss",
+        "url": "https://foxhole.wiki.gg/wiki/Bandages"
+      },
+      {
+        "label": "Base · assigning a spawn point",
+        "url": "https://foxhole.wiki.gg/wiki/Base"
+      },
+      {
+        "label": "Health · respawn timer and alternatives",
+        "url": "https://foxhole.wiki.gg/wiki/Health"
+      },
+      {
+        "label": "Soldier Supplies · respawns and crate size",
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies"
+      }
+    ]
   },
   {
     "slug": "frontline-basics",
@@ -165,83 +179,83 @@
   {
     "slug": "logistics-quickstart",
     "section": "guides",
+    "lastUpdated": "2026-12-18",
+    "scope": "Foxhole Update 68, World Conquest on PC. Keys assume the default bindings.",
     "icon": "crate",
     "title": "Logistics Quickstart",
-    "seoTitle": "Foxhole Logistics Guide: A Quickstart for New Players",
-    "metaDescription": "A Foxhole logistics quickstart: how scrap becomes materials, materials become crates, and crates reach the front line.",
-    "tagline": "The job that quietly wins wars.",
-    "summary": "Logistics is Foxhole's signature system and its most reliable way to matter. If you can gather, refine, produce, and deliver, you are useful in every war regardless of your aim.",
-    "teaches": [
-      "The shape of the supply chain",
-      "Your first logistics run",
-      "What the front actually needs",
-      "How to not waste a delivery"
-    ],
+    "seoTitle": "Foxhole Logistics Quickstart | Your First Truck Delivery",
+    "metaDescription": "Use a public Storage Depot to deliver shirts. Check what other drivers have loaded, count the crates you need and verify the handoff at a friendly base.",
+    "tagline": "Share a shirt delivery with another driver without counting a load twice.",
+    "summary": "Ask whether “80 shirts” means deliver 80 more or bring the base up to 80. That one question changes how many crates you should pull from the depot.",
     "sections": [
       {
-        "heading": "What logistics is",
+        "heading": "Confirm the order before you load",
         "body": [
-          "Logistics is the chain that turns raw resources into the equipment soldiers use. Players gather scrap and components, refine them into materials, produce crates of gear, and drive those crates to bases near the front.",
-          "Nothing at the front exists unless a logistics player put it there. That makes logistics the backbone of the entire war."
+          "For this run, take a truck to a friendly Storage Depot. Agree on the destination base and ask the other driver how many crates are still on the road.",
+          "Press M and hover over the friendly base to read its stockpile. Count individual Soldier Supplies there. Hover over the depot to check crates. Press Tab while hovering to cycle through accessible stockpiles until you see the public one."
         ]
       },
       {
-        "heading": "Why it matters",
+        "heading": "Split a request for 80 shirts",
         "body": [
-          "Frontline strength rises and falls with supply. A region with full bases can absorb losses; a region with empty bases collapses the moment it is pressured.",
-          "A new player who learns one good logistics run is immediately more valuable than one who is still learning to aim."
-        ]
-      },
-      {
-        "heading": "Your first logistics run",
-        "body": [
-          "Start small and complete the whole loop once.",
+          "Suppose the base has 33 shirts. Another driver has two crates bound for that same base. Each crate holds ten shirts.",
           {
             "list": [
-              "Gather scrap at a salvage field, or collect from a public stockpile",
-              "Refine scrap into basic materials at a refinery",
-              "Produce a few crates of common gear at a factory",
-              "Load a truck and drive the crates to a frontline base",
-              "Submit the supplies and confirm they registered in the stockpile"
+              "“Bring us up to 80.” The gap is 47. The other truck covers 20, leaving 27. Load three full crates. Two would leave the base seven short.",
+              "“Send 80 more.” The base count is irrelevant to this order. The two crates in transit cover 20 of the 80. Load six more crates to deliver the remaining 60."
             ]
           },
-          "Finishing that loop once teaches you more than any guide."
+          "Check the time of the last count. If the base now reports 53 because the first truck has unloaded, that truck’s 20 is already included. For a target of 80, you still owe 27."
         ]
       },
       {
-        "heading": "What the front needs",
+        "heading": "Pull three crates from public storage",
         "body": [
-          "The unglamorous items matter most: uniforms (shirts), rifle and weapon ammo, bandages, basic materials for repairs, and gas masks for gassed positions. Radios support intel.",
-          "Delivering a truck of shirts and ammo to a struggling base is often the highest-impact thing anyone can do that hour."
+          "For the top-up, check that the truck has three free inventory slots. Crates take one slot each. From the driver’s seat, press E at the depot. Select the public stockpile and find Soldier Supplies under Medical.",
+          "Hold Shift and left-click to pull three crates at once. Wait for assembly and check the truck inventory. If you could only load two, report the seven-shirt gap before setting off so someone can cover it."
         ]
       },
       {
-        "heading": "Common mistakes",
+        "heading": "Unload and check the handoff",
         "body": [
-          "Hauling exotic equipment to a base that just needs shirts and ammo. Match the delivery to the need.",
-          "Abandoning a half-finished run. A truck of materials parked in the backline helps no one."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Go deeper with Scrap to Frontline, the Refinery and Factory Loop, and Public Stockpiles. How to Not Waste Supplies pairs especially well with this page."
+          "Pull up to the requested base and press E from the driver’s seat. Right-click a Soldier Supplies crate and choose Submit to Stockpile. Select the quantity if prompted. Keep cargo for other stops aboard by avoiding Submit All to Stockpile.",
+          "Check View Stockpile Actions Log for your deposit. Both trucks together add 50, bringing 33 to 83 if nothing else changes. If ten soldiers respawn there during the run, 73 is consistent with a complete delivery.",
+          "Report the current count and the amount you delivered separately. Ask whether the base still wants 80 before sending another crate."
         ]
       }
     ],
-    "mistake": "Gathering and refining endlessly but never delivering. Production that never reaches the front is wasted effort.",
-    "tip": "Complete one full loop — gather, refine, produce, deliver, confirm — before you optimise anything. The whole chain has to connect.",
+    "tip": "A useful handoff after the ten respawns would be “Three crates delivered. Base has 73 shirts. Any other trucks inbound?”",
     "related": [
       "logistics/scrap-to-frontline",
       "logistics/refinery-factory-loop",
-      "logistics/public-stockpiles",
-      "guides/how-to-not-waste-supplies"
+      "logistics/public-stockpiles"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Production recipes and material costs are tuned between updates; treat exact crate costs as provisional."
+    "references": [
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Map Screen · checking stock remotely",
+        "url": "https://foxhole.wiki.gg/wiki/Map_Screen"
+      },
+      {
+        "label": "Storage Depot · public storage",
+        "url": "https://foxhole.wiki.gg/wiki/Storage_Depot"
+      },
+      {
+        "label": "Stockpile · vehicle controls and transaction history",
+        "url": "https://foxhole.wiki.gg/wiki/Stockpile"
+      },
+      {
+        "label": "Crate · inventory space",
+        "url": "https://foxhole.wiki.gg/wiki/Crate"
+      },
+      {
+        "label": "Soldier Supplies · respawns and crate size",
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies"
+      }
+    ]
   },
   {
     "slug": "how-to-not-waste-supplies",

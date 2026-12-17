@@ -329,6 +329,7 @@ body.is-ready .site-loader { display: none; }
 .media-caption b { color: var(--accent); font-weight: 500; }
 
 .section-block { margin-top: 30px; }
+.section-block[id] { scroll-margin-top: calc(var(--topbar-h) + 16px); }
 .section-block h2 {
   font-size: 1.45rem; text-transform: uppercase;
   padding-bottom: 6px; border-bottom: 1px solid var(--line);

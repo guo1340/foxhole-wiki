@@ -392,8 +392,9 @@ const allRoutes = routeList();
 const urls = allRoutes
   .filter((route) => route !== '/404')
   .map((route) => {
-    const article = D.logistics.concat(D.artillery, D.vehicles).find((page) => page.route === route)
-      || D.sections.find((section) => '/' + section.key === route);
+    const article = route === '/' ? D.home
+      : D.logistics.concat(D.artillery, D.vehicles, D.guides).find((page) => page.route === route)
+        || D.sections.find((section) => '/' + section.key === route);
     const updated = article?.lastUpdated ? `<lastmod>${article.lastUpdated}</lastmod>` : '';
     return `  <url><loc>${BASE_URL}${route === '/' ? '/' : route + '/'}</loc>${updated}</url>`;
   })

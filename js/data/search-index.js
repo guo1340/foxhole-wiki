@@ -17,7 +17,7 @@
     "eyebrow": "Guides",
     "sectionKey": "guides",
     "kind": "detail",
-    "desc": "Your first hour, done right."
+    "desc": "Pick a deployment point, load your rifle and set a spawn."
   },
   {
     "id": "guides/frontline-basics",
@@ -35,7 +35,7 @@
     "eyebrow": "Guides",
     "sectionKey": "guides",
     "kind": "detail",
-    "desc": "The job that quietly wins wars."
+    "desc": "Share a shirt delivery with another driver without counting a load twice."
   },
   {
     "id": "guides/how-to-not-waste-supplies",
@@ -683,7 +683,7 @@
     "eyebrow": "Home",
     "sectionKey": "home",
     "kind": "home",
-    "desc": "A practical guide to logistics, infantry, vehicles, facilities, naval warfare, and airborne operations in the persistent war MMO."
+    "desc": "Deploy with a rifle or take a truck to the front. Choose a first job in Foxhole’s persistent war."
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);

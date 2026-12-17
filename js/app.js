@@ -166,7 +166,8 @@
       if (opts.modified) ld.dateModified = opts.modified;
       ld.publisher = { "@type": "Organization", "name": D.site.name };
     }
-    if (opts.schemaType === "CollectionPage" && opts.modified) ld.dateModified = opts.modified;
+    if (opts.schemaType === "WebSite") delete ld.isPartOf;
+    if ((opts.schemaType === "CollectionPage" || opts.schemaType === "WebSite") && opts.modified) ld.dateModified = opts.modified;
     var s = document.getElementById("jsonld");
     if (s) s.textContent = JSON.stringify(ld);
   }
@@ -406,35 +407,34 @@
       '<h1>Foxhole Field Manual</h1>' +
       '<p class="hero-sub">' + esc(D.site.tagline) + '</p>' +
       '<div class="hero-cta">' +
-      '<a class="btn btn-primary" href="/guides/first-deployment/" data-link>Start as a New Soldier</a>' +
-      '<a class="btn btn-ghost" href="/logistics/" data-link>Learn Logistics</a>' +
+      '<a class="btn btn-primary" href="/guides/first-deployment/" data-link>First Deployment</a>' +
+      '<a class="btn btn-ghost" href="/guides/logistics-quickstart/" data-link>First Truck Delivery</a>' +
       '<a class="btn btn-ghost" data-gwh-news="foxhole" href="https://gamewikihub.com/news/#foxhole">Foxhole News &rarr;</a>' +
       '</div></section>';
 
-    // Start here
-    var startCards = [
-      ref("guides/first-deployment"), ref("guides/frontline-basics"),
-      ref("guides/logistics-quickstart"), ref("factions/choosing-a-faction")
-    ];
-    html += homeSection("Start Here", cardGrid(startCards));
+    html += homeSection("Plan a Supply Run", cardGrid(D.home.logistics.map(ref)));
 
-    // Core war roles
-    html += homeSection("Core War Roles", cardGrid(D.roles.map(function (r) {
-      return { route: r.link, title: r.name, desc: r.blurb, icon: r.icon };
-    })));
+    var faction = ref("factions/choosing-a-faction");
+    faction.desc = "Compare Wardens and Colonials before joining the war.";
+    var front = ref("guides/frontline-basics");
+    front.desc = "Decide where to go after leaving your base.";
+    html += homeSection("Your First Day", cardGrid([
+      faction, ref("guides/first-deployment"), front, ref("guides/logistics-quickstart")
+    ]));
 
-    // Systems that win wars
-    html += homeSection("Systems That Win Wars", cardGrid(D.systems.map(function (s) {
-      return { route: s.link, title: s.name, desc: s.blurb, icon: s.icon };
-    })));
+    function homeCard(item) {
+      return { route: item.link, title: item.name, desc: item.blurb, icon: item.icon };
+    }
+    html += homeSection("Choose a Role", cardGrid(D.roles.map(homeCard)));
+    html += homeSection("Explore the War", cardGrid(D.systems.map(homeCard)));
 
-    // Update callout
-    html += '<div class="update-callout"><span class="uc-label">Update archive</span>' +
-      '<h3>The war has a third dimension</h3>' +
-      '<p>The Airborne update introduced aircraft, aviation logistics, paratroopers, and anti-air considerations. No region is fully secure just because the ground is held.</p>' +
-      '<p>Update 64 focuses on ground counterplay against air, faction balance, maintenance, and performance and quality-of-life changes. Treat exact figures as provisional.</p>' +
-      '<p><a href="/airborne/overview/" data-link>Read the Airborne overview &rsaquo;</a> &nbsp; ' +
-      '<a href="/updates/" data-link>See update summaries &rsaquo;</a></p></div>';
+    html += '<div class="update-callout"><span class="uc-label">Update 68</span>' +
+      '<h3>Fine-tune artillery range</h3>' +
+      '<p>Hold Shift while scrolling to change range in steps five times the normal size. Release Shift for the last few steps.</p>' +
+      '<p>Suppose you need to add 13 normal steps and have room on the range dial. Scroll two steps with Shift held to cover ten. Release Shift and add three more. Check the displayed range with your spotter.</p>' +
+      '<p><a href="/artillery/spotting/" data-link>Open the spotting guide &rsaquo;</a></p></div>';
+
+    html += renderReferences(D.home);
 
     // sidebar
     var sb = document.getElementById("sidebar");
@@ -445,12 +445,12 @@
     sbHtml += '</div>';
     sbHtml += adSlot();
     sbHtml += '<div class="side-card"><h4>Field Tip</h4><p style="font-size:.86rem;color:var(--muted);margin:0;">' +
-      esc(D.tips[0].text) + '</p></div>';
+      esc(D.home.tip) + '</p></div>';
     sb.innerHTML = sbHtml;
     main.innerHTML = html;
 
     setMeta({
-      title: "Foxhole Field Manual — Practical Guides for Logistics, Combat & War",
+      title: D.home.seoTitle, modified: D.home.lastUpdated,
       description: D.site.description, route: "/", schemaType: "WebSite"
     });
   }

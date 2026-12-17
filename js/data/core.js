@@ -3,10 +3,42 @@
   Object.assign(root.WikiData, {
   "site": {
     "name": "Foxhole Field Manual",
-    "tagline": "A practical guide to logistics, infantry, vehicles, facilities, naval warfare, and airborne operations in the persistent war MMO.",
+    "tagline": "Deploy with a rifle or take a truck to the front. Choose a first job in Foxhole’s persistent war.",
     "origin": "https://foxhole.gamewikihub.com",
-    "description": "A practical Foxhole guide for new and intermediate players covering logistics, combat, vehicles, artillery, building, facilities, naval and airborne operations.",
-    "updatedLabel": "Current as of Update 64 era"
+    "description": "Find a spawn, plan a truckload of Soldier Supplies or check a Factory order. Browse Foxhole guides for infantry, artillery, vehicles and logistics."
+  },
+  "home": {
+    "seoTitle": "Foxhole Field Manual | First Deployment and Logistics Guides",
+    "tip": "When someone asks for “shirts,” ask for the base name and how many individual Soldier Supplies they need. One crate holds ten.",
+    "logistics": [
+      "logistics/scrap-to-frontline",
+      "logistics/refinery-factory-loop",
+      "logistics/public-stockpiles"
+    ],
+    "scope": "The artillery example uses Update 68 on PC. Check the version on each guide before relying on equipment details.",
+    "lastUpdated": "2026-12-18",
+    "references": [
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Siege Camp · Foxhole and the persistent war",
+        "url": "https://www.foxholegame.com/"
+      },
+      {
+        "label": "Soldier Supplies · respawns and crate size",
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies"
+      },
+      {
+        "label": "Stockpile · moving crates into a base",
+        "url": "https://foxhole.wiki.gg/wiki/Stockpile"
+      },
+      {
+        "label": "Artillery · spotting and gun crews",
+        "url": "https://foxhole.wiki.gg/wiki/Artillery"
+      }
+    ]
   },
   "media": {
     "home": {
@@ -345,49 +377,49 @@
     {
       "name": "Infantry",
       "icon": "rifle",
-      "blurb": "Hold ground, take ground, and stay alive so you do not drain a base of shirts.",
+      "blurb": "Find cover on the way to the front.",
       "link": "/combat/infantry-basics"
     },
     {
       "name": "Logistics Driver",
       "icon": "truck",
-      "blurb": "Move materials, crates, and supplies from backline production to the front.",
+      "blurb": "Check free cargo slots before you load.",
       "link": "/vehicles/logistics-trucks"
     },
     {
       "name": "Medic",
       "icon": "medic",
-      "blurb": "Revive the wounded, save shirts, and keep squads fighting instead of respawning.",
+      "blurb": "Learn when a wounded soldier needs a revive.",
       "link": "/combat/medic-guide"
     },
     {
       "name": "Builder",
       "icon": "bunker",
-      "blurb": "Raise field bases, trenches, and bunkers that actually help the people using them.",
+      "blurb": "Choose a site for a forward base.",
       "link": "/building/field-bases"
     },
     {
       "name": "Partisan",
       "icon": "crosshair",
-      "blurb": "Operate behind enemy lines, cutting supply and gathering intel.",
+      "blurb": "Plan a scouting trip behind enemy lines.",
       "link": "/combat/recon-and-partisans"
     },
     {
       "name": "Tank Crew",
       "icon": "tank",
-      "blurb": "Crew armor with discipline: fuel, ammo, repair, and a plan to retreat.",
+      "blurb": "Plan a 40mm reload for a Devitt Mk. III or Falchion.",
       "link": "/vehicles/tanks"
     },
     {
       "name": "Artillery Crew",
       "icon": "shell",
-      "blurb": "Spotter, gunner, loader, and logi support working as one fire team.",
+      "blurb": "Which “howitzer” needs a gun crew?",
       "link": "/artillery/howitzers"
     },
     {
       "name": "Pilot / Air Crew",
       "icon": "aircraft",
-      "blurb": "Fly, maintain, and supply aircraft introduced with the Airborne update.",
+      "blurb": "Explore aircraft and ground support.",
       "link": "/airborne/overview"
     }
   ],
@@ -395,37 +427,31 @@
     {
       "name": "Supply chains",
       "icon": "crate",
-      "blurb": "Scrap becomes materials, materials become crates, crates win wars.",
+      "blurb": "Choose a route by truck, ship or train.",
       "link": "/logistics"
     },
     {
-      "name": "Map intelligence",
+      "name": "Maps",
       "icon": "mappin",
-      "blurb": "Knowing where the front moves is worth more than any single kill.",
+      "blurb": "Find the front and trace its supply lines.",
       "link": "/maps"
     },
     {
-      "name": "Public stockpiles",
-      "icon": "factory",
-      "blurb": "Shared reserves that let strangers fight on your behalf.",
-      "link": "/logistics/public-stockpiles"
-    },
-    {
-      "name": "Bunker bases",
+      "name": "Bunkers",
       "icon": "bunker",
-      "blurb": "Fortified positions that turn a region into a hard problem for the enemy.",
+      "blurb": "Plan the defenses around a base.",
       "link": "/building/bunkers"
     },
     {
       "name": "Facilities",
       "icon": "wrench",
-      "blurb": "Player-built industry producing the war's advanced equipment.",
+      "blurb": "Explore player-built production sites.",
       "link": "/facilities"
     },
     {
-      "name": "Naval & airborne",
+      "name": "Naval operations",
       "icon": "ship",
-      "blurb": "New dimensions of war: sea lanes overhead and paratroopers behind you.",
+      "blurb": "Browse ships, sea lanes and landings.",
       "link": "/naval"
     }
   ],
