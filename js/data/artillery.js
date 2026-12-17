@@ -78,230 +78,220 @@
     "section": "artillery",
     "icon": "shell",
     "title": "Howitzers",
-    "seoTitle": "Foxhole Howitzer and Artillery Guide",
-    "metaDescription": "Foxhole howitzer guide: heavy artillery crew roles, shell logistics, and coordinated indirect fire.",
-    "tagline": "Heavy artillery, run as a crew.",
-    "summary": "Howitzers and heavy artillery deliver devastating indirect fire, but only as a coordinated effort. Spotter, gunner, loader, and logistics support all have to work together — and shell supply matters as much as the gun.",
-    "teaches": [
-      "What heavy artillery does",
-      "The four crew roles",
-      "Why shell supply is half the job",
-      "Coordinating an artillery position"
-    ],
+    "seoTitle": "Foxhole Howitzers and the Artillery Garrison",
+    "metaDescription": "Identify the old Howitzer, check which Foxhole guns have player seats and budget Basic Materials for a Tier 1 Artillery Garrison.",
+    "tagline": "Tell a bunker upgrade from a gun with crew seats.",
+    "summary": "If a teammate asks for a “howi,” ask whether they need a bunker upgrade or a crew. The old standalone Howitzer left Foxhole in Update 42. Its build instructions are obsolete.",
     "sections": [
       {
-        "heading": "What howitzers do",
+        "heading": "Check the label before taking a job",
         "body": [
-          "Howitzers are heavy indirect-fire weapons that can break fortifications, suppress regions, and destroy targets far beyond the frontline.",
-          "Their power is matched by their appetite for shells and coordination."
+          "The bunker upgrade once called a Howitzer Garrison is now an Artillery Garrison. Players build it, but the game handles retaliation. You cannot climb in and operate it.",
+          "For a player crew, ask for the exact equipment name. On the Warden Huber Lariat 120mm, the Cannoneer sits on the right and the Operator on the left. A player helping with supplies is doing a separate job outside those two seats."
         ]
       },
       {
-        "heading": "The crew roles",
+        "heading": "Why the upgrade may be missing",
         "body": [
-          "Effective artillery is a fire team, not a single player.",
+          "For a Tier 1 Artillery Garrison, start with an eligible Tier 1 Bunker and a Hammer. Check these points before fetching materials.",
           {
             "list": [
-              "Spotter — observes targets and impacts and calls corrections",
-              "Gunner — aims and fires the piece based on those calls",
-              "Loader — keeps the gun loaded and the rhythm of fire steady",
-              "Logistics support — keeps a constant flow of shells coming"
+              "Trace a connection through trenches or bunkers to a Bunker Base.",
+              "Check that this base has unlocked Defensive Garrisons (Tier 1).",
+              "Check every neighboring tile, including corners. A Bunker Base or Large Structure Foundation next to that piece rules it out."
             ]
           }
         ]
       },
       {
-        "heading": "Why shell supply is half the job",
+        "heading": "Budget for existing bunker pieces",
         "body": [
-          "A howitzer with no shells is scenery. Shells are heavy, expensive logistics, so a dedicated supplier hauling shells is as important as the gunner.",
-          "Plan and stage shell supply before the gun ever fires."
+          "Each Tier 1 modification costs 120 Basic Materials. Suppose the group has 225 Basic Materials and two eligible bunker pieces ready. The first modification leaves 105. You need another 15 before you can complete the second.",
+          "If both upgrades are needed, request 240 Basic Materials in total. That budget covers the two modifications alone. Any new bunkers, trenches or repairs need a separate allowance."
         ]
       },
       {
-        "heading": "Coordinating the position",
+        "heading": "Check whether the garrison is active",
         "body": [
-          "Howitzer positions need to coordinate target priority with the wider front, avoid friendly fire, and be ready to relocate when targeted in return.",
-          "Communication between the crew and the frontline they support is essential."
-        ]
-      },
-      {
-        "heading": "When to use heavy artillery",
-        "body": [
-          "Use howitzers against fixed targets — fortifications, bunkers, dug-in positions — and to support major operations. Do not run heavy artillery without spotting and shell logistics in place.",
-          "An uncoordinated howitzer wastes some of the war's most expensive ammunition."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Howitzers depend on Spotting, are threatened by Counterbattery, and step up from Mortar Basics."
+          "Look at the flag. A small, tattered flag signals inactive defenses. A large flag normally means the garrison is active. Even then, this upgrade responds to qualifying damage, such as a High Explosive hit on its bunker network. An enemy walking past does not trigger it."
         ]
       }
     ],
-    "mistake": "Running a howitzer without dedicated shell logistics. The gun falls silent and a four-person crew sits idle.",
-    "tip": "Staff all four roles before the first shot: spotter, gunner, loader, and a logistics player whose only job is shells.",
+    "tip": "When volunteering for a job, ask for the structure name and tier. “Tier 1 Artillery Garrison” tells the builder which base upgrade and material cost to check.",
+    "scope": "Foxhole 1.68 on PC. The material example assumes existing Tier 1 bunkers and excludes construction of the network.",
+    "lastUpdated": "2026-12-17",
+    "references": [
+      {
+        "label": "Siege Camp · Legacy Howitzer removal in Update 42",
+        "url": "https://www.foxholegame.com/post/update-42-release-notes"
+      },
+      {
+        "label": "Siege Camp · Garrison name and tiers in Update 61",
+        "url": "https://www.foxholegame.com/post/update-61-release-notes"
+      },
+      {
+        "label": "Foxhole Wiki · Artillery Garrison requirements and build costs",
+        "url": "https://foxhole.wiki.gg/wiki/Artillery_Garrison"
+      },
+      {
+        "label": "Foxhole Wiki · Bunker Base upgrade unlocks",
+        "url": "https://foxhole.wiki.gg/wiki/Bunker_Base"
+      },
+      {
+        "label": "Foxhole Wiki · Garrison flags and entry restrictions",
+        "url": "https://foxhole.wiki.gg/wiki/Garrison"
+      },
+      {
+        "label": "Foxhole Wiki · Huber Lariat crew seats",
+        "url": "https://foxhole.wiki.gg/wiki/Huber_Lariat_120mm"
+      },
+      {
+        "label": "Siege Camp · Update 68 and map icon changes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ],
     "related": [
       "artillery/spotting",
-      "artillery/counterbattery",
-      "artillery/mortar-basics",
-      "logistics/shipping"
-    ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Artillery types, ranges, and shell costs are tuned between updates."
+      "artillery/counterbattery"
+    ]
   },
   {
     "slug": "spotting",
     "section": "artillery",
     "icon": "crosshair",
     "title": "Spotting",
-    "seoTitle": "Foxhole Artillery Spotting Guide",
-    "metaDescription": "Foxhole spotting guide: how to observe targets, call corrections, and make artillery accurate instead of wasteful.",
-    "tagline": "The eyes that make artillery work.",
-    "summary": "Spotting is the role that turns artillery from noise into precision. A spotter observes the target and the impacts, and calls corrections so each shell lands closer than the last.",
-    "teaches": [
-      "Why artillery needs a spotter",
-      "What a spotter actually does",
-      "Calling corrections clearly",
-      "Staying alive as a spotter"
-    ],
+    "seoTitle": "Foxhole Artillery Spotting with Binoculars",
+    "metaDescription": "Read the Foxhole Binoculars display, distinguish air mode from the normal view and explain a missed impact to your crew without guessing.",
+    "tagline": "Read the binocular view and report what you saw.",
+    "summary": "The distance next to your cursor is measured from your character. If someone else is using the gun, label the reading as yours. If you lose sight of an impact, tell the crew you missed seeing it.",
     "sections": [
       {
-        "heading": "Why artillery needs spotting",
+        "heading": "Open the ground view",
         "body": [
-          "Artillery crews usually cannot see their targets. Without a spotter, they are firing at a map coordinate and hoping — which wastes shells the war worked hard to produce.",
-          "A spotter is what converts indirect fire into accurate fire."
+          "Equip Binoculars in the secondary slot. With the default bindings, press 2 and hold the right mouse button to look around. The camera moves away from your character. The numbers beside the cursor show distance and azimuth relative to you.",
+          "If you are in the aircraft view, release the right mouse button. Shift + F toggles Air Observation Mode before you start looking. Return to the normal view for ground spotting."
         ]
       },
       {
-        "heading": "What a spotter does",
+        "heading": "Check the limit of the view",
         "body": [
-          "The spotter positions where they can see the target area, observes where shells land, and reports adjustments back to the gun crew.",
-          "They also confirm hits, identify when a target is destroyed, and help pick the next priority."
+          "Binoculars have a maximum viewing distance of 125 meters. Imagine a map landmark 118 meters from your character and a second one 133 meters away. The first is 7 meters inside the limit. The second is 8 meters beyond it.",
+          "Treat the limit as a ceiling. A point inside it still needs to be visible on your screen. If another player takes over, their own cursor readings start from their character."
         ]
       },
       {
-        "heading": "Calling corrections",
+        "heading": "Separate a miss from a missing observation",
         "body": [
-          "Good correction calls are clear and consistent: describe how far and in which direction the next shell should move relative to the last impact.",
-          {
-            "list": [
-              "Use steady, agreed reference directions",
-              "Adjust in clear increments, not vague nudges",
-              "Confirm each impact before the next correction",
-              "Tell the crew clearly when the target is destroyed"
-            ]
-          }
+          "Suppose the crew reports three shots. You see two impacts, one beside the landmark and one farther away, then lose sight of the area. A useful message is “Two impacts seen, third unknown. I lost the view.” Calling the third shot a miss would add a result you never saw.",
+          "When a crew asks for a correction, describe the visible pattern and say if you cannot pick out their impacts. Shells can scatter even when the crew keeps the same settings."
         ]
       },
       {
-        "heading": "Staying alive as a spotter",
+        "heading": "Read the game’s wind indicators",
         "body": [
-          "Spotters work close to the enemy to see targets, which makes them vulnerable. Use cover and elevation, stay concealed, and do not linger in an exposed spot.",
-          "A dead spotter blinds the whole artillery crew."
-        ]
-      },
-      {
-        "heading": "When spotting matters most",
-        "body": [
-          "Every artillery engagement benefits from spotting, and heavy artillery is nearly useless without it. If you want to be valuable to an artillery crew fast, learn to spot.",
-          "It is a high-impact role that needs no expensive equipment."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Spotting is essential to Mortar Basics and Howitzers, and overlaps with the Map, Intel, and Radio guide."
+          "The game uses wind at the gun’s location. Within one region the wind is shared, but it can change. A Watch Tower flag shows direction. A deployed Wind Sock on a tripod gives a clearer reading of direction and strength. If your view is in another region, ask the crew to check their local indicator."
         ]
       }
     ],
-    "mistake": "Spotting from an exposed, obvious position and getting killed, leaving the gun crew firing blind.",
-    "tip": "Keep correction calls short, consistent, and confirmed. Clear communication is the entire skill of spotting.",
+    "scope": "Foxhole 1.68 on PC with default key bindings. The visibility and shot counts are examples. No accuracy rate is implied.",
+    "lastUpdated": "2026-12-17",
+    "references": [
+      {
+        "label": "Foxhole Wiki · Binoculars, cursor readout and air mode",
+        "url": "https://foxhole.wiki.gg/wiki/Binoculars"
+      },
+      {
+        "label": "Foxhole Wiki · Artillery roles, spread and wind",
+        "url": "https://foxhole.wiki.gg/wiki/Artillery"
+      },
+      {
+        "label": "Foxhole Wiki · Wind in a region",
+        "url": "https://foxhole.wiki.gg/wiki/Wind"
+      },
+      {
+        "label": "Foxhole Wiki · Reading a deployed Wind Sock",
+        "url": "https://foxhole.wiki.gg/wiki/Wind_Sock"
+      },
+      {
+        "label": "Siege Camp · Update 68 and map icon changes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ],
     "related": [
       "artillery/howitzers",
-      "artillery/mortar-basics",
-      "guides/map-intel-radio",
       "artillery/counterbattery"
-    ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Spotting tools and artillery accuracy are tuned between updates."
+    ]
   },
   {
     "slug": "counterbattery",
     "section": "artillery",
     "icon": "shell",
     "title": "Counterbattery",
-    "seoTitle": "Foxhole Counterbattery Guide",
-    "metaDescription": "Foxhole counterbattery guide: finding and destroying enemy artillery, and relocating to survive their fire.",
-    "tagline": "Artillery against artillery.",
-    "summary": "Counterbattery is the duel between artillery crews: locating the enemy's guns and destroying them before they destroy yours. It makes relocation and concealment as important as firepower.",
-    "teaches": [
-      "What counterbattery means",
-      "How to locate enemy artillery",
-      "Why relocation keeps you alive",
-      "Concealing your own position"
-    ],
+    "seoTitle": "Foxhole Counterbattery and the Update 68 Map Icons",
+    "metaDescription": "Read Foxhole’s Emplaced Structures filter, check Radio updates and avoid counting every matching icon as an active artillery crew.",
+    "tagline": "Check what the Emplaced Structures icon actually confirms.",
+    "summary": "Counterbattery means responding to enemy artillery. In Update 68, the old Artillery icon became Emplaced Structures. The same marker can now represent several kinds of equipment.",
     "sections": [
       {
-        "heading": "What counterbattery is",
+        "heading": "Read the map legend first",
         "body": [
-          "Counterbattery fire targets the enemy's artillery itself. Because artillery is powerful and expensive, knocking out an enemy battery can shift a whole sector.",
-          "It turns artillery into a contest between crews, not just a tool against the front."
+          "Press M with the default controls. Hover over the icons in the legend on the left. Siege Camp puts most emplacements under Emplaced Structures. The DAE 5b “Zeal” and Leary AA-70 Bolas have their own Emplaced AA Structure category.",
+          "If all icons are on, hold Shift and left-click the selected filter to hide the other icon types. Use the same shortcut to bring the other types back. A regular click toggles the selected icon itself."
         ]
       },
       {
-        "heading": "Locating enemy artillery",
+        "heading": "Check whether your map is refreshing",
         "body": [
-          "Enemy guns reveal themselves through their fire, the direction shells arrive from, and scouting reports. Recon, observation, and intel work together to pinpoint a battery.",
-          "Finding the enemy guns is most of the battle."
+          "Look in the Extra Equipment slot for a Radio. An equipped Radio automatically refreshes your map intelligence about every five or six seconds. A player without one can check in at a Base for updated intel.",
+          "A refresh can change the information on the map. It cannot make a broad icon tell you which equipment is present or whether anyone is using it."
         ]
       },
       {
-        "heading": "Why relocation matters",
+        "heading": "Count only confirmed reports",
         "body": [
-          "If you can find their artillery, they can find yours. Crews that fire from one fixed spot for too long invite counterbattery and lose their gun.",
-          "Plan to displace: fire, observe, and relocate before the enemy ranges you in."
+          "Imagine three enemy Emplaced Structures markers and one Emplaced AA Structure marker. A teammate has just seen one of the three regular emplacements operating as artillery.",
+          "One artillery crew is confirmed. Two regular markers remain unidentified, and the fourth marker is in the separate anti-aircraft category. Try “One active crew seen, two emplacements unidentified, one AA marker.”"
         ]
       },
       {
-        "heading": "Concealing your position",
+        "heading": "Reply to the player asking for help",
         "body": [
-          "Reduce your signature: use terrain and cover, avoid predictable firing patterns, and keep your battery away from obvious, mapped locations.",
-          "The artillery that survives is the one that is hard to find."
-        ]
-      },
-      {
-        "heading": "When to prioritise counterbattery",
-        "body": [
-          "Prioritise counterbattery when enemy artillery is actively hurting your front or your own guns. When there is no enemy battery in play, those shells are better spent on the front directly.",
-          "It is a response to a threat, not a constant activity."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Counterbattery builds on Howitzers and Spotting, and relies on Recon and Partisans and Map intel to find targets."
+          "If all you have is the map, say which marker you see and when you checked it. Ask the player with a current view to identify the equipment. If a teammate later reports that the crew has left, pass that change along instead of repeating the earlier count."
         ]
       }
     ],
-    "mistake": "Firing artillery from the same fixed position for too long. A static gun is an easy counterbattery target.",
-    "tip": "Build relocation into your fire plan. Fire, check for return fire, and displace before the enemy can range your battery.",
+    "scope": "Foxhole 1.68 on PC with the default map key. The four-marker scenario is an example. The Radio interval describes map refreshes only.",
+    "lastUpdated": "2026-12-17",
+    "references": [
+      {
+        "label": "Siege Camp · Update 68 and map icon changes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Siege Camp · Map Filter Focus controls",
+        "url": "https://www.foxholegame.com/post/devblog-spring-update-2023"
+      },
+      {
+        "label": "Foxhole Wiki · Map legend and filters",
+        "url": "https://foxhole.wiki.gg/wiki/Map"
+      },
+      {
+        "label": "Foxhole Wiki · Default map and equipment controls",
+        "url": "https://foxhole.wiki.gg/wiki/Controls"
+      },
+      {
+        "label": "Foxhole Wiki · Radio slot and intel refresh",
+        "url": "https://foxhole.wiki.gg/wiki/Radio"
+      },
+      {
+        "label": "Foxhole Wiki · Artillery roles, spread and wind",
+        "url": "https://foxhole.wiki.gg/wiki/Artillery"
+      }
+    ],
     "related": [
       "artillery/howitzers",
-      "artillery/spotting",
-      "combat/recon-and-partisans",
-      "guides/map-intel-radio"
-    ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Artillery ranges and detection are tuned between updates."
+      "artillery/spotting"
+    ]
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);

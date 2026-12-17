@@ -359,7 +359,7 @@
     "eyebrow": "Artillery",
     "sectionKey": "artillery",
     "kind": "detail",
-    "desc": "Heavy artillery, run as a crew."
+    "desc": "Tell a bunker upgrade from a gun with crew seats."
   },
   {
     "id": "artillery/spotting",
@@ -368,7 +368,7 @@
     "eyebrow": "Artillery",
     "sectionKey": "artillery",
     "kind": "detail",
-    "desc": "The eyes that make artillery work."
+    "desc": "Read the binocular view and report what you saw."
   },
   {
     "id": "artillery/counterbattery",
@@ -377,7 +377,7 @@
     "eyebrow": "Artillery",
     "sectionKey": "artillery",
     "kind": "detail",
-    "desc": "Artillery against artillery."
+    "desc": "Check what the Emplaced Structures icon actually confirms."
   },
   {
     "id": "building",
