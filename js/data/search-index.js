@@ -296,7 +296,7 @@
     "eyebrow": "Vehicles",
     "sectionKey": "vehicles",
     "kind": "detail",
-    "desc": "The workhorse that wins wars."
+    "desc": "Count free slots in a Dunne Transport or R-1 Hauler."
   },
   {
     "id": "vehicles/armored-cars",
@@ -305,7 +305,7 @@
     "eyebrow": "Vehicles",
     "sectionKey": "vehicles",
     "kind": "detail",
-    "desc": "Fast, light, and easily wasted."
+    "desc": "Share 7.92mm between two Xiphos or O'Brien V.110 cars."
   },
   {
     "id": "vehicles/tanks",
@@ -323,7 +323,7 @@
     "eyebrow": "Vehicles",
     "sectionKey": "vehicles",
     "kind": "detail",
-    "desc": "Moving infantry into the fight."
+    "desc": "Fit a tripod weapon on a Javelin or Niska Mk. I."
   },
   {
     "id": "vehicles/field-guns",
