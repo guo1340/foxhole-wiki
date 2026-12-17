@@ -246,158 +246,148 @@
     "section": "logistics",
     "icon": "crate",
     "title": "Shipping and Containers",
-    "seoTitle": "Foxhole Shipping and Containers Guide",
-    "metaDescription": "Foxhole guide to shipping and containers: moving bulk crates and materials efficiently across regions.",
-    "tagline": "Moving supply in bulk, not by hand.",
-    "summary": "Carrying crates one at a time does not scale. Containers and dedicated shipping let logistics players move large volumes of supply efficiently — the difference between supplying a squad and supplying a front.",
-    "teaches": [
-      "What containers are for",
-      "Bulk vs single-crate hauling",
-      "Matching transport to distance",
-      "How to ship without bottlenecks"
-    ],
+    "seoTitle": "Foxhole Shipping Container Guide and Ironship Capacity",
+    "metaDescription": "Fix a Shipping Container that will not package, count Ironship cargo spaces and transfer crates at a Foxhole Seaport or Storage Depot.",
+    "tagline": "Pack a Shipping Container and plan an Ironship load.",
+    "summary": "If the Package button will not work, check the 15 inventory slots. They must be empty. Your crates can stay in the separate stockpile, which holds up to 60 crates.",
     "sections": [
       {
-        "heading": "What shipping is",
+        "heading": "Pack a shipment at the port",
         "body": [
-          "Shipping is bulk logistics: using containers, large vehicles, trains, and ships to move many crates or large material volumes at once instead of hauling them individually.",
-          "It is the scaling layer that lets a handful of players keep a whole region supplied."
-        ]
-      },
-      {
-        "heading": "Why bulk matters",
-        "body": [
-          "Single-crate hauling is fine for a quick top-up but collapses under the demand of an active front. Containers let one trip do the work of many.",
-          "Efficient shipping frees players to fight, build, and gather instead of all of them driving."
-        ]
-      },
-      {
-        "heading": "Containers and how to use them",
-        "body": [
-          "Containers hold large quantities of crates or materials and are moved by suitable vehicles and cranes at depots and ports.",
           {
             "list": [
-              "Pack containers with what a destination actually needs",
-              "Use cranes at ports and depots to load and unload",
-              "Stage containers near production so loading is quick",
-              "Label your intent in chat so others do not duplicate the run"
+              "Open the unpackaged Shipping Container. Use Submit to Stockpile on the crates you intend to ship. Read the current and maximum crate counts in its stockpile.",
+              "Clear any loose items from the inventory. Package the container before lifting it. Once it is on the vehicle you cannot open it to correct the load.",
+              "Stop the BMS Ironship and open its cargo hold. Make sure the crane operator has access to the ship. Lift the packaged container into the hold, then close the hold before sailing."
             ]
           }
         ]
       },
       {
-        "heading": "Matching transport to distance",
+        "heading": "Will 236 crates fit?",
         "body": [
-          "Short hops suit trucks; long backline hauls suit trains; cross-water moves suit ships. Picking the wrong tool wastes fuel and time.",
-          "Plan the route before you load, including where you will refuel."
+          "An Ironship can carry five standard Shipping Containers. At 60 crates each, that gives a ceiling of 300 crates when all five spaces are available.",
+          "Suppose one space is already occupied by other cargo. Divide the 236 crates among four containers. Fill three with 60 each and put the remaining 56 in the fourth. Four crate spaces remain. A request for 241 crates would leave one crate behind with that same hold layout."
         ]
       },
       {
-        "heading": "Common mistakes",
+        "heading": "Unload without storing the container by accident",
         "body": [
-          "Shipping huge volumes to a base that is already full while a starving base nearby gets nothing. Confirm the need first.",
-          "Leaving loaded containers stranded at a depot because the next leg was never arranged."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Shipping connects the Refinery and Factory Loop to Public Stockpiles, and overlaps with Trains and Naval Logistics."
+          "At the receiving Seaport, stop the ship and open the hold. Lift the container onto a loading area with a crane. At a Storage Depot the same crate transfer works when the container is on its loading area.",
+          "Open the building interface. Look at the container stockpile in the lower left, check the receiving stockpile and choose Submit to Stockpile for a partial transfer. Leave any crates intended for another destination in the container.",
+          "For a complete transfer, Submit Loading Area Equipment moves all the crates. Pressing it again stores the empty container itself. Stop after the first press if the crew wants to reuse the container."
         ]
       }
     ],
-    "mistake": "Hand-carrying crates one by one to supply an active front. It does not scale and burns time the war cannot spare.",
-    "tip": "Before loading a container, decide its exact destination and the need it fills. Bulk delivered to the wrong base is bulk wasted.",
+    "tip": "When you hand off the shipment, report the crates that reached the receiving stockpile. A container still on the ship has yet to supply it.",
+    "scope": "Foxhole 1.68 · Standard Shipping Containers with item crates. The example assumes an accessible Ironship and working cranes at both Seaports.",
+    "lastUpdated": "2026-12-17",
+    "references": [
+      {
+        "label": "Siege Camp · Update 68 and hotfixes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Shipping Container · inventory, stockpile and packaging",
+        "url": "https://foxhole.wiki.gg/wiki/Shipping_Container"
+      },
+      {
+        "label": "BMS Ironship · cargo hold and crane access",
+        "url": "https://foxhole.wiki.gg/wiki/BMS_-_Ironship"
+      },
+      {
+        "label": "Seaport · moving crates on the loading area",
+        "url": "https://foxhole.wiki.gg/wiki/Seaport"
+      },
+      {
+        "label": "Storage Depot · loading area and stockpile controls",
+        "url": "https://foxhole.wiki.gg/wiki/Storage_Depot"
+      }
+    ],
     "related": [
-      "logistics/refinery-factory-loop",
-      "logistics/trains",
       "logistics/public-stockpiles",
-      "naval/logistics"
-    ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Container, crane, and vehicle capacities are tuned between updates."
+      "logistics/trains",
+      "logistics/scrap-to-frontline"
+    ]
   },
   {
     "slug": "trains",
     "section": "logistics",
     "icon": "truck",
     "title": "Trains and Bulk Transport",
-    "seoTitle": "Foxhole Trains Guide: Bulk Rail Transport",
-    "metaDescription": "Foxhole trains guide: using rail for bulk transport of materials, crates, and equipment across long backline routes.",
-    "tagline": "Rail moves the war by the ton.",
-    "summary": "Trains are Foxhole's heavy-haul transport. Over rail networks they move enormous quantities of materials and crates across the backline far faster than any convoy of trucks.",
-    "teaches": [
-      "What rail transport is for",
-      "Trains vs trucks vs ships",
-      "How rail infrastructure works",
-      "How to use trains responsibly"
-    ],
+    "seoTitle": "Foxhole Large Train Guide for Flatbed Cars and Crate Capacity",
+    "metaDescription": "Count BMS Longrider flatbeds after reserving room for locomotives, load crates by crane and diagnose a wrong turn or a stalled large train in Foxhole.",
+    "tagline": "Count BMS Longrider flatbeds and check the rail route.",
+    "summary": "A large train has room for 15 cars including locomotives. If one BMS Black Bolt pulls only BMS Longrider flatbeds, you can fit 14 flatbeds. A second engine leaves room for 13 flatbeds.",
     "sections": [
       {
-        "heading": "What rail transport is",
+        "heading": "Can the train carry 785 crates?",
         "body": [
-          "Trains run on player-relevant rail networks and pull cars loaded with containers, materials, and equipment. One train can carry what would take a long line of trucks.",
-          "Rail is the backbone of large-scale backline logistics."
-        ]
-      },
-      {
-        "heading": "Why trains matter",
-        "body": [
-          "When a front is consuming supply faster than trucks can deliver, rail is what keeps up. It concentrates huge throughput into a single coordinated run.",
-          "A well-run rail line can supply multiple regions from a central production hub."
-        ]
-      },
-      {
-        "heading": "How rail works",
-        "body": [
-          "Rail requires track, stations, and the discipline to keep lines clear and trains moving.",
+          "A Longrider takes one standard Shipping Container on its loading area. Each container holds up to 60 item crates. Count only the flatbeds available for this order.",
           {
             "list": [
-              "Load cars and containers at production hubs and depots",
-              "Run the train along established track to forward stations",
-              "Unload near the front, then hand crates to trucks for the last leg",
-              "Keep the line clear so trains are not blocked or abandoned"
+              "One locomotive and 14 flatbeds give 840 crate spaces. For 785 crates, load 13 full containers and put five crates in the last one. That leaves 55 spaces.",
+              "Two locomotives and 13 flatbeds give 780 spaces. Arrange a separate handoff for the extra five crates or revise the train before loading."
+            ]
+          },
+          "If the return route calls for a second locomotive, place one at each end. Only one driver can operate a locomotive on the train at a time."
+        ]
+      },
+      {
+        "heading": "Load the cars and check the route",
+        "body": [
+          {
+            "list": [
+              "Trace the route on Railway Tracks. A large train cannot use Small Gauge Railway Tracks, even where the two lines cross.",
+              "Bring the cars close together and use the coupling option between them. Check each flatbed before committing freight. Update 68 added coupling and decoupling entries to train car Action Logs.",
+              "Package the containers and load each onto a flatbed with a crane. Confirm a crane at the other end can reach the cars and the receiving depot’s loading area.",
+              "Put Coal in the Black Bolt’s inventory. From the driver’s seat, check the white route line at each fork."
             ]
           }
         ]
       },
       {
-        "heading": "Trains vs trucks vs ships",
+        "heading": "If a switch points the wrong way",
         "body": [
-          "Trains win on long overland bulk hauls. Trucks win on flexible short-range delivery, especially the dangerous last stretch to the front. Ships win across water.",
-          "Most efficient logistics chains the three together rather than relying on one."
-        ]
-      },
-      {
-        "heading": "Using trains responsibly",
-        "body": [
-          "Trains are shared, expensive infrastructure. Do not abandon one on the main line, do not block stations, and coordinate so two players are not running empty trains on the same route.",
-          "A blocked rail line can choke a whole faction's logistics."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Trains pair with Shipping and Containers for loading, Public Stockpiles for the destination, and Backline Regions for understanding routes."
+          "Stop before the fork and wait for every connected car to stop. The driver cannot dismount while any car is moving. Toggle the semaphore on foot, then check the line again from the locomotive.",
+          "At the destination, unload with a crane. For a Storage Depot handoff, place the container on the loading area and transfer the crates to the agreed stockpile. Confirm how many crates the next driver can collect."
         ]
       }
     ],
-    "mistake": "Abandoning a train mid-line or blocking a station. One stuck train can stall every shipment behind it.",
-    "tip": "Treat rail as shared infrastructure. Announce your route, keep moving, and clear the line when you are done.",
+    "tip": "If a flatbed stays behind when you start moving, check the coupling before loading more freight. If a second driver cannot enter the other locomotive, first check who is at the controls.",
+    "scope": "Foxhole 1.68 · Large trains carrying standard Shipping Containers. Both capacity examples assume the listed flatbeds are free for crates. They do not predict travel time.",
+    "lastUpdated": "2026-12-17",
+    "references": [
+      {
+        "label": "Siege Camp · Update 68 and hotfixes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "BMS Black Bolt · fuel and locomotive limits",
+        "url": "https://foxhole.wiki.gg/wiki/BMS_Black_Bolt"
+      },
+      {
+        "label": "BMS Longrider · crane loading and flatbed capacity",
+        "url": "https://foxhole.wiki.gg/wiki/BMS_Longrider"
+      },
+      {
+        "label": "Trains · track types, signals and train length",
+        "url": "https://foxhole.wiki.gg/wiki/Trains"
+      },
+      {
+        "label": "Shipping Container · inventory, stockpile and packaging",
+        "url": "https://foxhole.wiki.gg/wiki/Shipping_Container"
+      },
+      {
+        "label": "Storage Depot · loading area and stockpile controls",
+        "url": "https://foxhole.wiki.gg/wiki/Storage_Depot"
+      }
+    ],
     "related": [
       "logistics/shipping",
-      "logistics/public-stockpiles",
-      "maps/backline-regions",
-      "vehicles/logistics-trucks"
-    ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Rail mechanics and train capacities are refined between updates."
+      "logistics/scrap-to-frontline",
+      "logistics/public-stockpiles"
+    ]
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -166,6 +166,7 @@
       if (opts.modified) ld.dateModified = opts.modified;
       ld.publisher = { "@type": "Organization", "name": D.site.name };
     }
+    if (opts.schemaType === "CollectionPage" && opts.modified) ld.dateModified = opts.modified;
     var s = document.getElementById("jsonld");
     if (s) s.textContent = JSON.stringify(ld);
   }
@@ -205,6 +206,15 @@
   }
 
   /* ---------------- Detail / static page ---------------- */
+  function renderReferences(pg) {
+    if (!pg.references) return "";
+    return '<section class="section-block"><h2>Sources and scope</h2><p>' + esc(pg.scope) +
+      ' Updated <time datetime="' + esc(pg.lastUpdated) + '">' + esc(pg.lastUpdated) +
+      '</time>.</p><ul>' + pg.references.map(function (s) {
+        return '<li><a href="' + esc(s.url) + '">' + esc(s.label) + '</a></li>';
+      }).join("") + '</ul><a href="/contact/">Report a correction</a></section>';
+  }
+
   function renderDetailLike(entry) {
     var pg = entry.page;
     // The pre-rendered dispatch sheet contains the working paper checklist.
@@ -251,13 +261,7 @@
         '<p>' + esc(pg.tip) + '</p></div>';
     }
 
-    if (pg.references) {
-      html += '<section class="section-block"><h2>Sources and scope</h2><p>' + esc(pg.scope) +
-        ' Updated <time datetime="' + esc(pg.lastUpdated) + '">' + esc(pg.lastUpdated) +
-        '</time>.</p><ul>' + pg.references.map(function (s) {
-          return '<li><a href="' + esc(s.url) + '">' + esc(s.label) + '</a></li>';
-        }).join("") + '</ul><a href="/contact/">Report a correction</a></section>';
-    }
+    html += renderReferences(pg);
 
     // Related
     if (pg.related && pg.related.length) {
@@ -338,14 +342,20 @@
     html += '<span class="page-eyebrow">Section</span>';
     html += '<h1 class="page-title">' + esc(secMeta.label) + '</h1>';
     html += '<p class="page-tagline">' + esc(secMeta.blurb) + '</p>';
-    html += '<p class="page-summary">' + esc(sectionIntro(entry.sectionKey)) + '</p>';
+    html += '<p class="page-summary">' + esc(secMeta.summary || sectionIntro(entry.sectionKey)) + '</p>';
     html += '</div>';
-    html += mediaPanel(entry.sectionKey, secMeta.label);
-    html += '<div class="section-block"><h2>Pages in this section</h2>';
+    if (!secMeta.references) html += mediaPanel(entry.sectionKey, secMeta.label);
+    html += '<div class="section-block"><h2>' + (secMeta.sections ? 'Choose your next task' : 'Pages in this section') + '</h2>';
     html += cardGrid(arr.map(function (pg) {
       return { route: pg.route, title: pg.title, desc: pg.tagline || pg.summary, icon: pg.icon };
     }));
     html += '</div>';
+
+    (secMeta.sections || []).forEach(function (sec) {
+      html += '<section class="section-block"><h2>' + esc(sec.heading) + '</h2>' +
+        renderBody(sec.body) + '</section>';
+    });
+    html += renderReferences(secMeta);
 
     // sidebar
     var sb = document.getElementById("sidebar");
@@ -358,9 +368,9 @@
     main.innerHTML = html;
 
     setMeta({
-      title: secMeta.label + " — " + D.site.name,
-      description: "Foxhole " + secMeta.label + " guides: " + secMeta.blurb,
-      route: entry.route, schemaType: "CollectionPage"
+      title: secMeta.seoTitle || (secMeta.label + " — " + D.site.name),
+      description: secMeta.metaDescription || ("Foxhole " + secMeta.label + " guides: " + secMeta.blurb),
+      route: entry.route, schemaType: "CollectionPage", modified: secMeta.lastUpdated
     });
   }
 
@@ -368,7 +378,6 @@
     var intros = {
       guides: "Beginner-first walkthroughs that explain what to do, in what order, and why. Start here if Foxhole feels overwhelming.",
       factions: "Colonials and Wardens fight the same war with different equipment and culture. These pages help you choose without chasing balance rumours.",
-      logistics: "Logistics is Foxhole's signature system. Scrap becomes materials, materials become crates, and crates win wars.",
       combat: "Practical infantry and small-team fighting: positioning, cover, anti-tank work, medics, and reconnaissance.",
       weapons: "Role-based weapon guides. No giant stat dumps — just what each category is for and what a beginner should carry.",
       vehicles: "Vehicles are valuable and easily wasted. These pages frame them around crew discipline, fuel, repair, and retreat.",

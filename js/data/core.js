@@ -129,7 +129,63 @@
       "key": "logistics",
       "label": "Logistics",
       "icon": "crate",
-      "blurb": "Foxhole's signature supply system."
+      "blurb": "Start a supply run, check a shirt order or move cargo by sea and rail.",
+      "summary": "Ask what the receiver needs, where to leave it and whether the count is in crates or individual items. Check finished stock before you start making supplies.",
+      "seoTitle": "Foxhole Logistics Guide for Production, Delivery and Freight",
+      "metaDescription": "Turn a Foxhole supply request into a crate count. Choose a production guide, the truck planner, a depot handoff or a bulk shipping route.",
+      "sections": [
+        {
+          "heading": "A request for 35 shirts",
+          "body": [
+            "Suppose a base needs 35 more Soldier Supplies, often called shirts. One crate holds 10. Three crates would leave five shirts missing. Four supply 40, so confirm that the base wants the extra five.",
+            "If two crates are ready to send, make two more. At a standard Factory that costs 160 Basic Materials (Bmats). In the Scrap to Frontline planner, enter 35 for the shortage and 2 for ready crates. Enter only loose Bmats already at the Factory."
+          ]
+        },
+        {
+          "heading": "Where should the crates go?",
+          "body": [
+            {
+              "list": [
+                "For respawns at a base, submit the Soldier Supplies crates to its stockpile. The base receives individual shirts.",
+                "For a second driver to collect sealed crates, agree on a Storage Depot and stockpile. Confirm the number of crates left there.",
+                "For bulk freight, check for crane access at both ends. Use the shipping guide to load containers and the train guide to count flatbed cars."
+              ]
+            }
+          ]
+        }
+      ],
+      "scope": "Foxhole 1.68 · The order assumes full crates and a friendly destination. The example uses a standard Factory.",
+      "lastUpdated": "2026-12-17",
+      "references": [
+        {
+          "label": "Siege Camp · Update 68 and hotfixes",
+          "url": "https://www.foxholegame.com/post/update-68-release-notes"
+        },
+        {
+          "label": "Soldier Supplies · shirts per crate and respawns",
+          "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies"
+        },
+        {
+          "label": "Factory · Medical production costs",
+          "url": "https://foxhole.wiki.gg/wiki/Factory"
+        },
+        {
+          "label": "Stockpile · submitting crates to a base",
+          "url": "https://foxhole.wiki.gg/wiki/Stockpile"
+        },
+        {
+          "label": "Storage Depot · loading area and stockpile controls",
+          "url": "https://foxhole.wiki.gg/wiki/Storage_Depot"
+        },
+        {
+          "label": "Shipping Container · inventory, stockpile and packaging",
+          "url": "https://foxhole.wiki.gg/wiki/Shipping_Container"
+        },
+        {
+          "label": "BMS Longrider · crane loading and flatbed capacity",
+          "url": "https://foxhole.wiki.gg/wiki/BMS_Longrider"
+        }
+      ]
     },
     {
       "key": "combat",

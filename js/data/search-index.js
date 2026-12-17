@@ -125,7 +125,7 @@
     "eyebrow": "Section",
     "sectionKey": "logistics",
     "kind": "index",
-    "desc": "Foxhole's signature supply system."
+    "desc": "Start a supply run, check a shirt order or move cargo by sea and rail."
   },
   {
     "id": "logistics/scrap-to-frontline",
@@ -161,7 +161,7 @@
     "eyebrow": "Logistics",
     "sectionKey": "logistics",
     "kind": "detail",
-    "desc": "Moving supply in bulk, not by hand."
+    "desc": "Pack a Shipping Container and plan an Ironship load."
   },
   {
     "id": "logistics/trains",
@@ -170,7 +170,7 @@
     "eyebrow": "Logistics",
     "sectionKey": "logistics",
     "kind": "detail",
-    "desc": "Rail moves the war by the ton."
+    "desc": "Count BMS Longrider flatbeds and check the rail route."
   },
   {
     "id": "combat",
