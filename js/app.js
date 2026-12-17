@@ -142,7 +142,7 @@
   function setMeta(opts) {
     document.title = opts.title;
     var origin = D.site.origin;
-    var url = origin + (opts.route === "/" ? "/" : opts.route);
+    var url = origin + (opts.route.endsWith("/") || opts.route.endsWith(".html") ? opts.route : opts.route + "/");
     function meta(sel, attr, val) {
       var n = document.querySelector(sel);
       if (n) n.setAttribute(attr, val);

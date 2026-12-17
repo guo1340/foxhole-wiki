@@ -280,7 +280,7 @@ function renderPartial(name, values) {
 function pageHtml(route, rendered) {
   const title = rendered.title || `${D.site.name}`;
   const description = rendered.description || D.site.description;
-  const canonical = rendered.canonical || `${BASE_URL}${route === '/' ? '/' : route}`;
+  const canonical = rendered.canonical || BASE_URL + (route === '/404' || route.endsWith('/') || route.endsWith('.html') ? route : route + '/');
   const ogTitle = rendered.ogTitle || title;
   const ogDescription = rendered.ogDescription || description;
   const ogUrl = rendered.ogUrl || canonical;
