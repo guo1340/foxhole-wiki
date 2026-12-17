@@ -372,11 +372,16 @@ function outputPath(route) {
   return path.join(ROOT, route.slice(1), 'index.html');
 }
 
+// Directory pages are served at the trailing-slash URL. Leave files and fragments intact.
+function directPageLinks(html) {
+  return html.replace(/(<a\b[^>]*?\shref=["'])(\/[\w-]+(?:\/[\w-]+)*)(?=["'?#])/gi, '$1$2/');
+}
+
 function writeRoute(route) {
   const rendered = renderRoute(route === '/404' ? '/not-found' : route);
   const file = outputPath(route);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, pageHtml(route, rendered).replace(/[ \t]+$/gm, ''));
+  fs.writeFileSync(file, directPageLinks(pageHtml(route, rendered)).replace(/[ \t]+$/gm, ''));
 }
 
 routeList().forEach(writeRoute);

@@ -173,7 +173,7 @@
   function breadcrumb(trail) {
     var parts = trail.map(function (t, i) {
       if (i === trail.length - 1) return '<span>' + esc(t.label) + '</span>';
-      return '<a href="' + t.route + '" data-link>' + esc(t.label) + '</a>';
+      return '<a href="' + pageHref(t.route) + '" data-link>' + esc(t.label) + '</a>';
     });
     return '<nav class="breadcrumb" aria-label="Breadcrumb">' +
       parts.join('<span class="sep">/</span>') + '</nav>';
@@ -194,7 +194,7 @@
 
   function cardGrid(items) {
     return '<div class="card-grid">' + items.map(function (it) {
-      return '<a class="field-card" href="' + it.route + '" data-link>' +
+      return '<a class="field-card" href="' + pageHref(it.route) + '" data-link>' +
         '<span class="fc-ico">' + icon(it.icon) + '</span>' +
         '<h3>' + esc(it.title) + '</h3>' +
         '<p>' + esc(it.desc) + '</p>' +
@@ -338,7 +338,7 @@
     var sb = document.getElementById("sidebar");
     var sbHtml = '<div class="side-card"><h4>All Sections</h4>';
     sbHtml += D.sections.map(function (s) {
-      return '<div class="side-list"><a href="/' + s.key + '" data-link>' + esc(s.label) + '</a></div>';
+      return '<div class="side-list"><a href="/' + s.key + '/" data-link>' + esc(s.label) + '</a></div>';
     }).join("");
     sbHtml += '</div>' + adSlot();
     sb.innerHTML = sbHtml;
@@ -381,8 +381,8 @@
       '<h1>Foxhole Field Manual</h1>' +
       '<p class="hero-sub">' + esc(D.site.tagline) + '</p>' +
       '<div class="hero-cta">' +
-      '<a class="btn btn-primary" href="/guides/first-deployment" data-link>Start as a New Soldier</a>' +
-      '<a class="btn btn-ghost" href="/logistics" data-link>Learn Logistics</a>' +
+      '<a class="btn btn-primary" href="/guides/first-deployment/" data-link>Start as a New Soldier</a>' +
+      '<a class="btn btn-ghost" href="/logistics/" data-link>Learn Logistics</a>' +
       '<a class="btn btn-ghost" data-gwh-news="foxhole" href="https://gamewikihub.com/news/#foxhole">Foxhole News &rarr;</a>' +
       '</div></section>';
 
@@ -408,14 +408,14 @@
       '<h3>The war has a third dimension</h3>' +
       '<p>The Airborne update introduced aircraft, aviation logistics, paratroopers, and anti-air considerations. No region is fully secure just because the ground is held.</p>' +
       '<p>Update 64 focuses on ground counterplay against air, faction balance, maintenance, and performance and quality-of-life changes. Treat exact figures as provisional.</p>' +
-      '<p><a href="/airborne/overview" data-link>Read the Airborne overview &rsaquo;</a> &nbsp; ' +
-      '<a href="/updates" data-link>See update summaries &rsaquo;</a></p></div>';
+      '<p><a href="/airborne/overview/" data-link>Read the Airborne overview &rsaquo;</a> &nbsp; ' +
+      '<a href="/updates/" data-link>See update summaries &rsaquo;</a></p></div>';
 
     // sidebar
     var sb = document.getElementById("sidebar");
     var sbHtml = '<div class="side-card"><h4>Browse Sections</h4>';
     sbHtml += D.sections.map(function (s) {
-      return '<div class="side-list"><a href="/' + s.key + '" data-link>' + esc(s.label) + '</a></div>';
+      return '<div class="side-list"><a href="/' + s.key + '/" data-link>' + esc(s.label) + '</a></div>';
     }).join("");
     sbHtml += '</div>';
     sbHtml += adSlot();
@@ -496,6 +496,11 @@
       description: "The requested page could not be found.", route: "/" });
   }
 
+  // Use directory URLs in live search and filter results as well as in static pages.
+  function pageHref(href) {
+    return href.replace(/^(\/[\w-]+(?:\/[\w-]+)*)(?=[?#]|$)/, '$1/');
+  }
+
   /* ---------------- Side navigation ---------------- */
   function buildNav() {
     var nav = document.getElementById("sidenav");
@@ -520,14 +525,14 @@
     nav.innerHTML = html;
   }
   function navLink(route, label, ic) {
-    return '<a class="nav-link" data-link href="' + route + '">' +
+    return '<a class="nav-link" data-link href="' + pageHref(route) + '">' +
       '<span class="nav-ico">' + icon(ic) + '</span>' + esc(label) + '</a>';
   }
   function highlightNav(path) {
     var links = document.querySelectorAll(".nav-link");
     var top = "/" + (path.split("/")[1] || "");
     links.forEach(function (a) {
-      var href = a.getAttribute("href");
+      var href = a.getAttribute("href").replace(/\/$/, "") || "/";
       a.classList.toggle("active", href === path || (href === top && top !== "/"));
       if (path === "/" && href === "/") a.classList.add("active");
     });
@@ -540,7 +545,7 @@
       '<p style="color:var(--muted);font-size:.86rem;">A practical, unofficial field manual for the persistent war MMO Foxhole. Built for new and intermediate players.</p></div>';
     function colLinks(title, items) {
       return '<div><h4>' + esc(title) + '</h4><ul>' + items.map(function (it) {
-        return '<li><a href="' + it[1] + '" data-link>' + esc(it[0]) + '</a></li>';
+        return '<li><a href="' + pageHref(it[1]) + '" data-link>' + esc(it[0]) + '</a></li>';
       }).join("") + '</ul></div>';
     }
     var guides = colLinks("Guides", [
@@ -600,7 +605,7 @@
       return;
     }
     sResults.innerHTML = results.map(function (e, i) {
-      return '<a class="search-result" data-link data-idx="' + i + '" href="' + e.route + '">' +
+      return '<a class="search-result" data-link data-idx="' + i + '" href="' + pageHref(e.route) + '">' +
         '<span class="sr-cat">' + esc(e.eyebrow) + '</span>' +
         '<span class="sr-title">' + esc(e.title) + '</span> ' +
         '<span class="sr-desc">' + esc((e.desc || "").slice(0, 90)) + '</span></a>';
