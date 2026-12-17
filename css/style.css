@@ -516,7 +516,7 @@ body.is-ready .site-loader { display: none; }
   padding: 8px; min-height: 170px; max-height: 280px; overflow: hidden;
 }
 .ad-slot::before {
-  content: "Advertisement";
+  content: "Advertisements";
   display: block; text-align: center;
   font-family: var(--font-mono); font-size: .6rem; letter-spacing: .16em;
   text-transform: uppercase; color: var(--muted); margin-bottom: 6px;

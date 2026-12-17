@@ -181,8 +181,7 @@
       {
         "heading": "Reporting corrections",
         "body": [
-          "If a page here is wrong or out of date, that feedback is welcome. Because the game changes between updates, corrections keep the manual trustworthy.",
-          "When reporting, mention the page and what changed in game, so the fix can be verified against patch notes."
+          "Include the page URL, game version and a description of the correction. A public patch note or a screenshot with sensitive map and player details removed can help us verify the change."
         ]
       }
     ],

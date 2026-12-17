@@ -128,7 +128,7 @@
     });
   });
   register({ id: "updates", route: "/updates", title: "Updates", eyebrow: "Manual",
-    sectionKey: "static", kind: "updates", desc: "What the latest updates changed." });
+    sectionKey: "static", kind: "updates", desc: "Airborne and Update 64 in the field." });
   register({ id: "tips", route: "/tips", title: "Field Tips", eyebrow: "Manual",
     sectionKey: "static", kind: "tips", desc: "Quick practical tips for new soldiers." });
   register({ id: "home", route: "/", title: "Foxhole Field Manual", eyebrow: "Home",
@@ -220,6 +220,9 @@
     if (pg.tagline) html += '<p class="page-tagline">' + esc(pg.tagline) + '</p>';
     html += '<p class="page-summary">' + esc(pg.summary) + '</p>';
     html += '</div>';
+    if (pg.route === "/contact") {
+      html += '<p><a class="btn btn-primary" href="mailto:contact@gamewikihub.com?subject=Foxhole%20wiki">contact@gamewikihub.com</a></p>';
+    }
     html += mediaPanel(entry.sectionKey, pg.title);
 
     if (pg.teaches && pg.teaches.length) {
@@ -282,7 +285,7 @@
     }
 
     // Ad slot
-    html += adSlot();
+    if (["/contact", "/about", "/privacy-policy"].indexOf(pg.route) === -1) html += adSlot();
 
     // Sources / dossier
     if (pg.sources && pg.sources.length) {
@@ -380,6 +383,7 @@
       '<div class="hero-cta">' +
       '<a class="btn btn-primary" href="/guides/first-deployment" data-link>Start as a New Soldier</a>' +
       '<a class="btn btn-ghost" href="/logistics" data-link>Learn Logistics</a>' +
+      '<a class="btn btn-ghost" data-gwh-news="foxhole" href="https://gamewikihub.com/news/#foxhole">Foxhole News &rarr;</a>' +
       '</div></section>';
 
     // Start here
@@ -400,12 +404,12 @@
     })));
 
     // Update callout
-    html += '<div class="update-callout"><span class="uc-label">War Bulletin</span>' +
+    html += '<div class="update-callout"><span class="uc-label">Update archive</span>' +
       '<h3>The war has a third dimension</h3>' +
       '<p>The Airborne update introduced aircraft, aviation logistics, paratroopers, and anti-air considerations. No region is fully secure just because the ground is held.</p>' +
       '<p>Update 64 focuses on ground counterplay against air, faction balance, maintenance, and performance and quality-of-life changes. Treat exact figures as provisional.</p>' +
       '<p><a href="/airborne/overview" data-link>Read the Airborne overview &rsaquo;</a> &nbsp; ' +
-      '<a href="/updates" data-link>See all updates &rsaquo;</a></p></div>';
+      '<a href="/updates" data-link>See update summaries &rsaquo;</a></p></div>';
 
     // sidebar
     var sb = document.getElementById("sidebar");
@@ -441,8 +445,8 @@
     var html = breadcrumb([{ label: "Manual", route: "/" }, { label: "Updates", route: "/updates" }]);
     html += '<span class="page-eyebrow">Manual</span>';
     html += '<h1 class="page-title">Updates</h1>';
-    html += '<p class="page-tagline">What the latest changes mean for new players.</p>';
-    html += '<p class="page-summary">Foxhole evolves between updates. This page summarises recent major changes in practical terms. For exact patch notes and figures, always check the official sources.</p>';
+    html += '<p class="page-tagline">What Airborne and Update 64 changed for new players.</p>';
+    html += '<p class="page-summary"><a class="btn btn-primary" href="https://gamewikihub.com/news/#foxhole">Foxhole news &amp; updates &rarr;</a></p>';
     D.updates.forEach(function (u) {
       html += '<div class="update-entry"><span class="ue-date">' + esc(u.date) + '</span>' +
         '<h2 style="text-transform:uppercase;margin:4px 0 8px;">' + esc(u.title) + '</h2>' +
@@ -459,7 +463,7 @@
         }).join("") + '</div>';
     main.innerHTML = html;
     setMeta({ title: "Foxhole Updates — " + D.site.name,
-      description: "Practical summaries of recent Foxhole updates including Airborne and Update 64.",
+      description: "How Airborne and Update 64 changed aviation, logistics and ground defence in Foxhole.",
       route: "/updates", schemaType: "CollectionPage" });
   }
 

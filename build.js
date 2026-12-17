@@ -182,7 +182,7 @@ function buildSearchIndex() {
     eyebrow: 'Manual',
     sectionKey: 'static',
     kind: 'updates',
-    desc: 'What the latest updates changed.'
+    desc: 'Airborne and Update 64 in the field.'
   });
   index.push({
     id: 'tips',
@@ -318,7 +318,7 @@ function pageHtml(route, rendered) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428" crossorigin="anonymous"></script>
+  ${['/404', '/about', '/privacy-policy', '/contact'].includes(route) ? '' : '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428" crossorigin="anonymous"></script>'}
   <style>
     svg{display:block;max-width:100%;flex:none}
     .brand-mark,.brand-mark svg{width:34px;height:34px}
@@ -328,7 +328,7 @@ function pageHtml(route, rendered) {
     .search-btn svg{width:18px;height:18px}
     .search-input-row svg{width:20px;height:20px}
   </style>
-  <link rel="stylesheet" href="/css/style.css?v=foxhole-static-4" />
+  <link rel="stylesheet" href="/css/style.css?v=foxhole-static-5" />
   <noscript><style>body.is-loading .site-loader{display:none}body.is-loading .content{opacity:1;transform:none;pointer-events:auto}</style></noscript>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230d1117'/%3E%3Cpath d='M14 40 L32 14 L50 40 Z' fill='none' stroke='%23c9a45c' stroke-width='4'/%3E%3Cline x1='32' y1='22' x2='32' y2='40' stroke='%236f8f72' stroke-width='4'/%3E%3C/svg%3E" />
 </head>
@@ -360,6 +360,7 @@ function pageHtml(route, rendered) {
   <div class="nav-scrim" id="navScrim" hidden></div>
   <script>window.__GW_STATIC__ = true;</script>
 ${scriptTags()}
+  ${route === '/' ? '<script defer src="/js/hub-news.js"></script>' : ''}
 </body>
 </html>
 `;
@@ -375,7 +376,7 @@ function writeRoute(route) {
   const rendered = renderRoute(route === '/404' ? '/not-found' : route);
   const file = outputPath(route);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, pageHtml(route, rendered));
+  fs.writeFileSync(file, pageHtml(route, rendered).replace(/[ \t]+$/gm, ''));
 }
 
 routeList().forEach(writeRoute);

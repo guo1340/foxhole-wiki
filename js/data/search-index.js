@@ -665,7 +665,7 @@
     "eyebrow": "Manual",
     "sectionKey": "static",
     "kind": "updates",
-    "desc": "What the latest updates changed."
+    "desc": "Airborne and Update 64 in the field."
   },
   {
     "id": "tips",
