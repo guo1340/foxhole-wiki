@@ -184,6 +184,9 @@
   function renderBody(body) {
     return body.map(function (item) {
       if (typeof item === "string") return "<p>" + esc(item) + "</p>";
+      if (item && item.label && /^\/[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(item.route || "")) {
+        return '<p><a href="' + pageHref(item.route) + '" data-link>' + esc(item.label) + '</a></p>';
+      }
       if (item && item.list) {
         return "<ul>" + item.list.map(function (li) {
           return "<li>" + esc(li) + "</li>";

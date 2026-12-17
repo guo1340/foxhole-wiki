@@ -287,7 +287,7 @@
     "eyebrow": "Section",
     "sectionKey": "vehicles",
     "kind": "index",
-    "desc": "Trucks, armor, and crew discipline."
+    "desc": "Choose a truck, armored car, tank, half-track or field gun."
   },
   {
     "id": "vehicles/logistics-trucks",
@@ -314,7 +314,7 @@
     "eyebrow": "Vehicles",
     "sectionKey": "vehicles",
     "kind": "detail",
-    "desc": "Powerful, expensive, and easily lost."
+    "desc": "Count 40mm shells for a Devitt Mk. III or Falchion."
   },
   {
     "id": "vehicles/half-tracks",
@@ -332,7 +332,7 @@
     "eyebrow": "Vehicles",
     "sectionKey": "vehicles",
     "kind": "detail",
-    "desc": "Towed firepower for the line."
+    "desc": "Push or tow a Balfour Wolfhound 40mm."
   },
   {
     "id": "artillery",

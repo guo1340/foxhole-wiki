@@ -203,7 +203,106 @@
       "key": "vehicles",
       "label": "Vehicles",
       "icon": "truck",
-      "blurb": "Trucks, armor, and crew discipline."
+      "blurb": "Choose a truck, armored car, tank, half-track or field gun.",
+      "summary": "Ask the caller for a model, a destination and a job. A request for 40mm could mean a delivery of shells, a tank crew or a pair of players to push a gun.",
+      "seoTitle": "Foxhole Vehicles Guide for Drivers and Gun Crews",
+      "metaDescription": "Choose a Foxhole vehicle by cargo, weapon and available crew. Check a truckload of shirts or match 40mm ammunition to a tank or field gun.",
+      "sections": [
+        {
+          "heading": "What can your crew move?",
+          "body": [
+            "Suppose three Wardens are ready and the front asks for a 40mm gun. Find out whether they need a new crew or extra ammunition for a gun already in position.",
+            {
+              "list": [
+                "To fill every seat in a Devitt Mk. III tank, assign a driver, a gunner and a commander.",
+                "To push a Balfour Wolfhound 40mm, put one player on each side. The third can scout the route. Neither player on the gun can push it alone.",
+                "For a resupply run, confirm the receiving crew and the number of shells. Check whether the caller counted crates or individual rounds before collecting anything."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Which weapon is already on board?",
+          "body": [
+            "A T3 Xiphos or an O'Brien V.110 armored car carries a 7.92mm machine gun. Read the full name before loading the truck. The O'Brien V.101 Freeman uses 40mm shells.",
+            "On an HH-a Javelin or Niska Mk. I half-track, check the tripod mount first. The gunner needs a weapon installed there. Ask which weapon the crew chose before fetching ammunition."
+          ]
+        },
+        {
+          "heading": "Can one truck supply the crews and the base?",
+          "body": [
+            "A Dunne Transport has 15 inventory slots, as does the Colonial R-1 Hauler. Each ordinary item crate takes one. Suppose a Warden truck already has four occupied slots and needs to carry supplies to one base.",
+            {
+              "list": [
+                "The Devitt crew asks for 30 shells and the Wolfhound crew wants 20. Both take 40mm. Three crates of 20 bring 60 shells for the combined request of 50. Leave the extra 10 in the base stockpile.",
+                "The base also needs 72 Soldier Supplies, often called shirts. Each crate holds 10. Eight crates bring 80 shirts, eight more than requested.",
+                "The three shell crates and eight shirt crates use all 11 free slots. If another item takes a slot before departure, arrange a second trip or ask which cargo can wait."
+              ]
+            },
+            "To check only the shirts in the dispatch sheet, enter 72 requested, eight crates ready and zero loose Bmats. Allow eight free slots after reserving space for the shells. Dropping that to seven splits the shirts across two loads.",
+            {
+              "route": "/logistics/scrap-to-frontline",
+              "label": "Compare truckloads on the Soldier Supplies dispatch sheet"
+            }
+          ]
+        }
+      ],
+      "scope": "Foxhole 1.68 · Named vehicle models. The truck example assumes ordinary full crates for one base and no other deliveries.",
+      "lastUpdated": "2026-12-18",
+      "references": [
+        {
+          "label": "Siege Camp · Update 68 and hotfixes",
+          "url": "https://www.foxholegame.com/post/update-68-release-notes"
+        },
+        {
+          "label": "Devitt Mk. III · Warden crew and 40mm slot",
+          "url": "https://foxhole.wiki.gg/wiki/Devitt_Mk._III"
+        },
+        {
+          "label": "Balfour Wolfhound 40mm · pushing, reloading and towing",
+          "url": "https://foxhole.wiki.gg/wiki/Balfour_Wolfhound_40mm"
+        },
+        {
+          "label": "40mm · guns and shells per crate",
+          "url": "https://foxhole.wiki.gg/wiki/40mm"
+        },
+        {
+          "label": "T3 Xiphos · machine gun and ammunition",
+          "url": "https://foxhole.wiki.gg/wiki/T3_%E2%80%9CXiphos%E2%80%9D"
+        },
+        {
+          "label": "O'Brien V.110 · machine gun and ammunition",
+          "url": "https://foxhole.wiki.gg/wiki/O%27Brien_V.110"
+        },
+        {
+          "label": "V.101 Freeman · 40mm cannon",
+          "url": "https://foxhole.wiki.gg/wiki/O%27Brien_V.101_Freeman"
+        },
+        {
+          "label": "HH-a Javelin · tripod mount",
+          "url": "https://foxhole.wiki.gg/wiki/HH-a_%E2%80%9CJavelin%E2%80%9D"
+        },
+        {
+          "label": "Niska Mk. I · tripod mount",
+          "url": "https://foxhole.wiki.gg/wiki/Niska_Mk._I_Gun_Motor_Carriage"
+        },
+        {
+          "label": "R-1 Hauler · Colonial truck inventory",
+          "url": "https://foxhole.wiki.gg/wiki/R-1_Hauler"
+        },
+        {
+          "label": "Dunne Transport · Warden truck inventory and hitching",
+          "url": "https://foxhole.wiki.gg/wiki/Dunne_Transport"
+        },
+        {
+          "label": "Item crates · inventory slots and opening crates",
+          "url": "https://foxhole.wiki.gg/wiki/Crate"
+        },
+        {
+          "label": "Soldier Supplies · shirts per crate",
+          "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies"
+        }
+      ]
     },
     {
       "key": "artillery",

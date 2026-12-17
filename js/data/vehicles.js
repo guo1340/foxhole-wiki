@@ -148,79 +148,79 @@
     "section": "vehicles",
     "icon": "tank",
     "title": "Tanks",
-    "seoTitle": "Foxhole Tank Guide: Crew Discipline and Armour Use",
-    "metaDescription": "Foxhole tank guide: crewing armour, fuel and ammo, repair and retreat, and why you should never solo a tank.",
-    "tagline": "Powerful, expensive, and easily lost.",
-    "summary": "Tanks can dominate a frontline, but they are among the most expensive things logistics produces. A tank lost carelessly is hours of someone's work gone. Crew discipline is everything.",
-    "teaches": [
-      "What tanks bring to a fight",
-      "Why tanks need a crew",
-      "Fuel, ammo, and repair",
-      "When not to bring a tank"
-    ],
+    "seoTitle": "Foxhole Tank Guide for the Devitt Mk. III and Falchion",
+    "metaDescription": "Assign three tank seats and calculate how many 40mm shells fit a Warden Devitt Mk. III or Colonial Falchion before requesting another crate.",
+    "tagline": "Count 40mm shells for a Devitt Mk. III or Falchion.",
+    "summary": "Check the dedicated ammo slot before calling for two crates. The Warden Devitt Mk. III light tank holds 35 shells there. The Colonial 85K-b Falchion assault tank holds 45.",
     "sections": [
       {
-        "heading": "What tanks do",
+        "heading": "Who checks fuel and who counts shells?",
         "body": [
-          "Tanks bring heavy armour and firepower that can break infantry lines and duel other armour. A well-used tank can shift a frontline.",
-          "But that power comes with a cost the war pays whether the tank performs or not."
-        ]
-      },
-      {
-        "heading": "Why tanks need a crew",
-        "body": [
-          "Tanks are crew vehicles. A solo tank cannot drive, aim, spot, and manage repairs at once, and it is far easier to flank and kill.",
-          "Bring a proper crew, or do not bring the tank."
-        ]
-      },
-      {
-        "heading": "Fuel, ammo, and repair",
-        "body": [
-          "A tank is a logistics commitment that continues after it leaves the base.",
+          "Both tanks have three seats. Give each player a check to complete while the tank is still at the supply point.",
           {
             "list": [
-              "It needs fuel to operate and ammo to fight",
-              "It needs repair materials and somewhere to use them",
-              "It needs map awareness so it is not ambushed",
-              "It needs a planned retreat before it is committed"
+              "Seat 1 drives and can see the fuel level. Both models take Diesel or Petrol. Tell the commander whether you need to refuel.",
+              "Seat 2 controls the 40mm turret and handles firing and reloading. Report the shell count in the ammo slot separately from any round in the cannon.",
+              "Seat 3 commands. The commander can open the hatch to use binoculars. Pick a landmark for the driver to return to and confirm the gunner knows it."
             ]
           }
         ]
       },
       {
-        "heading": "When not to bring a tank",
+        "heading": "How much of the second crate do you need?",
         "body": [
-          "Do not pull a tank to 'try it', do not solo one into the front, and do not commit armour without knowing where it will repair and retreat.",
-          "A tank you cannot crew or protect is better left in the stockpile."
+          "Imagine your tank has 12 shells in its dedicated slot. You want to fill that slot and have two ordinary 40mm crates available. Each holds 20 shells. Nothing gets fired or reloaded during this check.",
+          {
+            "list": [
+              "Devitt Mk. III. There is room for 23 more shells. One crate brings the slot to 32. Take three more shells to reach 35, leaving 17 at the supply point.",
+              "Falchion. There is room for 33 more. After the first 20, take another 13 to reach 45, leaving seven at the supply point."
+            ]
+          },
+          "These are separate examples. In either case, submit the crates to an item stockpile that accepts 40mm before retrieving the individual shells. You cannot open the crates directly."
         ]
       },
       {
-        "heading": "Retreat and repair",
+        "heading": "What should you tell the next driver?",
         "body": [
-          "The best crews retreat damaged tanks to repair rather than fighting to destruction. A recovered tank fights again; a destroyed one is pure loss.",
-          "Know your fallback before you advance."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Tanks tie to How to Not Waste Supplies, Anti-Tank Basics for the threats they face, and Field Guns and Half-Tracks for combined armour play."
+          "If the Devitt now has 35 in its slot, tell logistics the tank is full and the stockpile has 17 left from your order. A driver who hears only that two crates arrived could count all 40 as spare ammunition.",
+          "If the next request is for a Wolfhound, the same 40mm shells fit its cannon. Confirm the vehicle name before using either tank capacity for another crew."
         ]
       }
     ],
-    "mistake": "Pulling an expensive tank, soloing it to the front, and losing it in minutes. That is hours of faction logistics destroyed.",
-    "tip": "Never commit a tank without a crew, a repair plan, and a retreat route. If you cannot answer all three, leave it.",
+    "tip": "A Devitt with 15 shells in the slot has room for exactly one full crate of 20. At 16, leave one shell in the stockpile.",
+    "scope": "Foxhole 1.68 · Standard Devitt Mk. III and 85K-b Falchion. Counts cover the dedicated ammo slot only, with no rounds moved to the gun.",
+    "references": [
+      {
+        "label": "Siege Camp · Update 68 and hotfixes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Devitt Mk. III · Warden crew and 40mm slot",
+        "url": "https://foxhole.wiki.gg/wiki/Devitt_Mk._III"
+      },
+      {
+        "label": "85K-b Falchion · Colonial crew and 40mm slot",
+        "url": "https://foxhole.wiki.gg/wiki/85K-b_%E2%80%9CFalchion%E2%80%9D"
+      },
+      {
+        "label": "40mm · guns and shells per crate",
+        "url": "https://foxhole.wiki.gg/wiki/40mm"
+      },
+      {
+        "label": "Item crates · inventory slots and opening crates",
+        "url": "https://foxhole.wiki.gg/wiki/Crate"
+      },
+      {
+        "label": "Balfour Wolfhound 40mm · pushing, reloading and towing",
+        "url": "https://foxhole.wiki.gg/wiki/Balfour_Wolfhound_40mm"
+      }
+    ],
+    "lastUpdated": "2026-12-18",
     "related": [
-      "guides/how-to-not-waste-supplies",
-      "combat/anti-tank",
       "vehicles/field-guns",
-      "vehicles/half-tracks"
-    ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Tank armour, weapons, and faction balance are actively tuned, including around Update 64."
+      "vehicles/logistics-trucks",
+      "logistics/public-stockpiles"
+    ]
   },
   {
     "slug": "half-tracks",
@@ -310,71 +310,82 @@
     "section": "vehicles",
     "icon": "shell",
     "title": "Field Guns",
-    "seoTitle": "Foxhole Field Guns Guide",
-    "metaDescription": "Foxhole field guns guide: towed and emplaced direct-fire guns, crew roles, and defensive use against armour.",
-    "tagline": "Towed firepower for the line.",
-    "summary": "Field guns are towed or emplaced direct-fire weapons that anchor defences and threaten armour. They hit hard but are slow to relocate, so positioning and crew coordination decide their value.",
-    "teaches": [
-      "What field guns are for",
-      "Towing and positioning",
-      "Crewing a field gun",
-      "Strengths and vulnerabilities"
-    ],
+    "seoTitle": "Foxhole Field Gun Guide for the Balfour Wolfhound 40mm",
+    "metaDescription": "Find out why a Wolfhound will not move. Check both crew positions, the reload and the tow connection before bringing a field gun forward.",
+    "tagline": "Push or tow a Balfour Wolfhound 40mm.",
+    "summary": "If the Wolfhound stops after a shot, ask whether the gunner is reloading. A reload holds the gun in place even with both players present. The gun itself needs no fuel.",
     "sections": [
       {
-        "heading": "What field guns do",
+        "heading": "Which side should you take?",
         "body": [
-          "Field guns deliver heavy direct fire, particularly against vehicles and fortifications. They are a powerful answer to armour and a strong anchor for a defensive position.",
-          "They are less about mobility and more about controlling an approach."
+          "On this Warden field cannon the driver stands on the left, the gunner on the right. The driver moves the gun. The gunner fires and reloads its 40mm cannon.",
+          "Both positions must be occupied to push. To swap jobs, get off the gun and take the other position. Someone standing on the metal spade at the back can ride along, but that leaves any empty crew position unfilled."
         ]
       },
       {
-        "heading": "Towing and positioning",
+        "heading": "Can three players move two guns?",
         "body": [
-          "Field guns are moved by towing them with a suitable vehicle. Because relocating is slow, the position you choose matters enormously.",
-          "Place them with good fields of fire over likely armour routes, with cover and a way to withdraw the gun if needed."
+          "Suppose you need to push two Wolfhounds at the same time. Each needs a driver and a gunner. Three players can move one gun and leave one player free. Wait for a fourth player before committing both.",
+          "If a gunner leaves to collect ammunition, call a halt or put the spare player on the right. Ask the replacement to confirm that the reload has finished before ordering movement."
         ]
       },
       {
-        "heading": "Crewing a field gun",
+        "heading": "When should the truck take over?",
         "body": [
-          "A field gun works best with a crew handling aiming, loading, and ammo supply, plus spotting and protection from nearby infantry.",
-          "An unsupported gun is easily flanked and lost."
+          "Check the towing rating before choosing a truck. The Wolfhound has a Light towed weight. A Dunne Leatherback 2a has Light towing power. A regular Dunne Transport has only Very Light towing power and will move very slowly with this gun.",
+          "Back the truck up until the rear hitch overlaps the coupler on the gun. Stand close to the joint and open the interaction menu to hitch them together. If that option is missing, check the alignment and your distance from the joint. An overencumbered truck cannot tow.",
+          "At the drop point, unhitch the gun and put the pair back on the gun. Check the approach for an open trench without a crossing. The Wolfhound cannot push straight across it. Choose the return path before the crew advances."
         ]
       },
       {
-        "heading": "Strengths and vulnerabilities",
+        "heading": "What can you load before leaving?",
         "body": [
-          "Field guns punch hard but are exposed: they have little protection for the crew and cannot reposition quickly under pressure.",
-          "Protect them with infantry and terrain, and do not leave them stranded forward when a line falls back."
-        ]
-      },
-      {
-        "heading": "When to use one",
-        "body": [
-          "Deploy field guns to defend an approach against armour or to add heavy fire to a static line. Avoid using them where the front is too fluid to keep them supported.",
-          "They reward prepared, deliberate defence."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Field guns connect to Anti-Tank Weapons, Anti-Tank Basics, and the Building section for the positions that protect them."
+          "The dedicated slot holds 40 shells. If it is empty, two ordinary crates of 20 supply exactly that many. Submit both to a stockpile that accepts 40mm, then retrieve the rounds. Count what is already in the slot before requesting another crate."
         ]
       }
     ],
-    "mistake": "Placing a field gun forward with no infantry support, then losing it when the position is flanked.",
-    "tip": "Choose the field gun's position as carefully as a builder chooses a bunker's. It cannot reposition quickly, so the first placement must be right.",
+    "tip": "Have the gunner call out the reload before it starts. If the crew needs to move first, agree on a stopping point for the reload.",
+    "scope": "Foxhole 1.68 · Warden Balfour Wolfhound 40mm on foot or behind a Warden truck. The crew example counts simultaneous pushes only.",
+    "lastUpdated": "2026-12-18",
+    "references": [
+      {
+        "label": "Siege Camp · Update 68 and hotfixes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Balfour Wolfhound 40mm · pushing, reloading and towing",
+        "url": "https://foxhole.wiki.gg/wiki/Balfour_Wolfhound_40mm"
+      },
+      {
+        "label": "Dunne Transport · Warden truck inventory and hitching",
+        "url": "https://foxhole.wiki.gg/wiki/Dunne_Transport"
+      },
+      {
+        "label": "Dunne Leatherback 2a · Light towing power",
+        "url": "https://foxhole.wiki.gg/wiki/Dunne_Leatherback_2a"
+      },
+      {
+        "label": "Towing · vehicle alignment and weight limits",
+        "url": "https://foxhole.wiki.gg/wiki/Towing"
+      },
+      {
+        "label": "Field weapons · crew movement and reloads",
+        "url": "https://foxhole.wiki.gg/wiki/Field_Weapons"
+      },
+      {
+        "label": "40mm · guns and shells per crate",
+        "url": "https://foxhole.wiki.gg/wiki/40mm"
+      },
+      {
+        "label": "Item crates · inventory slots and opening crates",
+        "url": "https://foxhole.wiki.gg/wiki/Crate"
+      }
+    ],
     "related": [
-      "weapons/anti-tank-weapons",
-      "combat/anti-tank",
-      "building/field-bases",
-      "artillery/howitzers"
-    ],
-    "sources": [
-      "official-wiki"
-    ],
-    "updateNotes": "Field gun types and balance are tuned between updates and vary by faction."
+      "vehicles/logistics-trucks",
+      "vehicles/tanks",
+      "logistics/public-stockpiles"
+    ]
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);
