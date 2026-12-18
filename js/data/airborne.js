@@ -80,77 +80,78 @@
     "icon": "aircraft",
     "title": "Aircraft Logistics",
     "seoTitle": "Foxhole Aircraft Logistics Guide",
-    "metaDescription": "Foxhole aircraft logistics guide: producing, fuelling, arming, and maintaining aircraft and the airfields they need.",
-    "tagline": "Keeping the air arm flying.",
-    "summary": "Aircraft are not free firepower. They have to be produced, fuelled, armed, maintained, and based somewhere. Aviation logistics is what keeps a faction's air arm in the sky.",
-    "teaches": [
-      "What aviation logistics involves",
-      "Why airfields and ground support matter",
-      "Keeping aircraft maintained and armed",
-      "Why pilots depend on a supply chain"
-    ],
+    "metaDescription": "Choose a Foxhole aircraft delivery by size. Calculate Refined Materials for new scouts, reserve Basic Materials for repairs and match parts to a larger aircraft.",
+    "tagline": "Ask for the aircraft model and the job before loading a truck.",
+    "summary": "A new scout needs Refined Materials at an Aircraft Hangar. A damaged scout needs Basic Materials there instead. For a fighter or heavy bomber, arrange a crate delivery to the Aircraft Depot and confirm the parts and fuel separately.",
     "sections": [
       {
-        "heading": "What aviation logistics is",
+        "heading": "Build or repair a scout",
         "body": [
-          "Aviation logistics is the supply chain dedicated to aircraft: producing them, fuelling them, arming them, repairing them, and keeping their bases stocked.",
-          "It is a specialised branch of the same logistics thinking the rest of the war runs on."
+          "Scout Aircraft and Amphibious Scout Aircraft are Tiny Aircraft. For a new one, check that your faction has researched the model. Clear the centre of the hangar and have a builder ready with a Hammer and 100 Refined Materials. Select the model and start building within 10 seconds or the blueprint disappears.",
+          "For a repair, park the scout inside the hangar, put 100 Basic Materials in the hangar inventory and use the repair button. The hangar can only repair models your faction can produce. Check that before hauling materials to a captured scout."
         ]
       },
       {
-        "heading": "Airfields and ground support",
+        "heading": "Pack for two builds and one repair",
         "body": [
-          "Aircraft operate from airfields and depend on ground support to rearm, refuel, and repair between sorties. An air arm with no functioning base behind it cannot sustain operations.",
-          "Securing and supplying airfields is itself an important job."
+          "Suppose the ground crew requests two new scouts and one eligible repair. The total is 200 Refined Materials and 100 Basic Materials. Count the two stocks separately.",
+          "If the crew already has 130 Refined and 120 Basic, bring 70 more Refined. After the three jobs, 20 Basic will remain. The surplus Basic cannot cover any of the Refined shortage.",
+          "A newly built scout starts with 5% Diesel. Check fuel before handing it over. Tiny Aircraft accept Diesel or Petrol."
         ]
       },
       {
-        "heading": "Maintaining and arming aircraft",
+        "heading": "Route a fighter or heavy bomber",
         "body": [
           {
             "list": [
-              "Aircraft need fuel for every sortie",
-              "They need the right munitions to perform their role",
-              "They need repair and maintenance after taking damage",
-              "Their airfields need to be stocked and defended"
+              "Confirm that the Large Assembly Station has the Aircraft Assembly upgrade. Package the resulting aircraft crate for transport to an Aircraft Depot.",
+              "Submit the crate to the depot. Right-click it in the stockpile to unpack it, then retrieve the aircraft. Check the parts list in the aircraft interface.",
+              "Request Small Aircraft Parts for a fighter or Large Aircraft Parts for a heavy bomber from an Aircraft Maintenance Factory. Confirm the faction as well as the size. Warden and Colonial parts are incompatible.",
+              "Bring the parts on a Material Pallet and submit them to the aircraft. Arrange Heavy Oil for both of these aircraft classes."
             ]
           }
         ]
       },
       {
-        "heading": "Why pilots depend on logistics",
+        "heading": "Hand the aircraft to the pilot",
         "body": [
-          "A pilot can only fly as long as the supply chain behind them holds. Ground crew, logistics players, and airfield defenders make sustained air operations possible.",
-          "Aviation logistics is a genuine, high-value role for players who do not want to fly."
-        ]
-      },
-      {
-        "heading": "Getting involved",
-        "body": [
-          "If aviation interests you but flying does not, aviation logistics and airfield support are the way in. They are essential and currently in demand.",
-          "Learn the ground side first; it makes you valuable immediately."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This builds on the Airborne Overview and connects to the wider Logistics section and Anti-Air for airfield defence."
+          "If the pilot cannot board a Tiny Aircraft, check for carried items. Only an equipped Flight Mask is allowed. For crew seats on Small and Large Aircraft, check for a Pilot Uniform. Confirm the fuel gauge and ammunition with the pilot before departure.",
+          {
+            "route": "/airborne/overview",
+            "label": "Review the Airborne overview"
+          }
         ]
       }
     ],
-    "mistake": "Producing aircraft with no fuel, munitions, or maintenance behind them. They fly once and then sit grounded.",
-    "tip": "If you want into aviation but not the cockpit, run aircraft logistics. Fuel, munitions, and airfield supply are always needed.",
-    "related": [
-      "airborne/overview",
-      "airborne/anti-air",
-      "logistics/refinery-factory-loop",
-      "facilities/production-chains"
-    ],
-    "sources": [
-      "official-wiki",
-      "foxhole-site"
-    ],
-    "updateNotes": "Aircraft production and logistics are recent systems, actively tuned around Update 64."
+    "mistake": "A depot pickup alone does not confirm that the correct parts and fuel have arrived. Ask the receiving crew to read back the size, faction and fuel before dispatch.",
+    "scope": "Foxhole Update 68 on PC. This example assumes a usable airfield and unlocked models. Counts exclude fuel, ammunition and infrastructure.",
+    "lastUpdated": "2026-12-18",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Aircraft_Hangar",
+        "label": "Scout construction, starting fuel and repair costs"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Aircraft",
+        "label": "Aircraft size, fuel, parts and boarding rules"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Aircraft_Depot",
+        "label": "Unpacking a stored crate"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Large_Assembly_Station",
+        "label": "Aircraft Assembly upgrade"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Aircraft_Maintenance_Factory",
+        "label": "Parts production"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp Update 68 notes"
+      }
+    ]
   },
   {
     "slug": "paratroopers",

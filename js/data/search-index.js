@@ -557,7 +557,7 @@
     "eyebrow": "Airborne",
     "sectionKey": "airborne",
     "kind": "detail",
-    "desc": "Keeping the air arm flying."
+    "desc": "Ask for the aircraft model and the job before loading a truck."
   },
   {
     "id": "airborne/paratroopers",
