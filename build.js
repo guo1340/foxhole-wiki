@@ -193,7 +193,7 @@ function buildSearchIndex() {
     eyebrow: 'Manual',
     sectionKey: 'static',
     kind: 'tips',
-    desc: 'Quick practical tips for new soldiers.'
+    desc: 'Pick a rifle kit, stop bleeding and count how many respawns a base can supply.'
   });
   index.push({
     id: 'home',
@@ -393,6 +393,7 @@ const urls = allRoutes
   .filter((route) => route !== '/404')
   .map((route) => {
     const article = route === '/' ? D.home
+      : route === '/tips' ? D.tipsGuide
       : D.logistics.concat(D.artillery, D.vehicles, D.guides).find((page) => page.route === route)
         || D.sections.find((section) => '/' + section.key === route);
     const updated = article?.lastUpdated ? `<lastmod>${article.lastUpdated}</lastmod>` : '';

@@ -674,7 +674,7 @@
     "eyebrow": "Manual",
     "sectionKey": "static",
     "kind": "tips",
-    "desc": "Quick practical tips for new soldiers."
+    "desc": "Pick a rifle kit, stop bleeding and count how many respawns a base can supply."
   },
   {
     "id": "home",

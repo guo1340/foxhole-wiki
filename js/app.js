@@ -130,7 +130,7 @@
   register({ id: "updates", route: "/updates", title: "Updates", eyebrow: "Manual",
     sectionKey: "static", kind: "updates", desc: "Airborne and Update 64 in the field." });
   register({ id: "tips", route: "/tips", title: "Field Tips", eyebrow: "Manual",
-    sectionKey: "static", kind: "tips", desc: "Quick practical tips for new soldiers." });
+    sectionKey: "static", kind: "tips", desc: "Pick a rifle kit, stop bleeding and count how many respawns a base can supply." });
   register({ id: "home", route: "/", title: "Foxhole Field Manual", eyebrow: "Home",
     sectionKey: "home", kind: "home", desc: D.site.tagline });
 
@@ -498,16 +498,18 @@
     var html = breadcrumb([{ label: "Manual", route: "/" }, { label: "Field Tips", route: "/tips" }]);
     html += '<span class="page-eyebrow">Manual</span>';
     html += '<h1 class="page-title">Field Tips</h1>';
-    html += '<p class="page-tagline">Quick lessons that take a war to learn the hard way.</p>';
-    html += '<p class="page-summary">A collection of short, practical reminders for new soldiers. Each one is expanded on somewhere in the manual.</p>';
+    html += '<p class="page-tagline">Leave shirts in the base stockpile.</p>';
+    html += '<p class="page-summary">The shirt icon means Soldier Supplies. Each respawn at that base uses one. You do not need to carry a shirt or wear it as a uniform.</p>';
     html += '<ul class="tips-list">' + D.tips.map(function (t) {
       return '<li><span class="tip-cat">' + esc(t.cat) + '</span>' + esc(t.text) + '</li>';
     }).join("") + '</ul>';
+    html += '<p><a data-link href="/logistics/scrap-to-frontline/">Plan a Soldier Supplies delivery</a></p>';
+    html += renderReferences(D.tipsGuide);
     document.getElementById("sidebar").innerHTML = adSlot();
     main.innerHTML = html;
     setMeta({ title: "Foxhole Field Tips — " + D.site.name,
-      description: "Quick practical Foxhole tips for new players on logistics, survival, and etiquette.",
-      route: "/tips", schemaType: "CollectionPage" });
+      description: "Pick a rifle kit, stop bleeding and count how many respawns a base can supply.",
+      route: "/tips", schemaType: "CollectionPage", modified: D.tipsGuide.lastUpdated });
   }
 
   /* ---------------- Not found ---------------- */

@@ -477,45 +477,51 @@
   ],
   "tips": [
     {
-      "cat": "First hour",
-      "text": "Spawn with a rifle, ammo, a bandage, and a few extra shirts. That basic loadout makes you useful immediately and costs the war almost nothing."
+      "cat": "Loadout",
+      "text": "Take one rifle, two magazines of matching ammunition and a bandage for a short first trip. Equip and load the rifle before leaving. Check the ammunition type if it will not load."
     },
     {
-      "cat": "Logistics",
-      "text": "A single full truck of basic materials delivered to the right base is often worth more than an hour of frontline shooting."
+      "cat": "Bleeding",
+      "text": "Use your bandage on yourself to stop bleeding. Check your health afterward. The bandage disappears once applied and restores no health, so seek a medic if you are still hurt."
     },
     {
-      "cat": "Survival",
-      "text": "Every death consumes a uniform from a base stockpile. Staying alive is itself a contribution to logistics."
+      "cat": "Spawn point",
+      "text": "Check which base you selected before moving on. Setting another spawn of the same type replaces the earlier one. If you meant to keep a particular forward spawn, check before changing it."
     },
     {
-      "cat": "Communication",
-      "text": "Use local and squad chat, and watch the map. Most coordination failures are information failures, not skill failures."
+      "cat": "Respawning",
+      "text": "Count shirts when players respawn at the base. Deploying there from the Home Region costs zero shirts. That means a successful deployment alone tells you nothing about the supply left for your next spawn."
     },
     {
-      "cat": "Vehicles",
-      "text": "Never solo an expensive vehicle into the front. Know where you will repair and where you will retreat before you drive."
+      "cat": "Stock check",
+      "text": "Suppose a base has 12 shirts. Three soldiers arrive from the Home Region and eight players respawn there. With no other changes, the base has 4 shirts left. Five more respawns would need one more shirt."
     },
     {
-      "cat": "Building",
-      "text": "A badly placed trench helps the enemy. If you are not sure where a structure should go, ask a builder before placing it."
-    },
-    {
-      "cat": "Artillery",
-      "text": "Firing artillery without a spotter mostly wastes shells. Pair up before you pull the gun."
-    },
-    {
-      "cat": "Etiquette",
-      "text": "Public stockpiles and public facilities belong to everyone. Take what you need for the front, not what you want for your garage."
-    },
-    {
-      "cat": "Airborne",
-      "text": "If you hear aircraft and you are near a base, the most useful thing you can do is crew an anti-air weapon, not stare at the sky."
-    },
-    {
-      "cat": "Maps",
-      "text": "Learn to read victory towns and supply lines before you learn weapon stats. Strategy beats trivia."
+      "cat": "Supply request",
+      "text": "Tell logistics which base needs Soldier Supplies and how many individual shirts remain. A crate holds 10. If all 10 reach that stockpile before anyone else respawns, the 4 become 14. After five more respawns, 9 remain."
     }
-  ]
+  ],
+  "tipsGuide": {
+    "scope": "Foxhole Update 68 on PC. This example assumes an active friendly base with no other stock changes. The equipment list is a suggested starting kit.",
+    "lastUpdated": "2026-12-18",
+    "references": [
+      {
+        "label": "First deployment, spawn types and basic kit",
+        "url": "https://foxhole.wiki.gg/wiki/Community_Guides/Getting_Started"
+      },
+      {
+        "label": "Bandage use and limits",
+        "url": "https://foxhole.wiki.gg/wiki/Bandages"
+      },
+      {
+        "label": "Shirts, crate size and respawn costs",
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies"
+      },
+      {
+        "label": "Siege Camp update notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ]
+  }
 });
 })(typeof window !== 'undefined' ? window : globalThis);
