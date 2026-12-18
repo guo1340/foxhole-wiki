@@ -7,57 +7,63 @@
     "route": "/getting-started",
     "title": "Getting Started",
     "icon": "helmet",
-    "seoTitle": "Getting Started in Foxhole: A New Player Orientation",
-    "metaDescription": "New to Foxhole? A short orientation to the persistent war, your first choices, and where to go next.",
+    "seoTitle": "Getting Started in Foxhole | Your First Group Task",
+    "metaDescription": "Start with a group you can reach and a job you can finish. Foxhole’s persistent war can last weeks, so leave a clear handoff when you log out.",
     "tagline": "Read this before your first war.",
-    "summary": "Foxhole is a persistent war MMO where thousands of players decide the outcome of a long campaign. You do not need to be good at shooting to matter. You need to understand the war well enough to be useful and not wasteful.",
+    "summary": "Start with a group you can reach and a job you can finish. Foxhole’s persistent war can last weeks, so leave a clear handoff when you log out.",
     "teaches": [
-      "What 'persistent war' actually means",
-      "The difference between matter-ing and shooting",
-      "How to pick a starting direction",
-      "Where to read next"
+      "Finding a task",
+      "Checking who needs it",
+      "Handing off unfinished work"
     ],
     "sections": [
       {
-        "heading": "What Foxhole is",
+        "heading": "Join a friend or find a task",
         "body": [
-          "Foxhole is not a match-based shooter. A single war runs for days or weeks across a large connected map, and everything players build, move, and lose carries forward until one side captures enough victory towns to win.",
-          "That persistence is the whole point. The truck you drove, the trench you dug, and the shirts you spent by dying all stay in the world and affect other players you will never meet."
+          "If friends are playing, ask their faction and meeting point before choosing. Joining alone? Ask for a task with a clear destination and a teammate who can confirm when it is done.",
+          {
+            "label": "Choose a side",
+            "route": "/factions"
+          }
         ]
       },
       {
-        "heading": "You do not have to be a great shot",
+        "heading": "Replace a vague offer with a specific question",
         "body": [
-          "Foxhole rewards reliability far more than reflexes. A player who delivers supplies, revives the wounded, or builds a solid base contributes more than a lone gunman who dies repeatedly.",
-          "If first-person combat is not your strength, logistics, medic work, and building are genuinely valuable jobs that win wars."
+          "Instead of asking who needs help, try “I can follow a driver on one supply run. Where do we meet, what are we carrying and who will receive it?” If you prefer combat, ask who can walk you from deployment to cover.",
+          {
+            "label": "Start with your first deployment",
+            "route": "/guides/first-deployment"
+          }
         ]
       },
       {
-        "heading": "Your first decisions",
+        "heading": "When you have to leave",
         "body": [
-          "You will choose a faction — Colonials or Wardens — and a starting region. Pick the faction your friends or regiment play first; equipment preference comes a distant second.",
-          "Once in the world, your first goal is simply to arrive at a frontline properly equipped and not become a drain on the base you spawned from."
-        ]
-      },
-      {
-        "heading": "Where to go next",
-        "body": [
-          "Read the First Deployment Guide for a step-by-step of your opening hour, then Frontline Basics for how to behave once you arrive.",
-          "If logistics interests you, the Logistics Quickstart explains the supply chain that everything else depends on."
+          "Give the next player a short status report. For example, “The first delivery arrived. The second is still at pickup. I have not confirmed another driver.” Ask someone to take over before the group counts on that second delivery.",
+          {
+            "label": "Choose your next walkthrough",
+            "route": "/guides"
+          }
         ]
       }
     ],
-    "mistake": "Treating Foxhole like a deathmatch. Dying for a marginal kill spends a uniform that someone else had to manufacture and deliver.",
-    "tip": "Spend your first war just being reliable. Show up equipped, follow the squad, and finish what you start. Mastery comes later.",
-    "related": [
-      "guides/first-deployment",
-      "guides/frontline-basics",
-      "factions/choosing-a-faction"
+    "mistake": null,
+    "tip": null,
+    "related": [],
+    "sources": [],
+    "references": [
+      {
+        "label": "Foxhole on Steam — player roles and logistics",
+        "url": "https://store.steampowered.com/app/505460/Foxhole/"
+      },
+      {
+        "label": "Siege Camp — Update 64",
+        "url": "https://www.foxholegame.com/post/update-64-release-notes"
+      }
     ],
-    "sources": [
-      "official-wiki",
-      "foxhole-site"
-    ]
+    "scope": "Steam describes the persistent war and available roles. Update 64 identifies Colonial and Warden equipment. The handoff is a sample conversation.",
+    "lastUpdated": "2026-12-18"
   },
   "about": {
     "slug": "about",
@@ -126,7 +132,7 @@
     "seoTitle": "Privacy Policy — Foxhole Field Manual",
     "metaDescription": "Privacy policy for the Foxhole Field Manual fan site.",
     "tagline": "How this fan site handles data.",
-    "summary": "This is a fan-made guide site. It collects no personal accounts and stores no login data. This page is a plain-language summary of how the site behaves.",
+    "summary": "Reading the manual requires no account. This page explains requests your browser makes and what happens when you contact GameWikiHub.",
     "teaches": [
       "What data the site does and does not collect",
       "How third-party services may apply",
@@ -136,8 +142,7 @@
       {
         "heading": "Information we collect",
         "body": [
-          "The Foxhole Field Manual does not require an account and does not ask for personal information. There is no login, comment system, or user profile.",
-          "Standard web request logs may be retained by the hosting provider for security and reliability purposes."
+          "Hosting providers may receive technical information such as your IP address, the requested page and the time of access. Your browser also connects to Google when it requests the Google Fonts stylesheets and fonts used by this site. Pages with images hosted by Steam can also send your browser’s requests to Steam’s image servers."
         ]
       },
       {
@@ -147,6 +152,7 @@
           {
             "adChoices": true
           },
+          "Where a privacy options control is available, use it to review your consent choices. Your browser’s site data settings also let you inspect or remove cookies and local storage.",
           "You can block cookies or clear site data in your browser. Clearing data may remove saved preferences and consent choices for that site.",
           "Outbound links to the official wiki, Reddit, Discord, and Steam are governed by those sites' privacy policies, not this one."
         ]
@@ -154,17 +160,30 @@
       {
         "heading": "Contact",
         "body": [
-          "Questions about this policy can be sent through the contact page. Because this is a fan project, responses are best-effort."
+          "Messages to GameWikiHub are forwarded to the operator’s private QQ mailbox. Only the site operator currently has access to that inbox. There is no routine deletion schedule, so correspondence may be kept indefinitely, subject to the mail provider’s own retention practices. The operator receives your email address and the content you send. Include the page URL and leave out unrelated personal details.",
+          {
+            "label": "Send a privacy question or request",
+            "route": "/contact"
+          }
         ]
       }
     ],
     "mistake": null,
     "tip": "This is an unofficial fan site and is not affiliated with Siege Camp, the developer of Foxhole.",
-    "related": [
-      "about",
-      "contact"
+    "related": [],
+    "sources": [],
+    "lastUpdated": "2026-12-18",
+    "references": [
+      {
+        "label": "Review or withdraw consent on GameWikiHub",
+        "url": "https://gamewikihub.com/privacy-policy#choices"
+      },
+      {
+        "label": "Google’s use of partner site data",
+        "url": "https://policies.google.com/technologies/partner-sites"
+      }
     ],
-    "sources": []
+    "scope": "This notice covers the Foxhole Field Manual."
   },
   "contact": {
     "slug": "contact",

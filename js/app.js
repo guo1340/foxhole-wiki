@@ -128,7 +128,7 @@
     });
   });
   register({ id: "updates", route: "/updates", title: "Updates", eyebrow: "Manual",
-    sectionKey: "static", kind: "updates", desc: "Airborne and Update 64 in the field." });
+    sectionKey: "static", kind: "updates", desc: "Aircraft and anti-air roles in Updates 68 and 64." });
   register({ id: "tips", route: "/tips", title: "Field Tips", eyebrow: "Manual",
     sectionKey: "static", kind: "tips", desc: "Pick a rifle kit, stop bleeding and count how many respawns a base can supply." });
   register({ id: "home", route: "/", title: "Foxhole Field Manual", eyebrow: "Home",
@@ -471,13 +471,14 @@
     var html = breadcrumb([{ label: "Manual", route: "/" }, { label: "Updates", route: "/updates" }]);
     html += '<span class="page-eyebrow">Manual</span>';
     html += '<h1 class="page-title">Updates</h1>';
-    html += '<p class="page-tagline">What Airborne and Update 64 changed for new players.</p>';
+    html += '<p class="page-tagline">Aircraft and anti-air roles in Updates 68 and 64.</p>';
     html += '<p class="page-summary"><a class="btn btn-primary" href="https://gamewikihub.com/news/#foxhole">Foxhole news &amp; updates &rarr;</a></p>';
     D.updates.forEach(function (u) {
       html += '<div class="update-entry"><span class="ue-date">' + esc(u.date) + '</span>' +
         '<h2 style="text-transform:uppercase;margin:4px 0 8px;">' + esc(u.title) + '</h2>' +
         u.body.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + '</div>';
     });
+    html += renderBody([{label: "Compare faction roles", route: "/factions"}]) + renderReferences(D.patchGuide);
     document.getElementById("sidebar").innerHTML =
       adSlot() +
       '<div class="side-card dossier"><h4>Patch Notes</h4>' +
@@ -489,8 +490,8 @@
         }).join("") + '</div>';
     main.innerHTML = html;
     setMeta({ title: "Foxhole Updates — " + D.site.name,
-      description: "How Airborne and Update 64 changed aviation, logistics and ground defence in Foxhole.",
-      route: "/updates", schemaType: "CollectionPage" });
+      description: "Identify aircraft and mobile anti-air roles from Foxhole Updates 68 and 64. Check which details to request from a crew.",
+      route: "/updates", schemaType: "CollectionPage", modified: D.patchGuide.lastUpdated });
   }
 
   /* ---------------- Tips ---------------- */

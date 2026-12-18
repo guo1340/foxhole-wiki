@@ -184,7 +184,7 @@ function buildSearchIndex() {
     eyebrow: 'Manual',
     sectionKey: 'static',
     kind: 'updates',
-    desc: 'Airborne and Update 64 in the field.'
+    desc: 'Aircraft and anti-air roles in Updates 68 and 64.'
   });
   index.push({
     id: 'tips',
@@ -393,6 +393,7 @@ const urls = allRoutes
   .filter((route) => route !== '/404')
   .map((route) => {
     const article = route === '/' ? D.home
+      : route === '/updates' ? D.patchGuide
       : route === '/tips' ? D.tipsGuide
       : D.staticPages[route.slice(1)] || D.logistics.concat(D.artillery, D.vehicles, D.guides, D.airborne).find((page) => page.route === route)
         || D.sections.find((section) => '/' + section.key === route);

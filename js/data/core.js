@@ -149,13 +149,84 @@
       "key": "guides",
       "label": "Guides",
       "icon": "book",
-      "blurb": "Beginner-first practical walkthroughs."
+      "blurb": "Beginner-first practical walkthroughs.",
+      "summary": "Choose a walkthrough by the problem in front of you. Start with deployment, check a supply request or give your group a clear handoff.",
+      "seoTitle": "Foxhole Beginner Guides | Pick Your Next Task",
+      "metaDescription": "Choose a walkthrough by the problem in front of you. Start with deployment, check a supply request or give your group a clear handoff.",
+      "sections": [
+        {
+          "heading": "Still choosing where to go?",
+          "body": [
+            "Ask the group which region they are in and where to meet. If you can see the destination but have never deployed, follow First Deployment. If you have arrived and cannot tell which direction to move, ask for a landmark before leaving the group.",
+            {
+              "label": "Follow the first deployment walkthrough",
+              "route": "/guides/first-deployment"
+            }
+          ]
+        },
+        {
+          "heading": "Two drivers answer the same request",
+          "body": [
+            "A teammate asks for eight crates. Another driver says “three on the way.” Check whether those three are for the same destination and item. If so, offer the remaining five. If the driver meant a different base, the original eight are still open.",
+            "Record who is carrying each load. Mark it received only when the destination confirms delivery. After a lost shipment, ask for the current shortfall before repeating the run.",
+            {
+              "label": "Use the delivery checklist",
+              "route": "/guides/logistics-quickstart"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "Foxhole on Steam — player roles and logistics",
+          "url": "https://store.steampowered.com/app/505460/Foxhole/"
+        }
+      ],
+      "scope": "Steam describes player-run supply lines. The dispatch exercise assumes no other deliveries or changes in demand.",
+      "lastUpdated": "2026-12-18"
     },
     {
       "key": "factions",
       "label": "Factions",
       "icon": "flag",
-      "blurb": "Colonials, Wardens, and how to choose."
+      "blurb": "Colonials, Wardens, and how to choose.",
+      "summary": "Choose the people you can play with first. If you are joining alone, compare what you want to do with the work a group can offer.",
+      "seoTitle": "Foxhole Factions | Choosing Colonials or Wardens",
+      "metaDescription": "Choose the people you can play with first. If you are joining alone, compare what you want to do with the work a group can offer.",
+      "sections": [
+        {
+          "heading": "A useful question for a recruiting group",
+          "body": [
+            "Ask what a new player can do on the next shift. Compare “we usually fly” with “we need someone tonight to bring fuel and learn the route.” If you want to learn logistics, the second invitation gives you a task and someone to ask for directions.",
+            {
+              "label": "Plan a first session with your group",
+              "route": "/getting-started"
+            }
+          ]
+        },
+        {
+          "heading": "Compare the job behind the equipment",
+          "body": [
+            "Take mobile air defence. Update 64 listed the Colonial HA-1 Sagaris and the Warden Sharkey-Devitt Birdeater Mk. I as anti-air light tanks. If that role appeals to you, ask whether a crew needs another player and whether the vehicle is available where they play. Neither name tells you which side is winning.",
+            {
+              "label": "Compare the faction guides",
+              "route": "/factions/choosing-a-faction"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "Siege Camp — Update 64",
+          "url": "https://www.foxholegame.com/post/update-64-release-notes"
+        },
+        {
+          "label": "Foxhole on Steam — player roles and logistics",
+          "url": "https://store.steampowered.com/app/505460/Foxhole/"
+        }
+      ],
+      "scope": "Equipment examples come from the Update 64 release notes. Availability and group schedules must be checked with players.",
+      "lastUpdated": "2026-12-18"
     },
     {
       "key": "logistics",
@@ -470,13 +541,83 @@
       "key": "facilities",
       "label": "Facilities",
       "icon": "factory",
-      "blurb": "Advanced production infrastructure."
+      "blurb": "Advanced production infrastructure.",
+      "summary": "Work backward from the pickup. Identify the missing input, a free route out and someone to receive the finished order before committing a shift.",
+      "seoTitle": "Foxhole Facilities | Plan a Shift and Hand Off Production",
+      "metaDescription": "Work backward from the pickup. Identify the missing input, a free route out and someone to receive the finished order before committing a shift.",
+      "sections": [
+        {
+          "heading": "When a larger order will have to wait",
+          "body": [
+            "Suppose two drivers have promised to collect five loads each. You can prepare seven identical loads before shift change. Three loads will be late. If the first driver needs a complete order, reserve five and ask the second whether two now and three later will help. Get a new pickup time before promising the remainder.",
+            {
+              "label": "Trace the inputs for the next batch",
+              "route": "/facilities/production-chains"
+            }
+          ]
+        },
+        {
+          "heading": "Find the delay before expanding",
+          "body": [
+            "Follow one load from incoming material to pickup. If the input is missing, ask the supplier for a delivery time. If the input is present but the line is idle, inspect the power and supply connections. If the output is piling up, ask a driver to move it before scheduling more.",
+            {
+              "label": "Check power and pipelines",
+              "route": "/facilities/power-and-pipelines"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "Foxhole on Steam — player roles and logistics",
+          "url": "https://store.steampowered.com/app/505460/Foxhole/"
+        }
+      ],
+      "scope": "Steam describes industrial production and shipping. The loads are fictional planning units of equal size. No production rate or vehicle capacity is assumed.",
+      "lastUpdated": "2026-12-18"
     },
     {
       "key": "naval",
       "label": "Naval",
       "icon": "ship",
-      "blurb": "Sea lanes, landings, and ships."
+      "blurb": "Sea lanes, landings, and ships.",
+      "summary": "Plan the transfer from ship to shore before sailing. Agree on the cargo, the receiving crew and a fallback if the landing changes.",
+      "seoTitle": "Foxhole Naval Logistics | Plan a Shore Delivery",
+      "metaDescription": "Plan the transfer from ship to shore before sailing. Agree on the cargo, the receiving crew and a fallback if the landing changes.",
+      "sections": [
+        {
+          "heading": "What is waiting at the far end?",
+          "body": [
+            "Siege Camp describes the BMS Bluefin in Update 54 as a storage ship for cargo including resource crates, packaged vehicles and ammunition. Ask the receiving group which load they can move inland first. If no one can handle the vehicle, arrange a suitable pickup before sending it.",
+            {
+              "label": "Review sea transport options",
+              "route": "/naval/logistics"
+            }
+          ]
+        },
+        {
+          "heading": "Keep a transfer count",
+          "body": [
+            "Suppose the shore team expects twelve crates. They confirm four at the beach and three more already inland. If the two counts cover different crates, five still need confirmation. If those three came from the four already reported, eight remain unconfirmed. Ask the receiver which count they meant before requesting a replacement shipment.",
+            {
+              "label": "Plan a landing with the shore team",
+              "route": "/naval/landing-operations"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "Siege Camp — Update 54",
+          "url": "https://www.foxholegame.com/post/update-54-release-notes"
+        },
+        {
+          "label": "Foxhole on Steam — player roles and logistics",
+          "url": "https://store.steampowered.com/app/505460/Foxhole/"
+        }
+      ],
+      "scope": "The ship example concerns its documented role at introduction. The count is a receipt exercise, independent of ship capacity.",
+      "lastUpdated": "2026-12-18"
     },
     {
       "key": "airborne",
@@ -540,7 +681,41 @@
       "key": "maps",
       "label": "Maps",
       "icon": "mappin",
-      "blurb": "Reading the war and its supply lines."
+      "blurb": "Reading the war and its supply lines.",
+      "summary": "Compare two routes to a requested drop. Use a landmark, a recent report and a fallback destination to decide when to turn around.",
+      "seoTitle": "Foxhole Map Guide | Check a Supply Route Before Departure",
+      "metaDescription": "Compare two routes to a requested drop. Use a landmark, a recent report and a fallback destination to decide when to turn around.",
+      "sections": [
+        {
+          "heading": "When a detour is quicker",
+          "body": [
+            "Imagine a direct trip of six minutes plus a possible bridge delay. A second route takes ten minutes with no delay. Four minutes of waiting makes them equal. If a driver ahead reports a six-minute wait, the direct trip would take twelve minutes. The detour saves two if it is still open.",
+            "Ask when the report was made and which direction the driver was travelling. Recheck at the last junction where both routes are available. If neither is confirmed safe, ask the recipient for another drop.",
+            {
+              "label": "Trace the route between supply points",
+              "route": "/maps/supply-lines"
+            }
+          ]
+        },
+        {
+          "heading": "Send a report another driver can use",
+          "body": [
+            "For example, tell your group “East approach to the bridge, heading west, blocked when I passed two minutes ago. South crossing unchecked.” A driver approaching from the opposite side can now decide whether to ask for another observation.",
+            {
+              "label": "Check map and radio basics",
+              "route": "/guides/map-intel-radio"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "Foxhole on Steam — player roles and logistics",
+          "url": "https://store.steampowered.com/app/505460/Foxhole/"
+        }
+      ],
+      "scope": "The route and timings are hypothetical and exclude loading and unloading. Steam describes the risk of interrupted supply lines.",
+      "lastUpdated": "2026-12-18"
     }
   ],
   "roles": [
@@ -627,24 +802,34 @@
   ],
   "updates": [
     {
-      "date": "Airborne Update",
-      "title": "Airborne — aircraft enter the war",
+      "date": "Update 68",
+      "title": "Ask which aircraft the crew means",
       "body": [
-        "The Airborne update added a full aviation layer to Foxhole. Aircraft now operate above the same persistent battlefield, which means a region is no longer secure just because the ground is held.",
-        "Aviation is its own logistics problem. Aircraft must be produced, fuelled, armed, maintained, and crewed, and they rely on airfields and ground support rather than flying as solo toys.",
-        "Paratroopers can be inserted behind a frontline, and anti-air weapons and radar intelligence became part of normal ground planning. New players should at least understand that the sky is now a threat axis, even if they never fly."
+        "Siege Camp lists the Colonial Daimon eO-1 Siren as a torpedo bomber and the Warden Tulka S2 Wyvern as a rocket aircraft. A request for aircraft support leaves the target unclear. Ask whether the crew is looking for a ship or a road convoy, then agree on the last sighting and its age."
       ]
     },
     {
-      "date": "Update 64 era",
-      "title": "Update 64 — ground counterplay and balance",
+      "date": "Update 64",
+      "title": "Recognise a mobile anti-air request",
       "body": [
-        "Update 64 focuses on giving ground forces better tools to answer aircraft, alongside faction balance passes, maintenance changes, and quality-of-life and performance work.",
-        "Exact values for anti-air, aircraft, and faction equipment shift during this period. Treat any specific number you read as provisional and confirm it against current patch notes.",
-        "The practical takeaway: anti-air coverage, radar/intel placement, and maintenance discipline matter more than they used to. Bases without air awareness are easier targets."
+        "The Colonial HA-1 Sagaris and Warden Sharkey-Devitt Birdeater Mk. I appear in the release notes as light tanks with anti-air guns. If someone reports a light tank near an airfield, ask for a model or a description of the weapon before assuming its role."
       ]
     }
   ],
+  "patchGuide": {
+    "lastUpdated": "2026-12-18",
+    "references": [
+      {
+        "label": "Siege Camp — Update 68",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Siege Camp — Update 64",
+        "url": "https://www.foxholegame.com/post/update-64-release-notes"
+      }
+    ],
+    "scope": "Selected equipment from two historical patches. Check the current build for later balance changes."
+  },
   "tips": [
     {
       "cat": "Loadout",

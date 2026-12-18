@@ -665,7 +665,7 @@
     "eyebrow": "Manual",
     "sectionKey": "static",
     "kind": "updates",
-    "desc": "Airborne and Update 64 in the field."
+    "desc": "Aircraft and anti-air roles in Updates 68 and 64."
   },
   {
     "id": "tips",
