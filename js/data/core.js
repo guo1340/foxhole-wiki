@@ -223,7 +223,45 @@
       "key": "combat",
       "label": "Combat",
       "icon": "crosshair",
-      "blurb": "Infantry and small-team fighting."
+      "blurb": "Infantry and small-team fighting.",
+      "summary": "Split two casualties between medics without wasting Blood Plasma. Check the cover indicator before committing to a rescue.",
+      "seoTitle": "Foxhole Combat Guide | Medic Coordination and Cover",
+      "metaDescription": "Split two casualties between medics without wasting Blood Plasma. Check the cover indicator before committing to a rescue.",
+      "sections": [
+        {
+          "heading": "Two patients and two last charges",
+          "body": [
+            "Imagine that two medics each have one Trauma Kit charge left. Two teammates are down beside a trench. Before starting a revive, call a specific patient, such as “I have the one by the ladder.” Ask the other medic to confirm the second.",
+            "A Trauma Kit uses Blood Plasma. Starting a revive spends a charge even if another medic finishes first. If both medics start on the same patient, both charges can be gone with the second patient still waiting. Splitting the attempts gives each patient a chance."
+          ]
+        },
+        {
+          "heading": "When to hold back",
+          "body": [
+            "Check the shield indicator when moving into cover. It can take about a second to appear. Treat the icon as a cue to check your position again, especially if fire is coming from the side. If you cannot reach the patient safely, tell the other medic where you stopped.",
+            {
+              "label": "Check the medic’s kit and revive steps",
+              "route": "/combat/medic-guide"
+            },
+            {
+              "label": "Read the guide to trenches and cover",
+              "route": "/combat/trenches-and-cover"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "Foxhole Wiki — Trauma Kit",
+          "url": "https://foxhole.wiki.gg/wiki/Trauma_Kit"
+        },
+        {
+          "label": "Foxhole Wiki — Cover",
+          "url": "https://foxhole.wiki.gg/wiki/Cover"
+        }
+      ],
+      "scope": "The two-patient scenario assumes one remaining charge per medic. An attempted revive does not guarantee survival.",
+      "lastUpdated": "2026-12-18"
     },
     {
       "key": "weapons",
@@ -340,13 +378,93 @@
       "key": "artillery",
       "label": "Artillery",
       "icon": "shell",
-      "blurb": "Indirect fire and crew coordination."
+      "blurb": "Indirect fire and crew coordination.",
+      "summary": "Check whose position a range call starts from. Work through two spotter positions, then choose a guide for mortars, spotting or counterbattery fire.",
+      "seoTitle": "Foxhole Artillery Guide | Spotter Distance and Gun Range",
+      "metaDescription": "Check whose position a range call starts from. Work through two spotter positions, then choose a guide for mortars, spotting or counterbattery fire.",
+      "sections": [
+        {
+          "heading": "The spotter calls 100 metres. What does the gunner need?",
+          "body": [
+            "Binoculars show distance and azimuth from the player using them. Ask the spotter where they stood before treating that distance as the gun’s range. Picture three points on one straight line on level ground.",
+            {
+              "list": [
+                "Spotter, gun, target. The gun is 30 metres ahead of the spotter, toward the target. Subtract 30 from 100. The target is 70 metres from the gun.",
+                "Gun, spotter, target. The gun is 30 metres behind the spotter. Add 30 to 100. The target is 130 metres from the gun."
+              ]
+            },
+            "Those answers differ by 60 metres even though the binocular reading stayed the same. If the spotter moves off that line, stop adding or subtracting. Recheck the bearing and distance from the gun’s position."
+          ]
+        },
+        {
+          "heading": "What to report after a shot",
+          "body": [
+            "Ask the crew to repeat the intended aim point. Check the weapon’s usable range. Wind and dispersion can move impacts away from the aim point, so call what you actually saw. If you lost sight of the landing area, tell the crew to hold while you get a view again.",
+            {
+              "label": "Practice calling impacts with the spotting guide",
+              "route": "/artillery/spotting"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "Foxhole Wiki — Binoculars",
+          "url": "https://foxhole.wiki.gg/wiki/Binoculars"
+        },
+        {
+          "label": "Foxhole Wiki — Artillery",
+          "url": "https://foxhole.wiki.gg/wiki/Artillery"
+        }
+      ],
+      "scope": "The distances illustrate geometry only. They do not guarantee that a particular gun can fire at either range.",
+      "lastUpdated": "2026-12-18"
     },
     {
       "key": "building",
       "label": "Building",
       "icon": "bunker",
-      "blurb": "Bases, trenches, and fortifications."
+      "blurb": "Bases, trenches, and fortifications.",
+      "summary": "Check bunker placement and upgrades before hauling Basic Materials. Compare a one-site and two-site Artillery Garrison order.",
+      "seoTitle": "Foxhole Building Guide | Budgeting a Tier 1 Artillery Garrison",
+      "metaDescription": "Check bunker placement and upgrades before hauling Basic Materials. Compare a one-site and two-site Artillery Garrison order.",
+      "sections": [
+        {
+          "heading": "Can both bunkers take the modification?",
+          "body": [
+            "Suppose a builder asks for two Tier 1 Artillery Garrisons on existing Tier 1 bunkers. Trace each connection through bunkers or trenches to a Bunker Base with Defensive Garrisons unlocked. Check the neighboring tiles as well.",
+            "A bunker touching a Bunker Base or Large Structure Foundation, even diagonally, cannot take this modification. Check structural integrity with the builder too. An Artillery Garrison lowers it."
+          ]
+        },
+        {
+          "heading": "You have 180 Basic Materials reserved",
+          "body": [
+            "Each eligible Tier 1 modification costs 120 Basic Materials and uses a Hammer. Count only the sites the builder still wants to modify.",
+            {
+              "list": [
+                "Both sites qualify. Two modifications cost 240. Ask for 60 more before promising the pair.",
+                "One site fails the placement check. One modification costs 120, leaving 60 available. Confirm a replacement site before ordering another load."
+              ]
+            },
+            {
+              "label": "Review bunker layout before expanding",
+              "route": "/building/bunkers"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "Foxhole Wiki — Artillery Garrison",
+          "url": "https://foxhole.wiki.gg/wiki/Artillery_Garrison"
+        },
+        {
+          "label": "Siege Camp — Update 61",
+          "url": "https://www.foxholegame.com/post/update-61-release-notes"
+        }
+      ],
+      "scope": "This example covers modifications only. It excludes initial construction, repairs and upkeep. Update 61 introduced the lower tiers. The wiki supplies the placement rules and cost.",
+      "lastUpdated": "2026-12-18"
     },
     {
       "key": "facilities",

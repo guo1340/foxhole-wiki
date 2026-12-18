@@ -65,50 +65,57 @@
     "route": "/about",
     "title": "About",
     "icon": "book",
-    "seoTitle": "About the Foxhole Field Manual",
-    "metaDescription": "What the Foxhole Field Manual is, who it is for, and how it differs from the official wiki.",
+    "seoTitle": "About the Foxhole Field Manual | GameWikiHub",
+    "metaDescription": "GameWikiHub publishes this independent player guide to Foxhole. Siege Camp develops Foxhole. This manual is unofficial.",
     "tagline": "What this site is and is not.",
-    "summary": "The Foxhole Field Manual is a practical guide site for new and intermediate players. It explains what to do and why it matters, rather than cataloguing every item and statistic.",
+    "summary": "GameWikiHub publishes this independent player guide to Foxhole. Siege Camp develops Foxhole. This manual is unofficial.",
     "teaches": [
-      "The purpose of this site",
-      "How it differs from the official wiki",
-      "How content is kept current"
+      "Who publishes this guide",
+      "How to interpret examples",
+      "Which details to check after a patch"
     ],
     "sections": [
       {
-        "heading": "Our goal",
+        "heading": "How to read a worked example",
         "body": [
-          "This site exists to turn an overwhelmed new player into a useful contributor as fast as possible. It is written like a field manual: opinionated, practical, and honest about etiquette and resource waste.",
-          "We do not try to replace the official wiki item by item. Where you need exact numbers, we point you to sources that track them."
+          "Start by separating the rule from the scenario. In our artillery guide, the binocular reading starts at the observer. The 30-metre gap between observer and gun is an invented example. Replace it with your own measurement before using the calculation.",
+          {
+            "label": "Compare the two spotter positions",
+            "route": "/artillery"
+          }
         ]
       },
       {
-        "heading": "How it differs from the official wiki",
+        "heading": "How to check a guide",
         "body": [
-          "The official wiki is an excellent reference for stats and mechanics. It is not designed to tell a beginner what to do first.",
-          "This manual fills that gap. It focuses on decisions, roles, and common mistakes, and links the official wiki where precise data is needed."
-        ]
-      },
-      {
-        "heading": "Keeping content current",
-        "body": [
-          "Foxhole changes between updates. We deliberately avoid printing exact figures that go stale, and we flag systems — like Airborne and Update 64 anti-air balance — that are actively shifting.",
-          "If something here contradicts current in-game behaviour, trust the game and the latest patch notes."
+          "We use AI assistance for editorial work, including checks against sources. Mistakes can survive a check. Look for a guide’s scope and references, then compare the game version in the source with your build.",
+          "If a patch changes a cost, check which item, tier and production method the notes refer to. A change to one recipe may leave another untouched. Send us the exact passage and the newer evidence if they disagree.",
+          {
+            "label": "Report a mismatch",
+            "route": "/contact"
+          }
         ]
       }
     ],
-    "mistake": "Assuming any guide, including this one, is perfectly up to date. Always sanity-check specifics against the current war.",
-    "tip": "Use this manual to learn how to think about the war, and the official wiki to look up exact values.",
+    "mistake": null,
+    "tip": null,
     "related": [
-      "getting-started",
-      "contact",
-      "updates"
+      "artillery/spotting",
+      "contact"
     ],
-    "sources": [
-      "official-wiki",
-      "foxhole-site",
-      "subreddit"
-    ]
+    "sources": [],
+    "references": [
+      {
+        "label": "Foxhole on Steam",
+        "url": "https://store.steampowered.com/app/505460/Foxhole/"
+      },
+      {
+        "label": "Siege Camp — Update 68",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ],
+    "scope": "Steam lists the developer. Update 68 is an example of a versioned source. Editorial methods describe GameWikiHub’s own process.",
+    "lastUpdated": "2026-12-18"
   },
   "privacy-policy": {
     "slug": "privacy-policy",
@@ -137,7 +144,9 @@
         "heading": "Third-party services",
         "body": [
           "Pages on this network load Google AdSense code. Google and other vendors use advertising cookies where permitted. These let Google and its partners show ads based on previous visits to this site or other websites. They may also process IP addresses and device identifiers to measure ads and detect fraud.",
-          {"adChoices": true},
+          {
+            "adChoices": true
+          },
           "You can block cookies or clear site data in your browser. Clearing data may remove saved preferences and consent choices for that site.",
           "Outbound links to the official wiki, Reddit, Discord, and Steam are governed by those sites' privacy policies, not this one."
         ]
@@ -163,40 +172,56 @@
     "route": "/contact",
     "title": "Contact",
     "icon": "radio",
-    "seoTitle": "Contact — Foxhole Field Manual",
-    "metaDescription": "How to reach the Foxhole Field Manual and where to get live Foxhole help.",
+    "seoTitle": "Contact the Foxhole Field Manual | Report a Correction",
+    "metaDescription": "Send GameWikiHub a guide correction, broken link or calculation error. Include enough context for another reader to reproduce it.",
     "tagline": "Corrections, questions, and live help.",
-    "summary": "The fastest way to get a Foxhole question answered is the live community. This page explains where to go for help and how to report a correction to this manual.",
+    "summary": "Send GameWikiHub a guide correction, broken link or calculation error. Include enough context for another reader to reproduce it.",
     "teaches": [
-      "Where to get live help",
-      "How to report an error",
-      "Why community channels are the best resource"
+      "What to send",
+      "How to describe a calculation",
+      "What to leave out"
     ],
     "sections": [
       {
-        "heading": "Getting live help",
+        "heading": "What to include in a correction",
         "body": [
-          "For real-time answers — current war status, faction-specific questions, finding a regiment — the official Foxhole Discord and the r/foxholegame subreddit are the best resources.",
-          "In game, local and squad chat are full of veterans who will help a new player who asks clearly and politely."
+          {
+            "list": [
+              "Copy the page address, section heading and the exact sentence or link that needs attention.",
+              "Give the game build and relevant item, tier or vehicle variant. For a calculation, include your inputs, our result and your expected result with units.",
+              "Link the relevant patch note or public reference. If you have only an observation, say what you tried and what you saw."
+            ]
+          }
         ]
       },
       {
-        "heading": "Reporting corrections",
+        "heading": "Example of a useful report",
         "body": [
-          "Include the page URL, game version and a description of the correction. A public patch note or a screenshot with sensitive map and player details removed can help us verify the change."
+          "“On the artillery page, I put the gun 30 metres ahead of the observer. The target is 100 metres from the observer on the same line. I get 70 metres from the gun. Does the diagram I drew have the order right?”",
+          "Use a sketch with invented distances. Leave out live map coordinates, private chat, player names and account details."
+        ]
+      },
+      {
+        "heading": "For help during a match",
+        "body": [
+          "Ask your squad for immediate coordination. This mailbox is for editorial feedback. We cannot provide live game support or account recovery."
         ]
       }
     ],
     "mistake": null,
-    "tip": "Veterans respond well to specific, polite questions. 'Where do I take this truck of bmats?' gets a better answer than 'what do I do?'.",
+    "tip": null,
     "related": [
-      "about",
-      "guides/regiments-and-communication"
+      "about"
     ],
-    "sources": [
-      "discord",
-      "subreddit"
-    ]
+    "sources": [],
+    "references": [
+      {
+        "label": "Siege Camp — Update 68",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ],
+    "scope": "The linked release notes are an example of evidence to include. The sample question uses fictional positions.",
+    "lastUpdated": "2026-12-18"
   }
 };
 })(typeof window !== 'undefined' ? window : globalThis);

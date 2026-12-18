@@ -668,3 +668,5 @@ body.is-ready .site-loader { display: none; }
 @media (max-width: 480px) {
   .footer-inner { grid-template-columns: 1fr; }
 }
+
+#main .btn[href^="mailto:"] { max-width: 100%; overflow-wrap: anywhere; white-space: normal; display: inline-block; }
