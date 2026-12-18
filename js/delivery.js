@@ -28,7 +28,14 @@
     return { send, extra, make, orders, cost, refine, salvage, rawLoads, materialLoads, deliveryLoads };
   }
 
-  if (typeof module !== 'undefined' && module.exports) module.exports = { plan };
+  function pack(total, capacity) {
+    const full = Math.floor(total / capacity);
+    const last = total % capacity;
+    if (!full) return last ? String(last) : 'skip';
+    return (full === 1 ? String(capacity) : full.toLocaleString('en-US') + ' × ' + capacity.toLocaleString('en-US')) +
+      (last ? ' + ' + last.toLocaleString('en-US') : '');
+  }
+  if (typeof module !== 'undefined' && module.exports) module.exports = { plan, pack };
   if (typeof document === 'undefined') return;
   const form = document.getElementById('delivery-form');
   if (!form) return;
@@ -59,6 +66,14 @@
       return;
     }
     const values = plan(data);
+    const manifest = document.getElementById('delivery-manifest');
+    if (manifest) {
+      manifest.hidden = !values.send;
+      manifest.textContent = 'Salvage: ' + pack(values.salvage, data.slots * 100) +
+        ' · Loose Bmats: ' + pack(values.refine, data.slots * 100) +
+        ' · Medical orders (crates): ' + pack(values.make, 4) +
+        ' · Base runs (crates): ' + pack(values.send, data.slots);
+    }
     const fmt = n => n.toLocaleString('en-US');
     for (const el of result.querySelectorAll('[data-result]')) {
       el.textContent = fmt(values[el.dataset.result]);

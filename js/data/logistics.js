@@ -28,6 +28,14 @@
         ]
       },
       {
+        "heading": "Split the last run between drivers",
+        "body": [
+          "Read 3 × 4 + 2 on the sheet as three full orders of four crates followed by one order of two. The same notation on a truck leg gives the full loads first and any smaller load last.",
+          "Suppose the second driver has just two free slots and the first has 14. Keep the sheet at 14 for the first truck. Its final leg reads 14 + 2. The second driver can take that last load. Agree on a message such as “North base, 14 crates with Red, 2 with Blue, 16 total.”",
+          "If Blue can carry only one crate, those two trucks can move 150 shirts together on the first trip. The base still needs seven. Reserve the last crate for another trip. If Blue is delayed, ask whether that crate is already on the road before making a replacement."
+        ]
+      },
+      {
         "heading": "Where to collect each load",
         "body": [
           "Mine Salvage at a Salvage Field with a Hammer. At the Refinery choose the Basic Materials recipe. Use Personal output if you intend to collect the materials yourself. Retrieve them loose and bring them to the Factory.",
@@ -45,7 +53,7 @@
     ],
     "tip": "Carrying one slot of other cargo? With 14 free slots, split the example’s 16 crates into 14 and two. The final leg still takes two runs, but the second truck has less spare room.",
     "scope": "Foxhole 1.68 · Standard Factory and loose material loads. The example assumes all finished crates are gathered at one dispatch point.",
-    "lastUpdated": "2026-12-17",
+    "lastUpdated": "2026-12-18",
     "references": [
       {
         "label": "Update 68 release notes from Siege Camp",
