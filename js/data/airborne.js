@@ -236,79 +236,69 @@
     "section": "airborne",
     "icon": "crosshair",
     "title": "Anti-Air",
-    "seoTitle": "Foxhole Anti-Air Guide",
-    "metaDescription": "Foxhole anti-air guide: defending against aircraft with anti-air weapons, radar, and ground awareness.",
+    "seoTitle": "Foxhole Anti-Air | Why the gun stays quiet in Update 68",
+    "metaDescription": "Compare the Air Raid Siren, Radar Bunker and automated Anti-Air Gun in Foxhole. Check the garrison flag and the 90-second warning reset.",
     "tagline": "Answering the threat from above.",
-    "summary": "Anti-air is how the ground war fights back against aircraft. With the Airborne update, anti-air weapons, radar, and air awareness became part of defending any position that matters.",
+    "summary": "In Foxhole, a siren can sound while the Anti-Air Gun stays quiet. Check the large flag on the gun first. An active garrison fires automatically.",
     "teaches": [
-      "What anti-air does",
-      "Anti-air weapons and radar",
-      "Why air awareness is everyone's job",
-      "Defending bases against aircraft"
+      "What the flag tells you",
+      "Why the siren and map can disagree",
+      "When warning shots return"
     ],
     "sections": [
       {
-        "heading": "What anti-air does",
+        "heading": "Which object are you looking at?",
         "body": [
-          "Anti-air weapons threaten and destroy enemy aircraft, denying them free rein over your positions. Effective anti-air makes the sky dangerous for the enemy's pilots.",
-          "It is the ground war's primary counter to aviation."
+          "Find the world structure named Anti-Air Gun. The large flag above it indicates an active garrison. With that flag up, the game fires the gun for your faction. If you see no large flag, report the inactive garrison instead of asking another player to sit at the controls.",
+          "The Air Raid Siren is a different item mounted on a tripod. It warns of enemy aircraft within 500 in-game meters, with an exception for scout aircraft. A silent siren cannot rule out a scout."
         ]
       },
       {
-        "heading": "Anti-air weapons and radar",
+        "heading": "Why did the alert sound without gunfire?",
         "body": [
-          "Anti-air ranges from weapons that engage aircraft directly to radar and detection structures that warn of incoming air activity. Detection and firepower work together.",
-          "Radar turns a surprise air attack into an expected one, which is half the defence."
+          "Suppose a siren and a garrisoned gun are side by side. An enemy bomber appears 300 meters from both in the same region. That is inside the siren’s 500-meter radius but still 75 meters beyond the gun’s listed 225-meter range. The two objects can both be working.",
+          "If you are checking the air intel map, look at the Radar Bunker separately. It needs power and covers a cone in its own region. A marker outside that cone or across the region border is a poor test of that bunker."
         ]
       },
       {
-        "heading": "Why air awareness is everyone's job",
+        "heading": "Will the next aircraft get warning shots?",
         "body": [
-          "Every player near a base contributes to air defence by noticing aircraft and responding. If you hear or see aircraft and a base has anti-air, crewing it is more useful than watching.",
-          "Air defence is a shared frontline responsibility, not a niche specialism."
-        ]
-      },
-      {
-        "heading": "Defending bases against aircraft",
-        "body": [
-          {
-            "list": [
-              "Place anti-air to cover the bases and approaches that matter",
-              "Use radar and intel to get early warning",
-              "Keep anti-air positions crewed when air threat is active",
-              "Maintain and resupply anti-air like any other weapon"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "A note on balance",
-        "body": [
-          "The balance between aircraft and anti-air is actively being tuned, particularly around Update 64, which emphasises ground counterplay against air. Specific values shift between patches.",
-          "Focus on the principle: bases without air awareness are easier targets."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Anti-air connects to the Airborne Overview, Aircraft Logistics, and the Map, Intel, and Radio guide for detection."
+          "A fresh warning sequence starts with three warning shots before accurate fire. Once accurate fire has begun, Update 68 requires 90 seconds without firing to return to the warning sequence.",
+          "Start the clock at the last shot. If the gun has been quiet for 70 seconds, it still needs 20 more. Suppose it fires again then. At the original 90-second mark, the new quiet period is only 20 seconds old. The reset now falls at second 160 if this gun does not fire again.",
+          "Use 2.5 seconds as the Update 68 interval between shots. The older three-second interval still appears in the wiki entry. Siege Camp’s release notes explicitly replace that value."
         ]
       }
     ],
-    "mistake": "Leaving anti-air weapons uncrewed while aircraft attack. Unused air defence protects nothing.",
-    "tip": "If aircraft are active and a base has anti-air, crew it. Air defence only works when someone is at the controls.",
+    "mistake": "Assuming any warning sound means the gun is already shooting. Check which game object produced the alert.",
+    "tip": "Tell your faction what you checked. For example, “Siren sounding, large flag up, no shots heard.” Keep guesses about the cause separate.",
     "related": [
       "airborne/overview",
       "airborne/aircraft-logistics",
       "guides/map-intel-radio",
       "building/bunkers"
     ],
-    "sources": [
-      "official-wiki",
-      "foxhole-site",
-      "steam-news"
+    "sources": [],
+    "updateNotes": "Foxhole Update 68 changed the interval between shots and the time needed to return to warning fire.",
+    "references": [
+      {
+        "label": "Siege Camp · Update 68 balance changes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      },
+      {
+        "label": "Foxhole Wiki · Anti-Air Gun garrison and warning shots",
+        "url": "https://foxhole.wiki.gg/wiki/Anti-Air_Gun"
+      },
+      {
+        "label": "Foxhole Wiki · Air Raid Siren and scout exception",
+        "url": "https://foxhole.wiki.gg/wiki/Air_Raid_Siren"
+      },
+      {
+        "label": "Foxhole Wiki · Radar Bunker power and map coverage",
+        "url": "https://foxhole.wiki.gg/wiki/Radar"
+      }
     ],
-    "updateNotes": "Anti-air and air-ground balance is a primary focus of Update 64; confirm specifics against current patch notes."
+    "scope": "Foxhole on PC, Update 68. This guide covers the automated Anti-Air Gun world structure. Other weapons with anti-air modes have separate controls.",
+    "lastUpdated": "2026-12-18"
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);
