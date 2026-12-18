@@ -193,6 +193,7 @@
           return "<li>" + esc(li) + "</li>";
         }).join("") + "</ul>";
       }
+      if (item && item.adChoices === true) return '<p>You can turn off personalized ads in <a href="https://www.google.com/settings/ads">Google Ads Settings</a>. This does not turn off all ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses site data</a> and <a href="https://optout.aboutads.info/">choices for participating third parties</a>.</p>';
       if (item && item.sub) return "<h3>" + esc(item.sub) + "</h3>";
       return "";
     }).join("");

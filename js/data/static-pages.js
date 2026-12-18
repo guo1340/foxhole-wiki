@@ -136,7 +136,9 @@
       {
         "heading": "Third-party services",
         "body": [
-          "If advertising or analytics are enabled by the operator, those third parties may set their own cookies and collect usage data under their own policies.",
+          "Pages on this network load Google AdSense code. Google and other vendors use advertising cookies where permitted. These let Google and its partners show ads based on previous visits to this site or other websites. They may also process IP addresses and device identifiers to measure ads and detect fraud.",
+          {"adChoices": true},
+          "You can block cookies or clear site data in your browser. Clearing data may remove saved preferences and consent choices for that site.",
           "Outbound links to the official wiki, Reddit, Discord, and Steam are governed by those sites' privacy policies, not this one."
         ]
       },
