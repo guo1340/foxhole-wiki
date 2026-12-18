@@ -6,3 +6,4 @@ wrangler.jsonc
 node_modules
 foxhole_wiki_content_blueprint.md
 404.html
+/.github/
