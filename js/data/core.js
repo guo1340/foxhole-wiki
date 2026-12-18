@@ -364,7 +364,59 @@
       "key": "airborne",
       "label": "Airborne",
       "icon": "aircraft",
-      "blurb": "Aircraft, paratroopers, and anti-air."
+      "blurb": "Aircraft, paratroopers, and anti-air.",
+      "summary": "Ask whether the crew needs a new plane, repairs to one already parked, or support for a drop. For an aircraft order, get the exact model and the job before you load the truck.",
+      "seoTitle": "Foxhole Airborne Guide | Hangar Orders, Drops and Anti-Air",
+      "metaDescription": "Split a Foxhole hangar order into Refined and Basic Materials. Check a sample build and two repairs, plan a squad drop or report an Anti-Air Gun.",
+      "sections": [
+        {
+          "heading": "One build and two repairs",
+          "body": [
+            "Suppose your faction has researched the Luminary Mk. IV Herald and the crew wants one built at an operational Aircraft Hangar. Two eligible damaged scouts are also coming back for repair. Ask the crew to keep two separate counts.",
+            {
+              "list": [
+                "New aircraft. The Herald needs 100 Refined Materials. If the builder has 35 ready, bring 65 more. The builder uses a Hammer and carries the materials in their backpack.",
+                "Repairs. Each eligible scout needs 100 Basic Materials in the hangar inventory. With 120 already there, the crew can fix one plane and will have 20 left. Bring 80 more for the second repair."
+              ]
+            },
+            "Confirm the handoff as 65 Refined for the builder and 80 Basic for the hangar. A single total would hide which job can start. Count only stock reserved for this order. Fuel, ammunition and rebuilding a destroyed hangar are separate.",
+            "Check the model again if the crew asks for a different plane. For a repair, confirm your faction can produce it and have the pilot park inside before using the repair button."
+          ]
+        },
+        {
+          "heading": "What to ask before a drop",
+          "body": [
+            "If the request is for a squad drop behind enemy lines, ask the organizer for the meeting point, the intended landing area and a regroup point. Read Paratroopers for the passenger role. For a general introduction to pilots and ground crews, start with Airborne Overview."
+          ]
+        },
+        {
+          "heading": "A useful report from the ground",
+          "body": [
+            "For a fixed Anti-Air Gun, identify the town and whether the large garrison flag is up. Record when that specific gun last fired. Update 68 requires 90 seconds without firing after accurate fire has begun before warning shots return.",
+            "If you arrive midway through a quiet spell, report how long you watched. Seeing no shots for 30 seconds tells the next player only what happened during your watch. It cannot establish when the gun last fired."
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "Siege Camp · Airborne roles and squad drops",
+          "url": "https://www.foxholegame.com/airborne"
+        },
+        {
+          "label": "Foxhole Wiki · Aircraft Hangar construction and repairs",
+          "url": "https://foxhole.wiki.gg/wiki/Aircraft_Hangar"
+        },
+        {
+          "label": "Foxhole Wiki · Anti-Air Gun garrison flag",
+          "url": "https://foxhole.wiki.gg/wiki/Anti-Air_Gun"
+        },
+        {
+          "label": "Siege Camp · Update 68 Anti-Air Gun timing",
+          "url": "https://www.foxholegame.com/post/update-68-release-notes"
+        }
+      ],
+      "scope": "Foxhole Update 68. The order uses hypothetical stock levels. For gun timing, the developer notes take precedence over older wiki values.",
+      "lastUpdated": "2026-12-18"
     },
     {
       "key": "maps",
