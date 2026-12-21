@@ -262,80 +262,98 @@
     "section": "guides",
     "icon": "wrench",
     "title": "How to Not Waste Supplies",
-    "seoTitle": "Foxhole: How to Not Waste Supplies (Beginner Etiquette)",
-    "metaDescription": "A Foxhole etiquette guide on resource waste: why deaths cost shirts, how to use public stockpiles fairly, and how to avoid being a drain.",
+    "seoTitle": "Foxhole Supply Guide | What to Take and What to Return",
+    "metaDescription": "Check rifle ammunition before you withdraw it, divide a short stockpile between teammates and return extra gear to a Foxhole base.",
     "tagline": "Respect the work behind every item.",
-    "summary": "Every item in Foxhole is someone's labour. Wasting supplies does not just annoy veterans — it materially weakens your faction's ability to fight.",
-    "teaches": [
-      "Why waste is a war-losing problem",
-      "How deaths consume logistics",
-      "Fair use of public stockpiles",
-      "Habits that conserve resources"
-    ],
+    "summary": "At a base, check which item actually limits your trip. A rack of rifles is little help if one player takes the last matching magazines. Agree on the next task before drawing gear.",
     "sections": [
       {
-        "heading": "What 'waste' means here",
+        "heading": "Check the stockpile on foot",
         "body": [
-          "Waste is any consumption of supplies that does not advance the war. Dying pointlessly, hoarding gear, taking vehicles you abandon, and over-equipping for a job all count.",
-          "Foxhole has no infinite resources. Everything is a finite pool that players refilled by hand."
-        ]
-      },
-      {
-        "heading": "Why it matters",
-        "body": [
-          "A faction does not usually lose because the enemy is better. It loses because its supply pools ran dry at the wrong moment.",
-          "Conserving supplies is a genuine combat contribution, even though it never appears on a scoreboard."
-        ]
-      },
-      {
-        "heading": "How deaths cost the war",
-        "body": [
-          "Each time you respawn you consume a uniform from a base stockpile. A player who dies constantly is quietly draining the same shirts that everyone else needs.",
-          "This is why staying alive — using cover, medics, and good positioning — is itself logistics work."
-        ]
-      },
-      {
-        "heading": "Using public stockpiles fairly",
-        "body": [
-          "Public stockpiles are shared reserves. Take what the job in front of you needs and no more.",
           {
             "list": [
-              "Do not empty a base stockpile to stock a personal garage",
-              "Do not pull expensive vehicles you cannot crew or protect",
-              "Return or park usable equipment instead of abandoning it",
-              "If you over-pulled, put it back"
+              "Open the base menu. The stockpile is on the right. Hover over an icon to check its description and read the number stored.",
+              "Check the rifle and ammunition together. The Colonial Argenti r.II and Warden No.2 Loughcaster both take 7.62mm magazines. Check your backpack before drawing more.",
+              "Leave Soldier Supplies in the base. Despite the shirt icon, these pay for base respawns. Look under Uniforms if you need a different outfit."
             ]
+          },
+          "Drawing an item takes time. If you clicked the wrong one, use a movement key to cancel before the transfer finishes."
+        ]
+      },
+      {
+        "heading": "Three riflemen and five magazines",
+        "body": [
+          "Suppose three teammates already carry unloaded Argentis. They have no spare ammunition and the base has five individual 7.62mm magazines. They agree to take one to load and one spare each.",
+          "That plan needs six magazines. If the first two players take two each, the last player gets one and the base has none left. A different plan is to issue one each first. Send two teammates forward with one spare between them, keep the third near the base and leave one magazine in stock.",
+          "If all three must leave with a spare, ask for at least one more magazine or change the plan before the first withdrawal. Choose the split that fits your trip."
+        ]
+      },
+      {
+        "heading": "Return the extras",
+        "body": [
+          "If you have extra magazines in your backpack, select the stack in the base menu and choose Submit to Stockpile. Check the amount if a slider appears. Submit All to Stockpile can also take other items you meant to keep.",
+          "An ordinary rifle and spare magazines can end up in a dropped backpack when you die. Other players can loot it before it disappears. Check recovered gear before drawing replacements, and leave it behind if going back would expose your squad.",
+          {
+            "route": "/combat/infantry-basics",
+            "label": "Read the shield before leaving cover"
           }
         ]
       },
       {
-        "heading": "Habits that conserve",
+        "heading": "What to report to a driver",
         "body": [
-          "Equip for the actual job. Pick fights you can win. Repair vehicles instead of replacing them. Revive teammates instead of letting them respawn.",
-          "Small habits, repeated by thousands of players, decide whether the supply lines hold."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This pairs with the Logistics Quickstart, the Medic Guide, and Facility Etiquette, which extends the same principles to shared industry."
+          "Report the base name, the current count and the unit. For the second plan above, say “One loose 7.62mm magazine left after we equip.” Count again before asking for a delivery because another player may have submitted supplies."
         ]
       }
     ],
-    "mistake": "Pulling a tank or other expensive vehicle 'to try it', driving it to the front alone, and losing it in minutes. That is hours of someone's logistics gone.",
-    "tip": "Before you take anything from a stockpile, ask whether this specific item helps the job you are about to do. If not, leave it.",
+    "mistake": "Reporting five crates when the base shows five loose magazines. Check the stockpile type before you request a truck.",
+    "tip": "If a just-spawned teammate asks for a shirt, find out whether they want an outfit or the base needs more respawns. One respawn there spends one Soldier Supply.",
     "related": [
       "guides/logistics-quickstart",
       "combat/medic-guide",
       "facilities/facility-etiquette",
       "vehicles/tanks"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit",
-      "discord"
-    ],
-    "updateNotes": "Stockpile and maintenance rules change between updates; the etiquette principles here do not."
+    "lastUpdated": "2026-12-21",
+    "scope": "Foxhole 1.68 on PC. The scenarios are examples for World Conquest.",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Stockpile",
+        "label": "Stockpile · Counts, cancellations and submission options"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies",
+        "label": "Soldier Supplies · Respawn cost and the shirt icon"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/7.62mm",
+        "label": "7.62mm · Magazine and compatible rifles"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Base",
+        "label": "Base · Obtaining gear and submitting deliveries"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Player",
+        "label": "Player · Inventory and dropped backpacks"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Uniforms",
+        "label": "Uniforms · Wearable equipment"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Argenti_r.II_Rifle",
+        "label": "Argenti r.II · Colonial rifle"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/No.2_Loughcaster",
+        "label": "No.2 Loughcaster · Warden rifle"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 and hotfixes"
+      }
+    ]
   },
   {
     "slug": "map-intel-radio",

@@ -6,79 +6,97 @@
     "section": "combat",
     "icon": "rifle",
     "title": "Infantry Basics",
-    "seoTitle": "Foxhole Infantry Guide: Combat Basics for New Players",
-    "metaDescription": "Foxhole infantry guide: positioning, cover, suppression, and staying alive so you do not drain your base of shirts.",
+    "seoTitle": "Foxhole Infantry Basics | Cover, Suppression and Respawns",
+    "metaDescription": "Read the shield and crosshair, choose when to move from cover and work out how many Soldier Supplies a Foxhole base will spend.",
     "tagline": "Hold ground without burning shirts.",
-    "summary": "Infantry is the backbone of every front. Good infantry play is not about a high kill count — it is about holding positions, supporting squadmates, and staying alive so the base behind you keeps its uniforms.",
-    "teaches": [
-      "What infantry actually does",
-      "Positioning and cover",
-      "Suppression and squad play",
-      "Why survival is a contribution"
-    ],
+    "summary": "Check the shield before you shoot. If it disappears when you turn, adjust your position. If it flashes red, enemy fire is suppressing you and your aim takes longer to settle.",
     "sections": [
       {
-        "heading": "What infantry does",
+        "heading": "What to take from the base",
         "body": [
-          "Infantry occupies and holds ground. Bases, trenches, and towns only stay friendly while infantry are physically in them, so the role is fundamentally about presence, not spectacle.",
-          "Every other role — armour, artillery, logistics — exists to support infantry holding or taking ground."
-        ]
-      },
-      {
-        "heading": "Why staying alive matters",
-        "body": [
-          "Each death consumes a uniform from a base stockpile. An infantryman who dies constantly is draining the same shirts the whole squad needs to keep fighting.",
-          "Survival is therefore a logistics contribution. The longer you live, the cheaper you are to the war."
-        ]
-      },
-      {
-        "heading": "Positioning and cover",
-        "body": [
-          "Foxhole infantry combat punishes open ground hard. Move between cover, avoid silhouetting yourself, and use night, smoke, and terrain.",
+          "For your first rifle run, try a Colonial Argenti r.II or a Warden No.2 Loughcaster, matching 7.62mm ammunition and a bandage. Leave the shirt icon in the stockpile. It represents Soldier Supplies for respawning. Wearable uniforms are separate items.",
           {
-            "list": [
-              "Never cross open ground you can go around",
-              "Fight from cover, not in front of it",
-              "Use smoke to cross gaps and break line of sight",
-              "Stay within reach of a medic and a fallback base"
-            ]
+            "route": "/guides/first-deployment",
+            "label": "Load your rifle and set a spawn point"
           }
         ]
       },
       {
-        "heading": "Suppression and squad play",
+        "heading": "A gap in the sandbags",
         "body": [
-          "A squad that suppresses — keeping the enemy's heads down while others move — beats a group of individuals all shooting at once. Coordinate who fires and who advances.",
-          "Communicate contacts and stay grouped; isolated infantry get flanked and cut off."
+          "Imagine a low sandbag wall with a gap on your right. Your partner wants to cross it while you watch the road. Try these checks before you call them forward.",
+          {
+            "list": [
+              "No shield. Crouch close to the low wall and face it. Pause for the shield to appear. Stepping back or turning away to look through the gap can cost you cover.",
+              "Steady shield, wide crosshair. Stop moving and let the crosshair narrow before taking a careful shot. Movement and recoil reduce stability. Cover helps it recover, and the crosshair gives only a rough estimate of accuracy.",
+              "Shield flashing red. Even near misses can suppress you, weakening the benefits of cover. Tell your partner to wait. If you need to turn away from the wall to watch the road, pick a different firing position."
+            ]
+          },
+          "Once you can watch the road, agree on where your partner will stop. A full shield can help against incoming shots, but it cannot guarantee a safe crossing."
         ]
       },
       {
-        "heading": "Gear discipline",
+        "heading": "If you see a blood drop",
         "body": [
-          "Take the gear the fight needs and no more. Expensive weapons you cannot use well are wasted, and dying with them spends extra logistics.",
-          "A rifle, ammo, and bandages handle the vast majority of infantry situations."
+          "Get behind an obstacle before you bandage yourself. You cannot move or cancel the four-second action. Finishing it stops the bleeding. Ask a teammate with a First Aid Kit to restore lost health.",
+          {
+            "route": "/combat/medic-guide",
+            "label": "See which kit a teammate needs when you go down"
+          }
         ]
       },
       {
-        "heading": "Related systems",
+        "heading": "How many shirts will the base spend?",
         "body": [
-          "Build on this with Trenches and Cover, the Medic Guide, and Anti-Tank Basics for when armour shows up."
+          "Each respawn at a base uses one Soldier Supply there. Deploying from the Home Region costs none. A player revived on the ground skips that respawn.",
+          "Suppose your base has five shirts. Two players respawn there, a third gets revived and a fourth deploys from the Home Region. With no other stock changes, the base has three shirts left. If the third player instead dies and respawns there too, two remain."
         ]
       }
     ],
-    "mistake": "Chasing kills into the open and past your support. The kill count does not matter; the lost shirts and lost position do.",
-    "tip": "Pick the position before the fight. Decide where your cover is and where you fall back to, then engage.",
+    "mistake": "Calling the road clear because your shield stopped flashing. It tells you about suppression at your own position. Your partner may still be exposed in the gap.",
+    "tip": "Try saying “I can watch the road, but I lose cover if I turn right.” That tells your partner which angle still needs attention.",
     "related": [
       "combat/trenches-and-cover",
       "combat/medic-guide",
       "combat/anti-tank",
       "weapons/rifles"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Infantry weapon balance is tuned between updates; core positioning principles are stable."
+    "lastUpdated": "2026-12-21",
+    "scope": "Foxhole 1.68 on PC. The scenarios are examples for World Conquest.",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies",
+        "label": "Soldier Supplies · Base respawns and the Home Region exception"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Cover_%26_Suppression",
+        "label": "Cover and suppression · Shield levels, stance and incoming fire"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Weapon_Accuracy",
+        "label": "Weapon accuracy · Crosshair limits and stability recovery"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Health",
+        "label": "Health · Bleeding, treatment and revives"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Bandages",
+        "label": "Bandages · Self-treatment and action time"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Argenti_r.II_Rifle",
+        "label": "Argenti r.II · Colonial rifle ammunition"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/No.2_Loughcaster",
+        "label": "No.2 Loughcaster · Warden rifle ammunition"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 and hotfixes"
+      }
+    ]
   },
   {
     "slug": "trenches-and-cover",
@@ -258,79 +276,81 @@
     "section": "combat",
     "icon": "medic",
     "title": "Medic Guide",
-    "seoTitle": "Foxhole Medic Guide: How to Save Players and Logistics",
-    "metaDescription": "Foxhole medic guide: reviving the wounded, why medics save shirts, and how to support a squad as a medic.",
+    "seoTitle": "Foxhole Medic Guide | Revives, Healing and Kit Charges",
+    "metaDescription": "Choose between a Trauma Kit and a First Aid Kit in Foxhole. Check what to carry, when to move a casualty and how far one refill will go.",
     "tagline": "Medics save players and supplies at once.",
-    "summary": "A medic keeps squads in the fight and keeps bases stocked. Every revive is a player who did not respawn — which means a uniform that was not consumed. Medics are logistics in a frontline role.",
-    "teaches": [
-      "What medics do",
-      "Why a revive is a logistics win",
-      "How to medic safely",
-      "Supporting a squad as a medic"
-    ],
+    "summary": "Use the Trauma Kit on a wounded player lying on the ground. Switch to the First Aid Kit after the revive, or use it directly on a teammate who is still up and bleeding.",
     "sections": [
       {
-        "heading": "What a medic does",
+        "heading": "Pack for two different jobs",
         "body": [
-          "Medics treat wounded players and revive the downed before they die outright. A wounded soldier who is treated stays in the fight; a downed one who is revived avoids a respawn.",
-          "It is one of the most impactful frontline roles a new player can take."
-        ]
-      },
-      {
-        "heading": "Why revives are logistics",
-        "body": [
-          "When a player respawns, a uniform is consumed from a base stockpile. A revive prevents that consumption entirely.",
-          "So a medic is not just saving lives — they are conserving the exact supplies logistics players worked to deliver."
-        ]
-      },
-      {
-        "heading": "How to medic safely",
-        "body": [
-          "A dead medic helps no one. Treat people from cover, time revives for lulls in fire, and do not sprint across open ground to a body under active fire.",
           {
             "list": [
-              "Carry enough bandages and medical supplies for the squad",
-              "Revive during suppression or lulls, not mid-firefight in the open",
-              "Stay with the squad rather than roaming alone",
-              "Know where to resupply medical gear"
+              "Trauma Kit goes in the primary slot. One Blood Plasma restores its single charge. The kit spends that charge as soon as you start a revive.",
+              "First Aid Kit goes in the tertiary slot. One bandage refills an empty kit to ten charges. Treating another player stops their bleeding and restores up to 12 health per charge.",
+              "Keep a spare bandage for yourself. You can stop your own bleeding with it, but you need another player to heal your injuries."
             ]
-          }
+          },
+          "Check both kits after equipping them. An empty kit can automatically draw a refill from your inventory. Count the loaded charge and the remaining supplies separately."
         ]
       },
       {
-        "heading": "Supporting a squad",
+        "heading": "A teammate falls outside a trench",
         "body": [
-          "Position just behind the firing line where you can reach the wounded but are not the first target. Communicate so the squad knows a medic is present and where you are.",
-          "A squad that knows it has a medic fights more confidently and holds longer."
+          "Suppose two medics reach the same wounded player. Call out who will revive and who will watch the approach. Starting a revive locks you in place for three seconds. If someone else gets there first after you start, you lose the charge.",
+          "If the spot is still exposed and you can reach the player, consider carrying them behind the trench wall. Carrying pauses their death timer. It resumes when you put them down, so have the Trauma Kit ready before the handoff.",
+          "A successful revive avoids an immediate respawn. If that player had respawned at the base, it would have spent one Soldier Supply from its stockpile. A revive adds nothing to that stockpile."
         ]
       },
       {
-        "heading": "When to revive and when to wait",
+        "heading": "Can one full First Aid Kit heal two revived players to full health?",
         "body": [
-          "Revive when you can reach the body with reasonable safety. Wait, or pull back, when the area is still being swept by fire — a downed player can often be recovered after the position stabilises.",
-          "Do not trade a living medic for one risky revive."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Medics pair with Infantry Basics and Trenches and Cover, and their impact ties directly to How to Not Waste Supplies."
+          "Assume both players have just been revived and take no further damage. Each starts at 20 of 100 health. Each needs 80 more. Six charges restore 72, leaving eight health to restore with a seventh charge.",
+          "You need 14 charges to bring both players to full health. A full kit starts with ten. If you finish the first patient, three charges remain. Those bring the second patient to 56 health. One spare bandage can refill the empty kit for the four more charges you need.",
+          "There is no health bar to read those numbers from. Use this calculation to pack supplies before you leave the base."
         ]
       }
     ],
-    "mistake": "Charging into open fire to revive one player and dying in the attempt. Now the squad has lost a medic too.",
-    "tip": "Hang one step behind the firing line. Close enough to revive, far enough not to be the first casualty.",
+    "mistake": "Counting two Trauma Kit charges as two guaranteed rescues. A patient who dies during the attempt still costs you the charge.",
+    "tip": "If you have one loaded Trauma Kit and no spare plasma, tell your partner before starting the revive. They can bring plasma or take the next call.",
     "related": [
       "combat/infantry-basics",
       "combat/trenches-and-cover",
       "guides/how-to-not-waste-supplies",
       "guides/frontline-basics"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Medical items and revive mechanics are adjusted between updates."
+    "lastUpdated": "2026-12-21",
+    "scope": "Foxhole 1.68 on PC. The scenarios are examples for World Conquest.",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Trauma_Kit",
+        "label": "Trauma Kit · Revival time, charge loss and starting health"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/First_Aid_Kit",
+        "label": "First Aid Kit · Healing per charge and refills"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Health",
+        "label": "Health · Maximum health, carrying and base respawns"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Blood_Plasma",
+        "label": "Blood Plasma · Reloading a Trauma Kit"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Bandages",
+        "label": "Bandages · Self-treatment and First Aid Kit charges"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies",
+        "label": "Soldier Supplies · What a base spends on a respawn"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 and hotfixes"
+      }
+    ]
   },
   {
     "slug": "recon-and-partisans",
