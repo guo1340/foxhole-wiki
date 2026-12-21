@@ -164,79 +164,94 @@
     "section": "combat",
     "icon": "crosshair",
     "title": "Anti-Tank Basics",
-    "seoTitle": "Foxhole Anti-Tank Guide for Infantry",
-    "metaDescription": "Foxhole anti-tank guide: how infantry counter armour with positioning, teamwork, and the right weapons.",
+    "seoTitle": "Foxhole Anti-Tank Basics | When to Flank and How to Read a Hit",
+    "metaDescription": "Compare Venom and Bonesaw shots in Foxhole. Check when a flank helps penetration, spot a bounce and tell your squad when a tank has track damage.",
     "tagline": "How infantry answer armour.",
-    "summary": "A single tank can stall an infantry push, but infantry are not helpless. Anti-tank work is about angles, patience, and teamwork far more than about any one weapon.",
-    "teaches": [
-      "Why armour threatens infantry",
-      "Anti-tank weapon roles",
-      "Positioning against tanks",
-      "Teamwork that kills armour"
-    ],
+    "summary": "With a Venom, a direct shot into the side of a tank can improve your chance of penetrating. With a Bonesaw, moving closer or going around the tank gives no penetration bonus. Check which launcher you have before you leave cover.",
     "sections": [
       {
-        "heading": "Why armour is dangerous",
+        "heading": "A tank is turning at the junction. Do you wait?",
         "body": [
-          "Tanks and armoured vehicles shrug off rifle fire and can dominate open ground. Infantry that ignore an enemy tank usually lose the position.",
-          "But armour has weaknesses: limited vision, vulnerable angles, fuel and ammo needs, and reliance on crew coordination."
-        ]
-      },
-      {
-        "heading": "Anti-tank weapon roles",
-        "body": [
-          "Infantry anti-tank tools range from light launchers to heavier crewed weapons and emplaced guns. Each fills a role rather than being a universal answer.",
+          "Suppose you have a clear view of the road from behind a wall. A tank is approaching head on, then turning across your view. A teammate can watch the infantry while you take the shot.",
           {
             "list": [
-              "Light AT for harassing and finishing damaged armour",
-              "Heavier AT for reliable damage against well-armoured targets",
-              "Emplaced and field guns for defending fixed positions",
-              "Mines and obstacles to channel and slow vehicles"
+              "Venom c.II 35. The AP/RPG flies straight. If the turn gives you a clear side hit from the same position, wait for it. A closer direct hit can also help penetration, but crossing the road to get closer could cost you your cover.",
+              "Bonesaw MK.3. The ARC/RPG follows a curve. Check whether the rocket can clear the wall and land on the tank. A different position may help you clear an obstacle, but the round gets neither the angle nor the range bonus."
             ]
+          },
+          {
+            "route": "/weapons/anti-tank-weapons",
+            "label": "Check launcher ammunition and crate orders"
           }
         ]
       },
       {
-        "heading": "Positioning against tanks",
+        "heading": "How much does the turn help a Venom?",
         "body": [
-          "Hit armour from the side and rear where it is weakest, and from cover that breaks the tank's line of sight after you fire. Never trade shots with a tank from open ground in front of it.",
-          "Tanks have blind spots; good AT infantry live in them."
+          "Compare two possible direct hits on the side of the same tank at the same distance and armour condition. Measure the angle between the incoming shot and the direction the hull faces.",
+          "At 30 degrees the angle bonus adds 20 percentage points to penetration chance. A square side hit at 90 degrees adds 40 points. Waiting for the turn can therefore add another 20 points, provided the total chance stays at or below 100%.",
+          "Only side and rear hits get the angle bonus. If you clip a track while facing the tank head on, check where the rocket struck the hull. A hit on the front still counts as frontal."
         ]
       },
       {
-        "heading": "Teamwork kills tanks",
+        "heading": "What did the spotter see?",
         "body": [
-          "One AT hit rarely kills a tank. Coordinated infantry — several players striking together, or AT plus mines plus a tracked-vehicle kill — overwhelm a crew before it can react or retreat.",
-          "Call the target, strike together, then reposition."
+          {
+            "list": [
+              "Sparks and a hiss. Call a bounce. The round dealt no damage, removed no armour and could not disable the tracks.",
+              "Fragments at the impact point. Call a penetration. Even if the shot hit a track, wait for evidence of a disabled track before calling it.",
+              "Tracks wobbling as the tank tries to move. Report a tracked tank and its direction. Being tracked usually reduces speed and turning ability. Leave room for the tank to keep moving."
+            ]
+          },
+          "Track damage depends on the vehicle. Update 68 changed the track disable chance on the Silverhand Mk. IV. Be wary of a guide that promises a track disable after a fixed number of hits.",
+          {
+            "route": "/vehicles/tanks",
+            "label": "Identify the tank and its crew needs"
+          }
         ]
       },
       {
-        "heading": "When to engage and when to hide",
+        "heading": "Make the next call useful",
         "body": [
-          "Engage when you have the angle, cover, and friends to follow up. Hide and report when you are alone in the open — a wasted AT shot just announces your position.",
-          "Survival to take a better shot beats a heroic miss."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Pair this with Anti-Tank Weapons for the equipment side, and Tanks to understand the target you are fighting."
+          "For example, if the first rocket bounces and the tank turns out of sight, say “Bounce at the junction, last seen heading east.” If another player sees it again, ask them to call the direction of travel before you step out to try another shot."
         ]
       }
     ],
-    "mistake": "Firing a single AT shot at a healthy tank from open ground. You rarely kill it and you reveal yourself for the return fire.",
-    "tip": "Get to the flank or rear before you fire, and only commit when a teammate can follow up. AT is a team effort.",
+    "mistake": "Counting a nearby explosion as a direct hit. The angle and range bonuses require the projectile to hit the vehicle.",
+    "scope": "Foxhole PC, Update 68. The examples compare Venom and Bonesaw shots against tanks with Tank Armour. The junction and squad calls are practice scenarios.",
+    "lastUpdated": "2026-12-21",
     "related": [
       "weapons/anti-tank-weapons",
       "vehicles/tanks",
       "combat/infantry-basics",
       "building/trenches"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Armour and AT balance is actively tuned, including around Update 64."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Tank_Armour",
+        "label": "Tank Armour · Deflection effects, direct hits and angle bonuses"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Vehicle_Subsystems",
+        "label": "Vehicle Subsystems · Track damage, movement and visual cues"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Venom_c.II_35",
+        "label": "Venom c.II 35 · Straight AP/RPG flight"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Bonesaw_MK.3",
+        "label": "Bonesaw MK.3 · Curved ARC/RPG flight"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/ARC%E2%A7%B8RPG",
+        "label": "ARC/RPG · Penetration bonus exception"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 changes to the Silverhand Mk. IV"
+      }
+    ]
   },
   {
     "slug": "medic-guide",
