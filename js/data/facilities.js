@@ -318,114 +318,63 @@
     "section": "facilities",
     "icon": "factory",
     "title": "Common Facility Mistakes",
-    "seoTitle": "Foxhole Common Facility Mistakes: How Not to Waste Industry",
-    "metaDescription": "Foxhole facility mistakes guide covering overbuilding, maintenance burnout, poor placement, private hoarding, bad production chains, and communication failures.",
-    "tagline": "Most bad facilities fail before they produce anything useful.",
-    "summary": "Facilities are powerful, but the community argument around them exists for a reason. Bad facilities overbuild, consume maintenance, block resources, hoard output, and burn out the players who built them. Good facilities are scoped, supplied, communicated, and tied to actual war needs.",
-    "teaches": [
-      "Why overbuilding is the classic facility failure",
-      "How maintenance and resource placement shape facility success",
-      "Why public/private expectations must be clear",
-      "How to plan output around faction demand"
-    ],
+    "seoTitle": "Foxhole Facility Troubleshooting | Power, Orders and Missing Output",
+    "metaDescription": "Diagnose an idle Materials Factory, compare power demand across buildings and find supplies missing from the public stockpile.",
+    "tagline": "Check factory power, orders and missing output.",
+    "summary": "If a Materials Factory stops, check the active order, its inputs and the power display before building another generator. If the order finished but a driver cannot find the goods, check who placed it and whether it was personal.",
     "sections": [
       {
-        "heading": "Overview",
+        "heading": "Count power by building",
         "body": [
-          "Facilities are not just bigger factories. They are player-built industrial systems with power, pipelines, production chains, resource inputs, maintenance demands, and social expectations. A facility can become one of the most useful projects in a hex, or it can become a maintenance sink that quietly weakens the faction.",
-          "Most facility mistakes come from building before planning. Players imagine the final product, place too many structures, and only later realize they lack nearby resources, transport access, power, maintenance supplies, or people willing to keep the site alive."
+          "Suppose two players run different orders at one Materials Factory. Construction Materials require 2 MW and Maintenance Supplies require 3 MW. The factory draws the larger requirement, 3 MW, while both run.",
+          "Move one order to a second factory on the same network and the two factories now need 5 MW together. If the network can supply only 4 MW and has no other loads, the original setup has 1 MW to spare. The split setup is 1 MW short."
         ]
       },
       {
-        "heading": "Why It Matters",
+        "heading": "The factory has power but the queue has stopped",
         "body": [
-        "A bad facility does not merely waste the builder time. It competes for space, increases local maintenance pressure, consumes resources, blocks better layouts, and creates drama over who can use what. In a logistics game, that matters.",
-        "Community discussions about facilities repeatedly return to overbuilding, maintenance burnout, poor communication, and public/private confusion. Those are strategy problems as much as mechanics problems.",
-        "The best facility players think like quartermasters, engineers, and neighbors at the same time: they care about output, layout, access, and whether the surrounding region can actually live with the project."
+          "Hover over the Facility Recipe button and compare the inputs with the stock on hand. A public Maintenance Supplies order needs 150 Salvage per batch. At 130 Salvage, bring 20 more before investigating a production delay.",
+          "An active queue can still draw power while waiting for materials. Check the display at the factory and follow the Power Line back to its Power Pole. A power reading alone cannot tell you that a batch is underway."
         ]
       },
       {
-        "heading": "Practical Uses",
+        "heading": "The driver cannot find the output",
         "body": [
-          "Use this guide before placing a blueprint. If you cannot explain what the facility produces, who will supply it, who will maintain it, how output leaves, and who is allowed to use it, you are not ready to build.",
+          "A public order deposits its output in the stockpile. A personal order sends it to a private output slot. Ask the player who placed a personal order to retrieve the goods and arrange a handoff before starting another batch.",
           {
-            "list": [
-              "Start with one purpose instead of every possible production chain",
-              "Build near the resources or transport routes the facility actually needs",
-              "Leave room for trucks, cranes, trains, and future maintenance access",
-              "Put instructions and map posts where public users can understand them",
-              "Coordinate with nearby builders before increasing subregion maintenance load"
-            ]
+            "route": "/building/maintenance-supplies",
+            "label": "Work out how many supplies the receiving tunnel needs"
           }
-        ]
-      },
-      {
-        "heading": "Strengths",
-        "body": [
-          "A well-run facility gives a faction advanced output that standard factories cannot provide. It can support armor, late-war equipment, train logistics, and specialized production. A public or coalition facility with clear instructions can multiply the work of many casual players who would never build the whole system themselves.",
-          "The strongest facilities are specialized. They know what they are for, feed that purpose efficiently, and avoid becoming a sprawling vanity project."
-        ]
-      },
-      {
-        "heading": "Weaknesses",
-        "body": [
-          "Facilities are fragile in ways beginners underestimate. Maintenance is ongoing. Power and pipelines introduce hidden bottlenecks. Output can pile up uselessly if nobody moves it forward. Private permissions can make the site feel dead to everyone outside the owning group.",
-          "The biggest weakness is human stamina. A facility that needs constant chores from one tired builder will eventually decay, get abandoned, or create resentment."
-        ]
-      },
-      {
-        "heading": "Community Opinions",
-        "body": [
-          "The community is split because facilities are both necessary and annoying. Many veterans defend them as the backbone of advanced production, while others complain that facilities encourage hoarding, overbuilding, inefficient layouts, and maintenance chores. Both sides have a point.",
-          "My read is that facilities are good when they are planned as infrastructure and bad when they are treated as personal castles. Public logistics discussions also show a recurring frustration: useful shared production needs communication, not just buildings."
-        ]
-      },
-      {
-        "heading": "Common Mistakes",
-        "body": [
-          {
-            "list": [
-              "Overbuilding a huge site before proving one production chain works",
-              "Building away from the resource field or transport route the facility depends on",
-              "Ignoring maintenance until the site becomes a chore factory",
-              "Making everything private while expecting the public to feed inputs",
-              "Producing advanced equipment no front is asking for",
-              "Leaving no signs, map posts, or communication for public users",
-              "Blocking vehicle access with pretty but impractical layouts"
-            ]
-          },
-          "The ugly pattern is scope creep. A small useful facility becomes a medium facility, then a large one, then a half-maintained monument to ambition."
-        ]
-      },
-      {
-        "heading": "Recommendations",
-        "body": [
-          "Do not build a solo facility as your first facility lesson. Join an existing site, learn the power and pipeline logic, and watch how output actually moves to the front. If you eventually build your own, start with a narrow goal and a maintenance plan.",
-          "Before expanding, ask whether the next building increases useful output or merely satisfies the urge to own more infrastructure. If nobody is ready to fuel it, maintain it, defend it, and move its output, do not build it."
-        ]
-      },
-      {
-        "heading": "Related Articles",
-        "body": [
-          "Read Facilities Overview first, then Power and Pipelines, Production Chains, Facility Etiquette, Public Stockpiles, and Refinery and Factory Loop. Facility work only makes sense when you understand the wider logistics chain."
         ]
       }
     ],
-    "mistake": "Building a large facility before proving a small production chain works. Scope creep is the classic path to maintenance burnout.",
-    "tip": "A good facility has a purpose, a resource plan, a maintenance owner, and a distribution plan. Missing any one of those means the build is not ready.",
+    "mistake": "Adding the power costs of orders inside a single Materials Factory, then buying enough generation for that inflated total.",
+    "tip": "For the next pickup, agree on the product, quantity, order type and collector. Have the collector confirm where the first batch appears.",
     "related": [
-      "facilities/overview",
       "facilities/power-and-pipelines",
       "facilities/production-chains",
-      "facilities/facility-etiquette",
-      "logistics/public-stockpiles"
+      "facilities/facility-etiquette"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit",
-      "discord"
-    ],
-    "updateNotes": "Facility mechanics change often, but overbuilding, poor communication, and maintenance burnout remain the most common strategic failures."
+    "scope": "Foxhole on PC. Standard Materials Factory recipes. The network capacity and stock levels are examples.",
+    "lastUpdated": "2026-12-21",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Facility",
+        "label": "Power networks, highest active load and stalled queues"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Materials_Factory",
+        "label": "Recipes, order types and retrieval"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Power_Pole",
+        "label": "Reading power at a connected pole"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Maintenance_Supplies",
+        "label": "Salvage and power for a supply batch"
+      }
+    ]
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);

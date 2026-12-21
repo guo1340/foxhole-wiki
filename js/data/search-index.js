@@ -485,7 +485,7 @@
     "eyebrow": "Facilities",
     "sectionKey": "facilities",
     "kind": "detail",
-    "desc": "Most bad facilities fail before they produce anything useful."
+    "desc": "Check factory power, orders and missing output."
   },
   {
     "id": "naval",

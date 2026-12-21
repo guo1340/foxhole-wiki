@@ -78,79 +78,51 @@
     "section": "building",
     "icon": "trench",
     "title": "Building Trenches",
-    "seoTitle": "Foxhole Trench Building Guide",
-    "metaDescription": "Foxhole trench building guide: digging trench lines that help defenders instead of the enemy.",
+    "seoTitle": "Foxhole Trench Guide | Where to Put Stairs, Berms and Bridges",
+    "metaDescription": "Lay out a trench between a bunker and a road. Choose an infantry entrance, check the firing angle and leave a crossing for supply trucks.",
     "tagline": "Dig lines that defend, not betray.",
-    "summary": "Trench networks are cheap, powerful defences — when built well. Built badly, they channel your own troops poorly and hand the enemy ready-made cover.",
-    "teaches": [
-      "What trench networks do",
-      "Where to dig and where not to",
-      "Connecting trenches sensibly",
-      "Why bad trenches help the enemy"
-    ],
+    "summary": "Before digging, mark the direction defenders need to shoot, their route back to the bunker and the road the supply truck needs. Keep the trench clear of that road if possible.",
     "sections": [
       {
-        "heading": "What trench networks do",
+        "heading": "A bunker to the south and an approach from the north",
         "body": [
-          "Trenches let infantry fight under cover, move along a line protected, and reinforce threatened sections without crossing open ground.",
-          "A well-built trench network multiplies the defensive value of every soldier in it."
+          "Imagine a road running north along the east side of your bunker. Dig a short Tier 1 trench with a Shovel across the northern approach, ending west of the road. A trench can connect to a bunker or another trench, giving infantry a covered route.",
+          "Try Stairs on the side facing your bunker for easier access. Stand where a defender would fire and check the view north. Then turn around and check what someone who takes the trench could see to the south."
         ]
       },
       {
-        "heading": "Where to dig",
+        "heading": "Choose between a Berm and Barbed Wire",
         "body": [
-          "Dig trenches where defenders need to hold, with fields of fire over the ground the enemy must cross, supported by friendly bases and fire positions.",
-          "The position should make the attacker's approach costly."
+          "A Berm obstructs sight out of the trench in one direction. If a captured position would overlook your bunker, test a Berm on that side. Check that your own defenders still have a way out and a clear view of the approach.",
+          "Barbed Wire slows infantry trying to get in. Each piece covers only one third of a long side. Walk the length of the trench to find any exposed stretches."
         ]
       },
       {
-        "heading": "Connecting trenches",
+        "heading": "When the trench must cross the road",
         "body": [
-          "Trenches should connect into a network so troops can move and reinforce under cover, with depth — a second line behind the first — so the position can be defended in layers.",
-          "Disconnected trench stubs are far weaker than a coherent network."
-        ]
-      },
-      {
-        "heading": "Why bad trenches help the enemy",
-        "body": [
-          "A trench is terrain that anyone can use. Dug too far forward or facing the wrong way, it becomes the enemy's staging position and cover once they reach it.",
+          "Use the Bridge modification at the crossing. Stairs help infantry enter and leave the trench. They do not give an ordinary supply truck a crossing. Ask the driver to test the approach in both directions before extending the line.",
           {
-            "list": [
-              "Avoid trenches the enemy can capture and turn around",
-              "Do not block friendly movement or counterattack routes",
-              "Do not dig isolated trenches with no support",
-              "Plan the network; do not dig reflexively"
-            ]
+            "route": "/building/common-mistakes",
+            "label": "Check whether an unwanted trench can be filled in"
           }
-        ]
-      },
-      {
-        "heading": "When to dig",
-        "body": [
-          "Dig when a line needs holding and someone has planned the layout. If you are new, dig where experienced builders direct rather than improvising.",
-          "Thoughtless digging can be worse than no trench at all."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This pairs with Trenches and Cover on the combat side, and with Field Bases and Common Building Mistakes."
         ]
       }
     ],
-    "mistake": "Digging a long trench forward of your line. When the enemy reaches it, they get free cover aimed at your own positions.",
-    "tip": "Plan the whole network before digging: where it holds, how it connects, and the second line behind it. Then dig.",
+    "mistake": "Treating a tank crossing as proof the supply route works. Many tanks can cross an intact trench without a Bridge, while an ordinary truck cannot.",
+    "tip": "If you are unsure about a new connection, walk the return route from the exposed end first. Identify the point where a pursuer would get a view into the bunker approach.",
     "related": [
       "combat/trenches-and-cover",
-      "building/field-bases",
-      "building/common-mistakes",
+      "building/maintenance-supplies",
       "building/bunkers"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Trench and entrenchment mechanics are periodically adjusted."
+    "scope": "Foxhole on PC. Standard intact trenches. The road layout is an example. Vehicle exceptions and destroyed trench husks need separate checks.",
+    "lastUpdated": "2026-12-21",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Trench",
+        "label": "Digging, connections, modifications and vehicle exceptions"
+      }
+    ]
   },
   {
     "slug": "bunkers",
@@ -225,79 +197,61 @@
     "section": "building",
     "icon": "wrench",
     "title": "Maintenance Supplies",
-    "seoTitle": "Foxhole Maintenance Supplies Guide",
-    "metaDescription": "Foxhole maintenance supplies guide: preventing structure decay and keeping bases and bunkers alive.",
+    "seoTitle": "Foxhole Maintenance Supplies | How Many Msupps to Deliver",
+    "metaDescription": "Read the hourly Msupp rate, calculate a delivery for the next shift and check why a stocked Maintenance Tunnel can miss a trench.",
     "tagline": "The supplies that stop decay.",
-    "summary": "Structures in Foxhole decay over time. Maintenance supplies are what keep bases, bunkers, and fortifications standing. A region can be lost simply because nobody kept its maintenance topped up.",
-    "teaches": [
-      "What decay is and why it exists",
-      "What maintenance supplies do",
-      "Keeping maintenance topped up",
-      "Why this is a real job"
-    ],
+    "summary": "Hover over the Maintenance Supplies icon at the top right of the Base or Maintenance Tunnel menu. Multiply the hourly rate by the hours until the next delivery. Subtract the stock already there. If the result is zero or less, that stock covers the interval at the current rate.",
     "sections": [
       {
-        "heading": "What decay is",
+        "heading": "Will the tunnel last until the next shift?",
         "body": [
-          "Player-built structures gradually decay if left unattended. This prevents the map from filling permanently with abandoned construction and keeps fortifications a living responsibility.",
-          "Decay means a base is never finished — it has to be sustained."
-        ]
-      },
-      {
-        "heading": "What maintenance supplies do",
-        "body": [
-          "Maintenance supplies are consumed to keep structures from decaying. Stocked in a base, they hold its structures and fortifications in good condition over time.",
-          "Without them, even a strong position quietly weakens."
-        ]
-      },
-      {
-        "heading": "Keeping maintenance topped up",
-        "body": [
-          "Maintenance is an ongoing logistics task, not a one-time delivery.",
+          "Suppose a tunnel uses 37 supplies per hour, holds 145 and needs to last six hours. It needs 222 supplies in total. Deliver 77 to cover the gap, or 114 if you want an extra hour at the same rate.",
+          "If you are making the 77 at a Materials Factory, each batch yields 20 Maintenance Supplies for 150 Salvage and requires 3 MW. Three batches give 60, leaving you 17 short. Four take 600 Salvage and yield 80. Delivering all 80 leaves three spare after six hours at that rate.",
           {
-            "list": [
-              "Check maintenance levels at bases you rely on",
-              "Deliver maintenance supplies before they run out, not after",
-              "Treat key bunkers and field bases as standing maintenance routes",
-              "Coordinate so important positions are never left to decay"
-            ]
+            "route": "/facilities/common-facility-mistakes",
+            "label": "Check factory power and find a missing batch"
           }
         ]
       },
       {
-        "heading": "Why this is a real job",
+        "heading": "The stock is full but one trench is decaying",
         "body": [
-          "Maintenance runs are unglamorous but decisive. A region lost to decay is lost without a fight, and preventing that is a genuine contribution.",
-          "Solo players in particular can own maintenance for a sector."
-        ]
-      },
-      {
-        "heading": "When maintenance matters most",
-        "body": [
-          "Maintenance matters most for the bunkers and bases a faction depends on. The bigger the fortification, the more catastrophic it is to let it decay.",
-          "Build maintenance into the plan for every major structure."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Maintenance ties Bunkers and Field Bases to the logistics chain through Public Stockpiles and Logistics Trucks."
+          "Use a Hammer in Upgrade Mode on that trench. Check which Base or Maintenance Tunnel protects it, if any. Look at the tunnel on the map to see its range and enabled categories. A trench needs the Bunkers category. The Facilities filter alone will miss it.",
+          "A blueprint warning about rapid decay near a region border changes the decision. Maintenance Supplies cannot prevent that kind of decay. For a new position, move the blueprint clear of the warning before committing materials."
         ]
       }
     ],
-    "mistake": "Building impressive fortifications and assuming they are done. Without maintenance, they decay and fall on their own.",
-    "tip": "Adopt a maintenance route. Pick a few important bases and make keeping their maintenance stocked your standing job.",
+    "mistake": "Using a zero hourly rate as proof that everything is covered. Check the On or Off indicator and inspect the structure itself.",
+    "tip": "Record the time, stock and hourly rate together. After a range or filter change, read the rate again before promising the next delivery.",
     "related": [
+      "building/trenches",
       "building/bunkers",
-      "building/field-bases",
-      "logistics/public-stockpiles",
       "vehicles/logistics-trucks"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Decay rates and maintenance mechanics are actively tuned, including around Update 64."
+    "scope": "Foxhole on PC. Update 68. The shift, stock and hourly rate are examples. Production uses the standard Materials Factory recipe.",
+    "lastUpdated": "2026-12-21",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Maintenance_Supplies",
+        "label": "Stockpile, consumption indicator and supply recipe"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Materials_Factory",
+        "label": "Materials Factory batch inputs and output"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Maintenance_Tunnel",
+        "label": "Structure categories and supply settings"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Decay",
+        "label": "Hammer inspection and rapid decay"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Update 68 map tooltip changes"
+      }
+    ]
   },
   {
     "slug": "common-mistakes",
