@@ -198,135 +198,131 @@
     "section": "weapons",
     "icon": "shell",
     "title": "Explosives",
-    "seoTitle": "Foxhole Explosives Guide: Grenades and Demolition",
-    "metaDescription": "Foxhole explosives guide: grenades, demolition charges, and using explosives responsibly against structures and groups.",
-    "tagline": "High impact, high cost.",
-    "summary": "Explosives — grenades, charges, and demolition tools — clear structures, break fortifications, and punish grouped enemies. They are powerful and expensive, so they reward deliberate use.",
-    "teaches": [
-      "The roles explosives fill",
-      "Anti-structure versus anti-infantry use",
-      "Why explosives are costly",
-      "Safe and responsible use"
-    ],
+    "seoTitle": "Foxhole explosives | Mammon and Bomastone crate counts",
+    "metaDescription": "Find Mammon and Bomastone grenades in different Foxhole Factory tabs. Convert a request for loose items into full crates and account for stock already on hand.",
+    "tagline": "Check the Factory tab and count complete grenade crates.",
+    "summary": "For Mammon 91-b grenades, open Heavy Arms at the Factory. Each crate holds 20. For Colonial Bomastone Grenades, open Small Arms. Each crate holds 25.",
     "sections": [
       {
-        "heading": "What role explosives fill",
+        "heading": "Why the item name matters",
         "body": [
-          "Explosives cover jobs other weapons cannot: dislodging entrenched infantry, damaging or destroying fortifications, and hitting clustered enemies behind cover.",
-          "They are problem-solvers for specific situations rather than general-purpose weapons."
+          "The Mammon is a high-explosive grenade that mainly damages structures. The Bomastone is a fragmentation grenade for infantry. Its shrapnel does no damage to structures.",
+          "If the request says only “grenades”, confirm the item before placing an order. A full crate of the wrong type leaves the original request open."
         ]
       },
       {
-        "heading": "Anti-structure versus anti-infantry",
+        "heading": "How many crates cover a request for 45?",
         "body": [
-          "Some explosives are tuned for tearing down structures and fortifications; others for clearing infantry out of cover and trenches. Bringing the wrong type to the job mostly wastes it.",
-          "Know which problem you are solving before you pull explosives."
+          "Suppose a Colonial base wants to have 45 of one item on hand. The driver can bring only full crates. Start with an empty stockpile.",
+          "For Mammons, two crates give 40 and leave a shortage of five. Three give 60, so the base has 15 extra. For Bomastones, two crates give 50 and leave five extra."
         ]
       },
       {
-        "heading": "Why they are costly",
+        "heading": "Check the stockpile again before ordering",
         "body": [
-          "Explosives represent significant logistics per use. A demolition charge or a pile of grenades is a meaningful chunk of production, so each one should have a clear purpose.",
-          "Casual or speculative use of explosives is a real drain on the war."
-        ]
-      },
-      {
-        "heading": "Using them responsibly",
-        "body": [
-          "Throw and place explosives with awareness of friendlies — explosives cause friendly fire and can collapse your own plans.",
+          "If the base already has five Mammons, the missing quantity falls to 40. Two crates now cover it exactly. If it has only four, you still need 41, which takes three full crates.",
+          "Subtract the usable stock of that exact item from the target. If the target is met, send nothing. Otherwise divide the shortage by the crate size and round up.",
           {
-            "list": [
-              "Confirm no friendlies are in the blast area",
-              "Use anti-structure explosives on structures, not on lone infantry",
-              "Carry only what the planned job needs",
-              "Coordinate demolition with the squad relying on it"
-            ]
+            "route": "/logistics/public-stockpiles",
+            "label": "Check which stock the recipient can use"
           }
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Explosives connect to Anti-Tank Weapons for armour, and to Building topics like Bunkers, which they are used to break."
         ]
       }
     ],
-    "mistake": "Carrying a pile of grenades or charges 'just in case' and using them on single targets. That is expensive production wasted.",
-    "tip": "Decide the specific job — break a structure, clear a trench — and carry only the explosive type that job needs.",
+    "mistake": "Counting 45 loose items as 45 crates. Ask the caller which unit they used and whether the number includes current stock.",
+    "tip": "Write down the item name, the desired total and how many are already at the base. Send the driver the remaining crate count.",
     "related": [
       "weapons/anti-tank-weapons",
       "building/bunkers",
-      "combat/trenches-and-cover",
       "guides/how-to-not-waste-supplies"
     ],
-    "sources": [
-      "official-wiki"
-    ],
-    "updateNotes": "Explosive types, damage, and costs are tuned between updates."
+    "scope": "Foxhole on PC. Update 68. Factory tabs and crate sizes refer to the named items. The delivery figures are hypothetical.",
+    "lastUpdated": "2026-12-21",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Mammon_91-b",
+        "label": "Mammon 91-b · Role, Heavy Arms and 20 per crate"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Bomastone_Grenade",
+        "label": "Bomastone Grenade · Role, Small Arms and 25 per crate"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Damage_Types",
+        "label": "Foxhole Wiki · Shrapnel and explosive damage"
+      }
+    ]
   },
   {
     "slug": "anti-tank-weapons",
     "section": "weapons",
     "icon": "crosshair",
     "title": "Anti-Tank Weapons",
-    "seoTitle": "Foxhole Anti-Tank Weapons Guide",
-    "metaDescription": "Foxhole anti-tank weapons guide: light and heavy AT, emplaced guns, and how to choose and supply them.",
-    "tagline": "The infantry answer to armour.",
-    "summary": "Anti-tank weapons let infantry threaten vehicles. They range from light launchers to heavy crewed weapons and emplaced guns, and each fills a distinct role in stopping armour.",
-    "teaches": [
-      "The spread of AT weapon roles",
-      "Light versus heavy AT",
-      "Emplaced and crewed AT",
-      "AT ammo logistics"
-    ],
+    "seoTitle": "Foxhole anti-tank weapons | Venom, Bonesaw and Ignifist supplies",
+    "metaDescription": "Check the Foxhole inventory names for Venom, Bonesaw and Ignifist requests. Count AP/RPG and ARC/RPG crates separately and handle a request for a single-use item.",
+    "tagline": "Check AP/RPG and ARC/RPG orders by launcher.",
+    "summary": "For a Venom c.II 35, send AP/RPG. For a Bonesaw MK.3, send ARC/RPG. Both ammunition crates hold 15 rounds. An Ignifist 30 is a single-use item, so ask for the weapon itself.",
     "sections": [
       {
-        "heading": "What role AT weapons fill",
+        "heading": "Which item belongs on the order?",
         "body": [
-          "Anti-tank weapons exist so infantry are not helpless against vehicles. They trade general utility for the ability to damage armour, so they are carried for a purpose, not by default.",
-          "Choosing the right AT weapon depends on the target and the situation."
+          "The Colonial Venom c.II 35 uses AP/RPG rounds. The Warden Bonesaw MK.3 uses ARC/RPG rounds. Ask for the name of the launcher already at the destination before checking stock.",
+          "A plain RPG is a separate ammunition item used by the Cutler Launcher 4. A request for “RPGs” without a launcher name could send you to the wrong stockpile entry."
         ]
       },
       {
-        "heading": "Light versus heavy AT",
+        "heading": "Why two full crates can still be short",
         "body": [
-          "Light AT is portable and good for harassing vehicles, finishing damaged ones, and dealing with lighter armour. Heavy AT delivers reliable damage against well-protected tanks but is bulkier and more demanding.",
-          "Match the weapon to the armour you expect to face."
+          "Compare two separate stock orders. A Venom crew needs 16 AP/RPG rounds and a Bonesaw crew needs 14 ARC/RPG rounds. Both counts are shortages after checking local stock. You can only send whole crates.",
+          "One crate of each delivers 30 rounds in total. The Venom crew is still one short and the Bonesaw crew has one extra. The first order calls for two AP/RPG crates. The second calls for one ARC/RPG crate. That leaves 14 AP/RPG rounds and one ARC/RPG round beyond the requests."
         ]
       },
       {
-        "heading": "Emplaced and crewed AT",
+        "heading": "What if the caller needs Ignifists?",
         "body": [
-          "Emplaced anti-tank guns and field guns defend fixed positions and cover armour approaches. They hit hard but cannot reposition quickly and benefit from a crew.",
-          "These are defensive anchors more than mobile tools."
-        ]
-      },
-      {
-        "heading": "AT ammo logistics",
-        "body": [
-          "Anti-tank ammunition is more expensive than rifle ammo and specific to its weapon. Carry the correct ammo type and do not over-stock AT weapons you will not use.",
-          "A wasted AT shot is a noticeable amount of logistics gone."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Pair this with Anti-Tank Basics for tactics, Field Guns for emplaced options, and Tanks to understand the target."
+          "The Colonial Ignifist 30 is used once. It comes ten to a crate. If the request is for ten more Ignifists, one full crate covers it. Ask for a new count if other deliveries have arrived since the request.",
+          {
+            "route": "/weapons/explosives",
+            "label": "Check grenade crate counts separately"
+          }
         ]
       }
     ],
-    "mistake": "Pulling heavy AT weapons and ammo for a front with no enemy armour. Carry AT to a known threat, not speculatively.",
-    "tip": "Confirm the armour threat before you equip AT. Then match light or heavy AT to the specific vehicles you expect.",
+    "mistake": "Combining two different ammunition lines before rounding. The surplus on one line cannot refill the other launcher.",
+    "tip": "Repeat the item name and the number of crates back to the receiving player before leaving.",
     "related": [
-      "combat/anti-tank",
+      "weapons/explosives",
       "vehicles/field-guns",
-      "vehicles/tanks",
-      "weapons/explosives"
+      "logistics/public-stockpiles"
     ],
-    "sources": [
-      "official-wiki"
-    ],
-    "updateNotes": "AT and armour balance is actively tuned, including around Update 64."
+    "scope": "Foxhole on PC. Update 68. The crew requests illustrate inventory arithmetic. These counts do not predict damage or vehicle losses.",
+    "lastUpdated": "2026-12-21",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Venom_c.II_35",
+        "label": "Venom c.II 35 · Ammunition"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Bonesaw_MK.3",
+        "label": "Bonesaw MK.3 · Ammunition"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/AP%E2%A7%B8RPG",
+        "label": "AP/RPG · Compatible launchers and crate size"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/ARC%E2%A7%B8RPG",
+        "label": "ARC/RPG · Compatible launchers and crate size"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/RPG",
+        "label": "RPG · Cutler compatibility"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Ignifist_30",
+        "label": "Ignifist 30 · Single use and crate size"
+      }
+    ]
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);

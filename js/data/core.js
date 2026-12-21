@@ -338,7 +338,70 @@
       "key": "weapons",
       "label": "Weapons",
       "icon": "rifle",
-      "blurb": "Role-based weapon category guides."
+      "blurb": "Role-based weapon category guides.",
+      "summary": "Read the full name on the weapon before you ask for a refill. In Foxhole, even two requests for rockets can require different crates.",
+      "seoTitle": "Foxhole weapons guide | Match the weapon to its ammunition",
+      "metaDescription": "Match a Loughcaster, Fiddler or Malone to the right Foxhole ammunition. Check a mixed resupply request and choose between grenades and anti-tank supplies.",
+      "cardDescriptions": {
+        "rifles": "Start with the No.2 Loughcaster and its 7.62mm ammunition.",
+        "smgs": "Look up the role of a submachine gun.",
+        "machine-guns": "Check the machine gun’s role and resupply needs.",
+        "explosives": "Compare Mammon and Bomastone crate counts.",
+        "anti-tank-weapons": "Match a Venom or Bonesaw to the right rocket."
+      },
+      "sections": [
+        {
+          "heading": "Which box goes with this gun?",
+          "body": [
+            "Suppose a Warden squad asks for ammunition for three different weapons. Ask each player to check the name in their inventory. Use these three matches to split the request.",
+            {
+              "list": [
+                "No.2 Loughcaster rifle — 7.62mm.",
+                "Fiddler Submachine Gun Model 868 — 9mm.",
+                "Malone MK.2 machine gun — 12.7mm."
+              ]
+            },
+            "Check the exact model again if the player changes weapons. These examples cover three specific guns."
+          ]
+        },
+        {
+          "heading": "What if one type runs short?",
+          "body": [
+            "A player asks for six 7.62mm magazines for a Loughcaster and another asks for four 9mm magazines for a Fiddler. You find five of each. You have ten magazines for a request of ten, but you can supply only nine of the requested magazines.",
+            "Send five 7.62mm and four 9mm. Ask for one more 7.62mm magazine. The extra 9mm magazine cannot cover that shortage.",
+            {
+              "route": "/logistics/public-stockpiles",
+              "label": "Check the stockpile before promising a second delivery"
+            }
+          ]
+        },
+        {
+          "heading": "What does the caller mean by explosives?",
+          "body": [
+            "Ask for an item name and a count in loose items or full crates. Use the explosives guide to check grenade quantities. If a player asks for anti-tank rounds, get the launcher name first."
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "Foxhole Wiki · Weapon and ammunition table",
+          "url": "https://foxhole.wiki.gg/wiki/Weapons"
+        },
+        {
+          "label": "No.2 Loughcaster",
+          "url": "https://foxhole.wiki.gg/wiki/No.2_Loughcaster"
+        },
+        {
+          "label": "Fiddler Submachine Gun Model 868",
+          "url": "https://foxhole.wiki.gg/wiki/Fiddler_Submachine_Gun_Model_868"
+        },
+        {
+          "label": "Malone MK.2",
+          "url": "https://foxhole.wiki.gg/wiki/Malone_MK.2"
+        }
+      ],
+      "scope": "Foxhole on PC, Update 68. Squad requests and stock counts are examples. Check the exact item name in your build.",
+      "lastUpdated": "2026-12-21"
     },
     {
       "key": "vehicles",

@@ -395,7 +395,7 @@ const urls = allRoutes
     const article = route === '/' ? D.home
       : route === '/updates' ? D.patchGuide
       : route === '/tips' ? D.tipsGuide
-      : D.staticPages[route.slice(1)] || D.logistics.concat(D.artillery, D.vehicles, D.guides, D.airborne, D.building, D.facilities).find((page) => page.route === route)
+      : D.staticPages[route.slice(1)] || D.logistics.concat(D.artillery, D.vehicles, D.guides, D.airborne, D.building, D.facilities, D.weapons).find((page) => page.route === route)
         || D.sections.find((section) => '/' + section.key === route);
     const updated = article?.lastUpdated ? `<lastmod>${article.lastUpdated}</lastmod>` : '';
     return `  <url><loc>${BASE_URL}${route === '/' ? '/' : route + '/'}</loc>${updated}</url>`;

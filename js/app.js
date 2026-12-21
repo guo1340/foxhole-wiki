@@ -352,7 +352,8 @@
     if (!secMeta.references) html += mediaPanel(entry.sectionKey, secMeta.label);
     html += '<div class="section-block"><h2>' + (secMeta.sections ? 'Choose your next task' : 'Pages in this section') + '</h2>';
     html += cardGrid(arr.map(function (pg) {
-      return { route: pg.route, title: pg.title, desc: pg.tagline || pg.summary, icon: pg.icon };
+      var description = secMeta.cardDescriptions && secMeta.cardDescriptions[pg.slug];
+      return { route: pg.route, title: pg.title, desc: description || pg.tagline || pg.summary, icon: pg.icon };
     }));
     html += '</div>';
 

@@ -269,7 +269,7 @@
     "eyebrow": "Weapons",
     "sectionKey": "weapons",
     "kind": "detail",
-    "desc": "High impact, high cost."
+    "desc": "Check the Factory tab and count complete grenade crates."
   },
   {
     "id": "weapons/anti-tank-weapons",
@@ -278,7 +278,7 @@
     "eyebrow": "Weapons",
     "sectionKey": "weapons",
     "kind": "detail",
-    "desc": "The infantry answer to armour."
+    "desc": "Check AP/RPG and ARC/RPG orders by launcher."
   },
   {
     "id": "vehicles",
