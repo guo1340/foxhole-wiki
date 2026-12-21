@@ -6,73 +6,75 @@
     "section": "airborne",
     "icon": "aircraft",
     "title": "Airborne Overview",
-    "seoTitle": "Foxhole Airborne Guide: Aircraft, Paratroopers, and Anti-Air",
-    "metaDescription": "Foxhole Airborne update guide: what aircraft, aviation logistics, paratroopers, and anti-air added to the war.",
+    "seoTitle": "Foxhole Airborne Overview | Crew, Passenger or Ground Support?",
+    "metaDescription": "Choose a role in Foxhole Airborne, check what each seat requires, and distinguish a Colonial Siren run from a Warden Wyvern attack in Update 68.",
     "tagline": "The war gained a third dimension.",
-    "summary": "The Airborne update added aircraft to Foxhole. Aviation, paratroopers, and anti-air are now part of the same persistent war, which means no region is fully secure just because the ground is held.",
-    "teaches": [
-      "What the Airborne update introduced",
-      "How aircraft change the war",
-      "Why even non-pilots need air awareness",
-      "Where to learn more"
-    ],
+    "summary": "A call for another player at an airfield could mean a gunner, a passenger for a drop or someone to rearm the aircraft. Find out which job is waiting. A pilot and a paratrooper can arrive at the same plane and need different uniforms.",
     "sections": [
       {
-        "heading": "What Airborne introduced",
+        "heading": "Why can’t I board?",
         "body": [
-          "The Airborne update brought aircraft into Foxhole, along with aviation logistics, paratrooper operations, anti-air weapons, and the air-to-ground interaction those create.",
-          "It is one of the largest expansions to the game's scope, adding a whole new layer above the existing war."
+          "Check the size of the aircraft and the seat you are trying to take.",
+          {
+            "list": [
+              "Tiny Aircraft. Empty your inventory first. An equipped Flight Mask is the exception. Do this before walking out to the aircraft so you have somewhere to leave your gear.",
+              "Small or Large Aircraft. Wear a Pilot Uniform for a crew seat. That includes a gunner joining a pilot.",
+              "Passenger seat. Wear a Paratrooper Uniform. If you were asked to jump with the squad, confirm the landing area and where to meet after the drop."
+            ]
+          },
+          {
+            "route": "/airborne/paratroopers",
+            "label": "Prepare for a squad drop"
+          }
         ]
       },
       {
-        "heading": "How aircraft change the war",
+        "heading": "What should I report from the ground?",
         "body": [
-          "Aircraft can scout, strike, and move troops over terrain and defences. A region's security is no longer just about its ground front — the sky is now a threat axis.",
-          "This affects how bases are placed, defended, and watched."
+          "Give the aircraft name if you recognize it, what you saw it doing and its last direction of travel. If you only saw the attack, describe that first. Two aircraft from Update 68 illustrate why the distinction matters.",
+          "The Colonial Daimon eO-1 “Siren” is a torpedo bomber built to attack ships. If you see torpedoes entering the water near a friendly ship, warn the ship crew immediately. They can use the location even if you missed the silhouette.",
+          "The Warden Tulka S2 Wyvern fires rockets and is designed to strike armoured convoys. If you see a rocket attack on the road, tell the next drivers which stretch was hit and whether the aircraft turned back.",
+          {
+            "route": "/airborne/anti-air",
+            "label": "Choose a response to an air attack"
+          }
         ]
       },
       {
-        "heading": "Why everyone needs air awareness",
+        "heading": "What if the crew is full?",
         "body": [
-          "Even players who never fly are affected. Knowing when aircraft are overhead, what they can do, and how to respond is now basic frontline awareness.",
-          "Anti-air and radar intel became part of normal ground planning."
-        ]
-      },
-      {
-        "heading": "Aircraft are not solo toys",
-        "body": [
-          "Aircraft must be produced, fuelled, armed, maintained, and crewed. They depend on aviation logistics and ground support, exactly like every other powerful asset in Foxhole.",
-          "A pilot without that support chain cannot keep flying."
-        ]
-      },
-      {
-        "heading": "A note on balance",
-        "body": [
-          "Airborne systems — aircraft, anti-air, and the counterplay between them — are actively being tuned, especially around Update 64. Treat any specific figures you read as provisional.",
-          "Learn the roles and concepts; confirm numbers against current patch notes."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Continue with Aircraft Logistics, Paratroopers, and Anti-Air."
+          "Ask the returning pilot whether the aircraft needs repairs or rearming. Those are different requests. Get the model and the airfield before you offer to make a delivery.",
+          "For example, a scout pilot asks for help at the hangar while a squad asks for a ride. Ask the pilot what the scout needs. Ask the squad separately who has agreed to carry them. Keep the drop off the departure plan until someone confirms passenger seats.",
+          {
+            "route": "/airborne/aircraft-logistics",
+            "label": "Check a build or repair order"
+          }
         ]
       }
     ],
-    "mistake": "Treating the sky as someone else's problem. Air awareness is now part of every frontline role, not just the pilots'.",
-    "tip": "Even if you never fly, learn what aircraft can do to you and how anti-air answers them. That awareness keeps your position alive.",
+    "mistake": "A request for a gunner can sound like a request for a passenger. Repeat the seat name back to the pilot before taking a uniform.",
+    "scope": "PC, Update 68. The boarding rules come from the community aircraft reference. The callouts and handoff example are suggestions for your squad.",
+    "lastUpdated": "2026-12-21",
     "related": [
       "airborne/aircraft-logistics",
       "airborne/paratroopers",
       "airborne/anti-air",
       "updates"
     ],
-    "sources": [
-      "official-wiki",
-      "foxhole-site",
-      "steam-news"
-    ],
-    "updateNotes": "Airborne is recent and actively balanced, especially around Update 64. Confirm specifics against current patch notes."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Aircraft",
+        "label": "Aircraft sizes, inventory restrictions and crew seats"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Siren and Wyvern roles in Update 68"
+      },
+      {
+        "url": "https://www.foxholegame.com/airborne",
+        "label": "Siege Camp · Pilots, gunners, paratroopers and ground crews"
+      }
+    ]
   },
   {
     "slug": "aircraft-logistics",
