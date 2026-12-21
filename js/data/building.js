@@ -6,78 +6,72 @@
     "section": "building",
     "icon": "bunker",
     "title": "Field Bases",
-    "seoTitle": "Foxhole Field Bases Guide",
-    "metaDescription": "Foxhole field bases guide: placing forward bases that support a frontline without becoming an easy enemy objective.",
+    "searchDescription": "Build an Encampment, assign a forward spawn and count Soldier Supplies.",
+    "seoTitle": "Foxhole Encampment Guide | Build a Forward Spawn and Stock It",
+    "metaDescription": "Looking for a Field Base in Foxhole? Learn what to load into a Construction Vehicle, where to put an Encampment and why a forward spawn can stop working.",
     "tagline": "Forward footholds, placed with care.",
-    "summary": "Field bases are the forward positions that let infantry spawn, resupply, and hold near the front. A good one anchors a push; a badly placed one is a gift to the enemy.",
-    "teaches": [
-      "What field bases provide",
-      "Where to place them",
-      "Supplying a forward base",
-      "Common placement errors"
-    ],
+    "summary": "For a standalone forward spawn, build an Encampment with a Construction Vehicle and 300 Basic Materials. If an older guide says to upgrade it to a Field Base, skip that step. Foxhole removed that upgrade.",
     "sections": [
       {
-        "heading": "What field bases do",
+        "heading": "Where can the driver unload?",
         "body": [
-          "Field bases give frontline troops a forward point to spawn, resupply, and fall back to. They shorten the distance between the stockpile and the fight.",
-          "A push without a forward base often stalls simply because reinforcements take too long to arrive."
+          "Rule out roads, beaches, bridges and rocks for the Encampment itself. Try a patch of land beside the road. Before placing the blueprint, ask a driver to pull off, face the way out and leave room for another truck to pass.",
+          "Imagine a bend with space for the tent on the inside but no room to turn a truck. Walk the outside of the bend and look for a covered pullout. Pick the site where the driver can leave without reversing into the line of traffic."
         ]
       },
       {
-        "heading": "Where to place them",
+        "heading": "Separate the build load from the spawn stock",
         "body": [
-          "A field base should be close enough to support the front but not so exposed that it is overrun immediately. Cover, terrain, and supply access all matter.",
-          "Think about how the enemy will approach it before you place it."
+          "Put the Basic Materials in the Construction Vehicle. If it holds 225 and you have 75 in a truck, move those 75 into the vehicle to reach 300. That finishes the material count for construction only.",
+          "At the finished base, submit Soldier Supplies to the stockpile. Every ordinary respawn there spends one. With 18 in stock and 12 respawns before the next delivery, six remain if nothing else changes. Ask for more before they run out."
         ]
       },
       {
-        "heading": "Supplying a field base",
-        "body": [
-          "A forward base is only useful with supplies in it. It needs uniforms, ammo, medical gear, and maintenance materials delivered and kept topped up.",
-          "Plan the logistics route to the base as part of placing it."
-        ]
-      },
-      {
-        "heading": "Common placement errors",
+        "heading": "Why can’t I respawn here?",
         "body": [
           {
             "list": [
-              "Placing a base too far forward where it cannot be defended",
-              "Placing it with no cover or supply route",
-              "Building a base nobody is willing to garrison",
-              "Forgetting maintenance, so the base decays and is lost passively"
+              "Check your assignment. Open the base interface and choose Assign Spawn Point. You can have only one Forward Base assigned at a time.",
+              "Check that the Encampment still stands. A destroyed base needs rebuilding.",
+              "Check the Soldier Supplies count in the stockpile. A load of rifles or uniforms cannot pay for a respawn."
             ]
-          }
-        ]
-      },
-      {
-        "heading": "When to build one",
-        "body": [
-          "Build a field base when a front needs a forward foothold and players will actually use and supply it. Do not scatter bases that no one defends or stocks.",
-          "A single well-supplied base beats three neglected ones."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Field bases connect to Public Stockpiles, Maintenance Supplies, and Bunkers for heavier fortification."
+          },
+          "If the squad needs connected bunker upgrades, compare a Bunker Base before committing the vehicle."
         ]
       }
     ],
-    "mistake": "Dropping a field base far forward with no cover, no supply route, and no garrison. It just hands the enemy a target.",
-    "tip": "Before placing a field base, confirm two things: someone will defend it and someone will supply it. Without both, do not build it.",
+    "mistake": "Counting the materials in a nearby truck as if the construction arm could spend them directly.",
+    "tip": "Send the driver two separate requests. Give the builder the material shortfall and the resupply driver the current Soldier Supplies count.",
     "related": [
       "logistics/public-stockpiles",
       "building/maintenance-supplies",
       "building/bunkers",
       "building/common-mistakes"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Base mechanics and decay rules are adjusted between updates."
+    "scope": "Foxhole on PC. New Encampments and normal forward respawns. Example loads are hypothetical. No delivery time is assumed.",
+    "lastUpdated": "2026-12-21",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Encampment",
+        "label": "Placement, cost and the retired Field Base upgrade"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Construction_Vehicle",
+        "label": "Where the construction arm takes materials from"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Base",
+        "label": "Assign Spawn Point and stockpile requirements"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Respawning",
+        "label": "Forward spawn choices and Soldier Supplies consumption"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Building",
+        "label": "Construction cost table"
+      }
+    ]
   },
   {
     "slug": "trenches",
@@ -163,79 +157,68 @@
     "section": "building",
     "icon": "bunker",
     "title": "Bunkers",
-    "seoTitle": "Foxhole Bunker Building Guide",
-    "metaDescription": "Foxhole bunker guide: building fortified bunker bases with AI coverage, supply access, and maintenance in mind.",
+    "searchDescription": "Check the six-piece Bunker Base rule, trench links and diagonal garrisons.",
+    "seoTitle": "Foxhole Bunker Base Guide | Why the Upgrade Is Missing",
+    "metaDescription": "Check the six-piece rule, the core tile and nearby garrisons before bringing a Construction Vehicle to build a Foxhole Bunker Base.",
     "tagline": "Fortifications that hold regions.",
-    "summary": "Bunkers are heavy fortifications that can turn a region into a hard problem for the enemy. They demand planning: defensive coverage, supply access, repair access, and maintenance all have to be designed in.",
-    "teaches": [
-      "What bunkers provide",
-      "Designing for coverage and supply",
-      "Why maintenance is non-negotiable",
-      "Avoiding overbuilding"
-    ],
+    "summary": "For a new Bunker Base, pick a full-health Tier 1 bunker in a network of at least six bunker pieces. Count directly joined pieces. A trench can link two groups without making them one Bunker Network.",
     "sections": [
       {
-        "heading": "What bunkers do",
+        "heading": "Why six pieces on the map can still fail",
         "body": [
-          "Bunkers are durable fortified structures that resist direct and indirect fire and anchor a defensive position. A good bunker network can hold a region against repeated assaults.",
-          "They are among the strongest defensive tools players can build."
+          "Picture a row of four bunkers, a trench and a pair of bunkers on the far side. The first group counts four and the second counts two. Neither qualifies. The trench is a connection between networks, not a shared wall.",
+          "If the first group has room, add two bunker pieces directly to it. Four plus two gives six in that network. Look for where the dividing walls disappear. Directly joined pieces share health, so consider which part of the position will take fire before you extend it."
         ]
       },
       {
-        "heading": "Designing for coverage and supply",
+        "heading": "Check the proposed core",
         "body": [
-          "A bunker has to do more than be tough. It needs defensive coverage over the approaches, supply access so it can be stocked, and repair access so it can be maintained under pressure.",
-          "Builders should think about enemy vehicle angles, infantry approaches, and how defenders move and resupply inside it."
-        ]
-      },
-      {
-        "heading": "Why maintenance is non-negotiable",
-        "body": [
-          "Bunkers decay without maintenance supplies. A grand bunker network that nobody maintains will weaken and fall on its own, without the enemy doing much at all.",
-          "Maintenance has to be planned from the moment construction starts."
-        ]
-      },
-      {
-        "heading": "Avoiding overbuilding",
-        "body": [
-          "Bigger is not automatically better. Sprawling bunkers that exceed what players can garrison, supply, and maintain become liabilities.",
           {
             "list": [
-              "Build to the size the defenders can actually hold",
-              "Ensure supply routes exist before expanding",
-              "Plan maintenance before adding more structure",
-              "A compact, maintained bunker beats a sprawling, decaying one"
+              "Choose a plain Tier 1 bunker at full health. Other pieces in the same network can be higher tiers.",
+              "Check the corners as well as the sides. A garrison upgrade diagonally next to the candidate also rules it out.",
+              "Look for an existing Bunker Base in the network. Only one is allowed."
             ]
-          }
+          },
+          "For example, in a two-by-three block with a garrison at the top left, neither middle piece works. The upper middle touches it along an edge and the lower middle touches it diagonally. Check the rightmost column for a candidate."
         ]
       },
       {
-        "heading": "When to build bunkers",
+        "heading": "Bring the vehicle after the layout check",
         "body": [
-          "Build bunkers where a region must be held and a community will commit to garrisoning and maintaining them. Casual bunker construction usually produces decaying liabilities.",
-          "Coordinate with the players who will live in the bunker."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Bunkers connect to Maintenance Supplies, Field Bases, and the Facilities section for the industry that supplies them."
+          "Load 300 Basic Materials into the Construction Vehicle for the Tier 1 base modification. This excludes the work of digging the pieces. Installing the base removes the normal demolish option on its piece.",
+          "If you are looking at a destroyed Bunker Base, stop counting new pieces. Rebuilding its husk is a different job and does not require the six-piece minimum."
         ]
       }
     ],
-    "mistake": "Building a huge bunker network with no maintenance plan. It decays and falls without the enemy needing to assault it.",
-    "tip": "Design coverage, supply, and maintenance before you design walls. A bunker is only as strong as its weakest support system.",
+    "mistake": "Treating every bunker reachable through a trench as part of the same health pool.",
+    "tip": "Mark the proposed core for the crew before anyone installs garrisons. Keep the neighboring squares and diagonals clear of them.",
     "related": [
       "building/maintenance-supplies",
       "building/field-bases",
       "building/common-mistakes",
       "facilities/overview"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Bunker mechanics, decay, and maintenance rules are actively adjusted, including around Update 64."
+    "scope": "Foxhole on PC. New Tier 1 construction. The layout checks assume open terrain and no additional interfering upgrades.",
+    "lastUpdated": "2026-12-21",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Bunker_Base",
+        "label": "New construction, modification cost and husk exception"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Bunker_Modification",
+        "label": "Shared health, trench links, tier, adjacency and full-health checks"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Construction_Vehicle",
+        "label": "Vehicle inventory and bunker conversion"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Building",
+        "label": "Tier 1 cost cross-check"
+      }
+    ]
   },
   {
     "slug": "maintenance-supplies",
@@ -321,78 +304,57 @@
     "section": "building",
     "icon": "wrench",
     "title": "Common Building Mistakes",
-    "seoTitle": "Foxhole Building Mistakes to Avoid",
-    "metaDescription": "Common Foxhole building mistakes: bad placement, ignoring maintenance, overbuilding, and blocking friendly movement.",
+    "searchDescription": "Fix truck crossings, fill a trench and check Maintenance Tunnel filters.",
+    "seoTitle": "Foxhole Building Mistakes | Fix Trench Crossings and Decay",
+    "metaDescription": "A truck cannot cross a trench, or defenses keep decaying near a stocked tunnel. Find the cause and choose a fix before digging again.",
     "tagline": "What new builders get wrong.",
-    "summary": "Building is easy to do badly and hard to fix later. This page collects the mistakes that new builders make most often, so you can avoid creating problems your faction has to live with.",
-    "teaches": [
-      "The most common building errors",
-      "Why placement mistakes are permanent",
-      "How overbuilding backfires",
-      "How to build responsibly"
-    ],
+    "summary": "If a trench cuts a delivery route, decide whether the crew needs the trench or the open ground. If the problem is decay, check the affected piece itself before ordering another load of Maintenance Supplies.",
     "sections": [
       {
-        "heading": "Why building mistakes are costly",
+        "heading": "A trench cuts the truck route",
         "body": [
-          "Structures are persistent and slow to remove. A bad build is not a quick mistake — it sits on the map affecting players for the rest of the war.",
-          "That is why builders should plan before they place."
+          "An ordinary supply truck cannot cross a normal unbridged trench. If the defenders want to keep the trench, check where the driver approaches and put the Bridge modification at that crossing. Test with the actual delivery truck. Seeing a tank get across is a poor test for a truck.",
+          "If the crew agrees to close an unmodified Tier 1 trench, use the fill option in its upgrade menu and dig the resulting blueprint with a Shovel. If that option is missing, check the tier and installed modifications first. Do not assume the same shovel procedure applies at higher tiers."
         ]
       },
       {
-        "heading": "Bad placement",
+        "heading": "The tunnel has supplies but the trench is decaying",
         "body": [
-          "The most common error is placement: trenches dug forward that the enemy captures, structures blocking friendly movement, bases with no cover or supply route.",
-          "Placement mistakes cannot usually be undone, so they must be avoided up front."
+          "Use a Hammer in Upgrade Mode on the affected piece. Look for its maintenance source and direction. Check the tunnel menu for the selected range and enabled categories. Hover over the maintenance icon to inspect supply status.",
+          "For example, a tunnel covering General can protect an Encampment while missing a trench beside it. Trenches belong to the Bunkers category. If the trench is in range, check that category before widening the range."
         ]
       },
       {
-        "heading": "Ignoring maintenance",
+        "heading": "The next extension is still a blueprint",
         "body": [
-          "New builders build and then walk away. Without maintenance, the structure decays and is lost, and the materials spent on it are wasted.",
-          "Never build something you have not planned to maintain."
-        ]
-      },
-      {
-        "heading": "Overbuilding and clutter",
-        "body": [
-          {
-            "list": [
-              "Sprawling defences nobody can garrison or supply",
-              "Redundant structures that just consume materials and maintenance",
-              "Construction that blocks roads, movement, or counterattacks",
-              "Vanity builds that serve no defensive purpose"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "How to build responsibly",
-        "body": [
-          "Plan the position, check supply and maintenance, coordinate with the players who will use it, and build only what is needed. When unsure, ask an experienced builder before placing anything.",
-          "Good building is mostly restraint and planning."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This page summarises the cautions detailed in Field Bases, Building Trenches, Bunkers, and Maintenance Supplies."
+          "Look at the maintenance coverage indicator while placing the blueprint. Walk back to the last covered position, then compare the proposed edge with the tunnel settings. If the crew cannot supply the extension, shorten the line before anyone starts digging."
         ]
       }
     ],
-    "mistake": "Building enthusiastically without a plan. Enthusiasm plus no plan produces clutter the whole faction has to work around.",
-    "tip": "When unsure, do not place the structure. Ask a veteran builder first — an unbuilt mistake costs nothing to avoid.",
+    "mistake": "Trying to fix a disabled maintenance category by delivering more supplies to the same tunnel.",
+    "tip": "After changing a tunnel setting, recheck the farthest piece you want to protect and an existing piece on the opposite side.",
     "related": [
       "building/field-bases",
       "building/trenches",
       "building/bunkers",
       "building/maintenance-supplies"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Building rules and structure types are adjusted between updates."
+    "scope": "Foxhole on PC. Normal trenches and Maintenance Tunnels. The fill procedure here covers only an unmodified Tier 1 trench.",
+    "lastUpdated": "2026-12-21",
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Trench",
+        "label": "Vehicle access, Bridge modification and filling a trench"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Decay",
+        "label": "Checking coverage on a blueprint or existing structure"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Maintenance_Tunnel",
+        "label": "Range controls, General and Bunkers filters"
+      }
+    ]
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);

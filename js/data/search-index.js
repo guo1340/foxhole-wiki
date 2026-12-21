@@ -395,7 +395,7 @@
     "eyebrow": "Building",
     "sectionKey": "building",
     "kind": "detail",
-    "desc": "Forward footholds, placed with care."
+    "desc": "Build an Encampment, assign a forward spawn and count Soldier Supplies."
   },
   {
     "id": "building/trenches",
@@ -413,7 +413,7 @@
     "eyebrow": "Building",
     "sectionKey": "building",
     "kind": "detail",
-    "desc": "Fortifications that hold regions."
+    "desc": "Check the six-piece Bunker Base rule, trench links and diagonal garrisons."
   },
   {
     "id": "building/maintenance-supplies",
@@ -431,7 +431,7 @@
     "eyebrow": "Building",
     "sectionKey": "building",
     "kind": "detail",
-    "desc": "What new builders get wrong."
+    "desc": "Fix truck crossings, fill a trench and check Maintenance Tunnel filters."
   },
   {
     "id": "facilities",
