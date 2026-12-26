@@ -6,72 +6,68 @@
     "section": "artillery",
     "icon": "shell",
     "title": "Mortar Basics",
-    "seoTitle": "Foxhole Mortar Guide for Beginners",
-    "metaDescription": "Foxhole mortar guide: the entry point to indirect fire, spotting, shell supply, and using mortars without wasting ammo.",
+    "seoTitle": "Foxhole Mortar Basics | Cremari Range and Shell Guide",
+    "metaDescription": "Check the Cremari Mortar’s stance and range, identify the correct Foxhole shell and count inventory slots before collecting ammunition.",
     "tagline": "Your introduction to indirect fire.",
-    "summary": "Mortars are the most accessible indirect-fire weapon and the best way to learn artillery thinking. They lob shells onto targets you may not see — which makes spotting and shell supply central from the start.",
-    "teaches": [
-      "What indirect fire is",
-      "How mortars work in practice",
-      "Why spotting matters from day one",
-      "Shell supply discipline"
-    ],
+    "summary": "If the Cremari Mortar will not fire, check your stance first. Crouch or go prone. This handheld weapon uses the primary slot and has a range setting of 45 to 80 metres.",
     "sections": [
       {
-        "heading": "What indirect fire is",
+        "heading": "Which mortar did the squad request?",
         "body": [
-          "Indirect fire means hitting a target by arcing shells onto it rather than shooting at something you can see. Mortars are the simplest example and a great teacher.",
-          "The mortar operator and the target are usually not in line of sight of each other."
+          "Read the weapon name before taking ammunition. The Cremari accepts Mortar Shells, Shrapnel Mortar Shells, Flare Mortar Shells and Incendiary Mortar Shells. The Manticore uses a different round, the White Ember Bomblet.",
+          "For a request to light up an area at night, take a Flare Mortar Shell. A flare provides illumination and deals no damage. Ask the requester to specify the shell type if the stockpile has several."
         ]
       },
       {
-        "heading": "How mortars work in practice",
+        "heading": "Will the order fit?",
         "body": [
-          "A mortar lobs shells toward a chosen point, and the operator adjusts based on where shells land. Mortars are mobile enough for a small team to set up, fire, and relocate.",
-          "They suit harassing positions, supporting infantry assaults, and softening defences."
+          "Suppose you have three empty inventory slots and the squad asks for two standard Mortar Shells and two flares. Without a stacking bonus those four shells need four slots. Ask a teammate to take one or leave room by returning an item.",
+          "Now give the same order to a Warden in a Specialist’s Overcoat. With this Heavy Ammo Uniform, two standard shells share one slot and the two flares share another. That leaves one of the three slots free. This checks inventory space only. Look at your character’s weight before committing to the trip."
         ]
       },
       {
-        "heading": "Why spotting matters",
+        "heading": "Why did the marker and the impact differ?",
         "body": [
-          "Because the operator often cannot see the target, a spotter who observes the impacts and calls corrections transforms a mortar from a guess into a weapon.",
-          "Firing blind mostly wastes shells. Pair up before you set up."
-        ]
-      },
-      {
-        "heading": "Shell supply",
-        "body": [
-          "Mortars consume shells quickly, and shells are real logistics. A mortar team needs an ammo supply or a teammate hauling shells, or the gun goes silent fast.",
-          "Plan shell supply before you plan targets."
-        ]
-      },
-      {
-        "heading": "When to use a mortar",
-        "body": [
-          "Use mortars to support an assault, harass a defended position, or hit targets infantry cannot reach. Do not fire them speculatively into the map.",
-          "Every shell should have a reason and, ideally, a spotter behind it."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Mortars lead naturally into Howitzers for heavier fire, and Spotting is essential reading for any artillery role."
+          "The Cremari fires one shell at a time. Wind affects its flight and the spread increases with range. Ask a teammate with Binoculars to watch where the shell lands. If they lost sight of the area, agree on a visible landmark before spending another shell."
         ]
       }
     ],
-    "mistake": "Firing a mortar at a target nobody is spotting. Most of those shells miss, and shells are expensive logistics.",
-    "tip": "Never set up a mortar without a spotter and a shell supply. Indirect fire is a team activity, even at the mortar level.",
+    "mistake": "Collecting a crate for the wrong mortar leaves the crew with ammunition it cannot use. Confirm the weapon and the shell name separately.",
+    "tip": "Report the number of loose shells by type. A count of occupied slots can mean different quantities in different uniforms.",
+    "scope": "Foxhole on PC, Update 68. The range applies to the handheld Cremari. Inventory examples use loose shells and exclude the weight of other equipment.",
+    "lastUpdated": "2026-12-26",
     "related": [
       "artillery/howitzers",
       "artillery/spotting",
       "guides/logistics-quickstart",
       "combat/infantry-basics"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Mortar mechanics and shell costs are tuned between updates."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Cremari_Mortar",
+        "label": "Cremari equipment slot, stance, range, shell types and spotting"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Weapons#Mortar",
+        "label": "Mortar comparison and ammunition compatibility"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Specialist%27s_Overcoat",
+        "label": "Specialist’s Overcoat for Warden ammunition carriers"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Mortar_Shell",
+        "label": "Standard shell inventory stacking"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Flare_Mortar_Shell",
+        "label": "Flare illumination, damage and inventory stacking"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Manticore Mortar and White Ember Bomblet"
+      }
+    ]
   },
   {
     "slug": "howitzers",

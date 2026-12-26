@@ -160,79 +160,65 @@
     "section": "airborne",
     "icon": "aircraft",
     "title": "Paratroopers",
-    "seoTitle": "Foxhole Paratroopers Guide",
-    "metaDescription": "Foxhole paratroopers guide: inserting troops behind enemy lines by air and why follow-up support is essential.",
+    "seoTitle": "Foxhole Paratroopers Guide to Boarding and Jumping",
+    "metaDescription": "Find your faction’s paratrooper uniform, equip the Ruck and check why a transport door stays shut near a region border in Foxhole.",
     "tagline": "Troops delivered behind the line.",
-    "summary": "Paratroopers let infantry be inserted behind a frontline by air. It is a powerful way to flank and disrupt — but, like a landing, a drop without support quickly becomes a handful of stranded soldiers.",
-    "teaches": [
-      "What paratrooper operations are",
-      "Why they disrupt the enemy",
-      "Why drops need follow-up",
-      "Coordinating an airborne insertion"
-    ],
+    "summary": "For a passenger seat, wear a Paratrooper Uniform. For the jump, equip a Paratrooper’s Ruck as well. Check both while you can still change gear at the airfield.",
     "sections": [
       {
-        "heading": "What paratrooper operations are",
+        "heading": "Which uniform should I take?",
         "body": [
-          "Paratrooper operations use aircraft to drop infantry behind or around an enemy frontline, placing troops where the enemy did not expect them.",
-          "It is a way to bypass a defended line entirely rather than assaulting through it."
+          "Colonials use Auster’s Harness. Wardens use Cloudrunner’s Vesture. If the pilot asked you to take a crew seat on the transport instead, you need a Pilot Uniform. Clarify that job before you collect your kit.",
+          "Open your equipment panel and look for the Ruck in the Extra Equipment slot. A Ruck sitting loose in your inventory will not open a parachute. Check that your character is below the overencumbrance limit after taking the last item."
         ]
       },
       {
-        "heading": "Why they disrupt the enemy",
+        "heading": "Why are the doors still closed?",
         "body": [
-          "Troops appearing in the enemy's rear threaten supply, infrastructure, and undefended objectives. Even a small drop forces the enemy to react and divert forces.",
-          "The disruption is often worth more than the drop's direct combat power."
+          "Ask the pilot whether the transport has cleared the No Drop Zone near the region border. Inside that zone the plane cannot open its doors for paratroopers. Wait for the pilot to confirm the new drop point before following the rest of the squad.",
+          "With the Ruck equipped and your character free of overencumbrance, the parachute opens automatically when you jump from above 30 metres. Exactly 30 metres is too low."
         ]
       },
       {
-        "heading": "Why drops need follow-up",
+        "heading": "What if the squad lands apart?",
         "body": [
-          "Dropped troops have no frontline behind them. Without a plan to reinforce, supply, or extract, a paratrooper force is quickly hunted down.",
-          {
-            "list": [
-              "Have an objective the drop can realistically achieve",
-              "Plan reinforcement, resupply, or extraction in advance",
-              "Consider securing a base so troops can spawn nearby",
-              "Do not drop more troops than the plan can sustain"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Coordinating an insertion",
-        "body": [
-          "Airborne insertions need aircraft, troops, timing, and a ground plan to align. They are coordinated operations, best run by organised groups with clear communication.",
-          "A disorganised drop scatters troops and wastes them."
-        ]
-      },
-      {
-        "heading": "When to use paratroopers",
-        "body": [
-          "Use paratrooper drops for deliberate operations against worthwhile rear objectives, when a group can support the troops after they land.",
-          "An unsupported drop is just a gift of kills to the enemy."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Paratroopers connect to the Airborne Overview, Aircraft Logistics, and Recon and Partisans for behind-the-lines thinking."
+          "Wind can carry you sideways and you cannot steer the descent. Pick a landmark everyone can identify on the map before boarding. If a teammate lands across a river, have them report their bank before anyone starts moving.",
+          "For a second flight, agree on a meeting point and name the player checking supplies. If nobody has confirmed a return trip, choose a task the first group can finish with what it carries."
         ]
       }
     ],
-    "mistake": "Dropping paratroopers behind enemy lines with no objective and no follow-up. They are quickly surrounded and lost.",
-    "tip": "Treat a drop like a landing: plan the objective and the sustain phase first. Insertion is the easy part.",
+    "mistake": "Changing from passenger to crew at the last minute can leave you wearing the wrong uniform for your seat.",
+    "tip": "Ask each passenger to read back their uniform, the equipped Ruck and the meeting point.",
+    "scope": "Foxhole on PC, Update 68. The border and parachute rules are game mechanics. The river crossing and follow-up flight are planning examples.",
+    "lastUpdated": "2026-12-26",
     "related": [
       "airborne/overview",
       "airborne/aircraft-logistics",
       "combat/recon-and-partisans",
       "naval/landing-operations"
     ],
-    "sources": [
-      "official-wiki",
-      "foxhole-site"
-    ],
-    "updateNotes": "Paratrooper mechanics are recent and actively tuned around Update 64."
+    "references": [
+      {
+        "url": "https://www.foxholegame.com/airborne",
+        "label": "Siege Camp · Squad paradrops"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Aircraft",
+        "label": "Passenger and crew seats, transport roles and the No Drop Zone"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Auster%27s_Harness",
+        "label": "Auster’s Harness for Colonial passengers"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Cloudrunner%27s_Vesture",
+        "label": "Cloudrunner’s Vesture for Warden passengers"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Paratrooper%27s_Ruck",
+        "label": "Ruck slot, encumbrance, height condition and wind drift"
+      }
+    ]
   },
   {
     "slug": "anti-air",
