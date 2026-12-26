@@ -512,98 +512,37 @@
     "section": "guides",
     "icon": "helmet",
     "title": "Best Role for Beginners",
-    "seoTitle": "Foxhole Best Role for Beginners: What New Players Should Do First",
-    "metaDescription": "Foxhole beginner role guide comparing infantry, logistics, medic, scouting, regiment play, tanks, naval, and facilities with practical recommendations.",
+    "seoTitle": "Foxhole Best Role for Beginners | Your first job at a base",
+    "metaDescription": "Start as infantry in Foxhole or pick a first delivery or medic job. Use a base stockpile and a worked Soldier Supplies count to choose how to help.",
     "tagline": "Start where your mistakes are cheap and your help matters.",
-    "summary": "The best beginner role in Foxhole is not the flashiest one. Most new players should start with basic infantry, medic work, and simple logistics before touching tanks, naval operations, or facilities. Those early roles teach the war without making your mistakes expensive.",
-    "teaches": [
-      "Which roles are beginner friendly",
-      "Why logistics is often the best long-term starting path",
-      "When to join a regiment",
-      "Which roles to avoid until you understand the war"
-    ],
+    "summary": "Try infantry at a friendly Town Base for your first deployment. You can learn where to respawn, where to find equipment and who needs help on foot. If you already prefer hauling or helping wounded players, use that same base to find a first job.",
     "sections": [
       {
-        "heading": "Overview",
+        "heading": "Start on foot with one group",
         "body": [
-          "Foxhole gives new players a dangerous amount of freedom. You can spawn, grab almost anything from a base, and run toward the biggest fight on the map. You can also hop into a vehicle, join a naval crew, or start poking at facilities long before you understand what those choices cost your faction.",
-          "That freedom is part of the appeal, but it is also why beginners get frustrated. The best first role is one that teaches core systems, lets you help immediately, and keeps the price of your mistakes low."
+          "Open the base and check your spawn point. Use Assign Spawn Point if you want to return here. The base needs to stay intact and have Soldier Supplies for an ordinary respawn. Look for equipment in the stockpile. Click an item to retrieve one and allow a few seconds for it to arrive.",
+          "Ask a nearby group where they are going and where to meet if you get separated. Pick a landmark you can find again from the base. Once you can rejoin the group on your own, ask what they keep coming back for. Their answer can give you your next job."
         ]
       },
       {
-        "heading": "Why It Matters",
+        "heading": "Choose a delivery if people keep asking for shirts",
         "body": [
-          "Foxhole is a logistics and coordination game first. Shooting matters, but the war is usually decided by supply flow, respawn shirts, map intel, and whether players communicate before a front collapses. A beginner who learns those systems becomes useful much faster than a beginner chasing expensive equipment.",
-          "Community advice usually lands in the same place: try a few roles, ask questions, and start with work that veterans can explain on the spot. Infantry, medic, simple trucking, and public logistics are all good because other players can see what you are doing and correct you before a mistake becomes a disaster."
+          "“Shirts” means Soldier Supplies. Each ordinary respawn here uses one. Suppose the stockpile shows 12 and the group wants 30 on hand. The gap is 18, and a crate holds 10. Ask a driver for two crates or offer to ride along. One crate would bring the base to 22. Two would bring it to 32 if nobody respawns in the meantime.",
+          "At the base, right-click a crate in the inventory and choose Submit to Stockpile. Check the count again after both crates go in. If three players respawned during the trip, you have 29. Tell the group the new count before anyone sets out again. The target of 30 was a request for this trip. A busier base might ask for more."
         ]
       },
       {
-        "heading": "Practical Uses",
+        "heading": "Choose medic work if you want to stay with the group",
         "body": [
-          "For your first night, rotate through three jobs. Do one basic infantry deployment so you understand the front. Do one medic shift so you understand how shirts and wounded players affect a fight. Do one simple logistics loop so you understand where every rifle and bandage comes from.",
-          {
-            "list": [
-              "Infantry teaches cover, respawns, and how fast supplies vanish at the front",
-              "Medic work teaches patience, positioning, and why saving one player can save multiple shirts",
-              "Basic logistics teaches scrap, refineries, factories, stockpiles, and delivery discipline",
-              "Map and radio work teaches that information often matters more than aim"
-            ]
-          },
-          "After that, choose based on what you enjoyed, not what sounded heroic in chat."
-        ]
-      },
-      {
-        "heading": "Strengths",
-        "body": [
-          "Basic infantry is the easiest role to understand, but it can teach bad habits if you only sprint at enemy trenches. Medic is one of the best beginner roles because the loadout is cheap, the goal is clear, and you learn to stay behind cover. Logistics is the most valuable long-term beginner path because every war needs more people willing to do the unglamorous work.",
-          "Joining a friendly regiment can accelerate learning dramatically. A good group will explain loadouts, map movement, tank etiquette, and facility rules in minutes that would take a solo player days to discover."
-        ]
-      },
-      {
-        "heading": "Weaknesses",
-        "body": [
-          "Some roles are poor starting points. Tanks are expensive and crew-dependent, so a beginner can lose hours of faction work in one bad push. Naval play is powerful but complicated, often requiring coordination, map knowledge, and patience. Facilities can be useful, but a new player building a private facility usually creates maintenance chores rather than useful production.",
-          "Solo partisan work is also risky early. It sounds exciting, but without map awareness and logistics knowledge you are mostly wandering behind enemy lines hoping something useful happens."
-        ]
-      },
-      {
-        "heading": "Community Opinions",
-        "body": [
-          "Veterans often recommend logistics, medic, and infantry because these roles expose beginners to the whole war. Steam and Reddit discussions commonly tell new players that Foxhole is flexible and that people will help if you ask, but experienced players also warn beginners away from boats, high-value vehicles, and poorly planned facilities until they understand the basics.",
-          "There is some disagreement over whether beginners should join regiments immediately. My view is simple: join voice or squad play early if the group is welcoming, but do not feel trapped. A regiment should make the game clearer, not turn your first week into chores."
-        ]
-      },
-      {
-        "heading": "Common Mistakes",
-        "body": [
-          "The most common mistake is judging roles by excitement instead of impact. A truck of shirts delivered to a starving base may matter more than an hour of flashy infantry deaths. Another mistake is taking restricted or expensive gear because it is available. If you do not know why an item is valuable, leave it for someone who does.",
-          {
-            "list": [
-              "Taking tank or facility roles before understanding supply cost",
-              "Refusing to ask questions because you are embarrassed",
-              "Ignoring logistics because it sounds less fun than combat",
-              "Joining a regiment that does not respect your time",
-              "Measuring usefulness only by kills"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Recommendations",
-        "body": [
-          "Best overall first role: medic or basic infantry at a supplied front. Best role for learning the real game: logistics quickstart. Best role for social players: join a squad or regiment operation and ask for a simple job. Best role for solo players: public logistics, repairs, scouting, and map intel.",
-          "Avoid starting with facilities, tanks, naval crews, or advanced partisan work unless an experienced player is actively teaching you. Those roles are excellent later, but they are poor first lessons because the cost of failure is high."
-        ]
-      },
-      {
-        "heading": "Related Articles",
-        "body": [
-          "Start with First Deployment Guide, Frontline Basics, Logistics Quickstart, Regiment and Communication Guide, and Facilities Overview. Those pages form the cleanest path from confused recruit to useful faction member."
+          "Ask a medic to show you the difference between an injured player who is still standing and a wounded player waiting for a revive. The First Aid Kit uses Bandages to heal teammates and stop bleeding. The Trauma Kit uses Blood Plasma to revive wounded players.",
+          "If the group already has a medic, ask which of those two supplies is running low. Bringing Bandages helps with healing. A teammate carrying only a Trauma Kit needs Blood Plasma for revives."
         ]
       }
     ],
-    "mistake": "Choosing the most expensive or dramatic role first. The best beginner role is the one that teaches the war without wasting faction resources.",
-    "tip": "Do one infantry run, one medic shift, and one logistics loop before deciding what kind of Foxhole player you want to become.",
+    "mistake": "Counting crates sitting in a vehicle as shirts available for respawns can make a base look better supplied than it is.",
+    "tip": "If you only have time for one trip, name the base, the item and the number of crates you can bring. Ask whether another driver is already on the way.",
+    "scope": "Foxhole on PC, Update 68. The role choice is a recommendation. The example assumes ordinary Town Base respawns and no other deliveries or withdrawals.",
+    "lastUpdated": "2026-12-26",
     "related": [
       "guides/first-deployment",
       "guides/logistics-quickstart",
@@ -611,12 +550,32 @@
       "guides/regiments-and-communication",
       "facilities/overview"
     ],
-    "sources": [
-      "official-wiki",
-      "steam-news",
-      "subreddit"
-    ],
-    "updateNotes": "Beginner-friendly roles are stable, but vehicle, facility, and naval complexity shifts as updates change the war economy."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Base",
+        "label": "Spawn assignment, equipment retrieval and crate submission"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies",
+        "label": "Shirts and the number in a crate"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Respawning",
+        "label": "Cost of an ordinary respawn"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/First_Aid_Kit",
+        "label": "Healing with Bandages"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Trauma_Kit",
+        "label": "Reviving with Blood Plasma"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 release notes"
+      }
+    ]
   },
   {
     "slug": "common-beginner-mistakes",

@@ -240,78 +240,65 @@
     "section": "facilities",
     "icon": "wrench",
     "title": "Facility Etiquette",
-    "seoTitle": "Foxhole Facility Etiquette Guide",
-    "metaDescription": "Foxhole facility etiquette: respecting public and shared facilities, not hoarding, and contributing fairly.",
+    "seoTitle": "Foxhole Facility Etiquette | Sharing a Materials Factory",
+    "metaDescription": "Read a Materials Factory queue, check who supplies an order and find out why a line paused before changing anything at a shared Foxhole facility.",
     "tagline": "Shared industry, shared responsibility.",
-    "summary": "Many facilities are public or shared. They only work if players respect them: contributing resources, taking output fairly, and not hoarding or sabotaging the work of others.",
-    "teaches": [
-      "Why facility etiquette exists",
-      "Respecting public facilities",
-      "Contributing fairly",
-      "How bad behaviour breaks facilities"
-    ],
+    "summary": "At a busy Materials Factory, ask the crew what they need before starting an order. A squad reservation can prevent changes to the building while leaving its stockpile accessible. The menu can tell you what you can take. Only the crew can tell you what they promised to deliver.",
     "sections": [
       {
-        "heading": "Why etiquette matters here",
+        "heading": "Who is supplying this order?",
         "body": [
-          "Facilities represent huge amounts of collective labour. A shared facility only functions if the players using it treat it as common infrastructure, not a personal resource.",
-          "Etiquette is what keeps facilities running for everyone."
+          "Suppose a driver asks you to make Construction Materials. If the crew wants everyone to draw from a common supply, check the Public setting. A public order takes solid inputs from the shared stockpile and puts the finished items back there. Ask how much of that stock the driver can collect.",
+          "If you brought your own solid inputs and want to collect your batch separately, choose Personal and transfer the inputs yourself. Pick up the output when you finish. Anything left in the private output slot goes to the public stockpile 28 hours after the order finishes. That timer starts at completion, so writing down your arrival time will not tell you the collection deadline."
         ]
       },
       {
-        "heading": "Respecting public facilities",
+        "heading": "Two volunteers arrive and four orders are running",
         "body": [
-          "Public facilities belong to the war effort. Use their output for the front, not for a private hoard, and do not dismantle or repurpose other players' work without coordination.",
-          "Treat someone else's facility the way you would want yours treated."
+          "Check the active count at the top of the factory panel. Five players can run one order each at this building. If all four keep running and nobody else is waiting, only one of the two newcomers can start immediately. The sixth order joins a queue that the panel does not display.",
+          "If a truck is waiting for one batch, agree who should take the last opening. The other volunteer could bring the next load of inputs. A queue at this building tells you nothing about space at the factory next door."
         ]
       },
       {
-        "heading": "Contributing fairly",
+        "heading": "Why is the switch yellow?",
         "body": [
-          {
-            "list": [
-              "If you take output, contribute resources or labour back",
-              "Help maintain power, pipelines, and supply",
-              "Coordinate before changing a shared facility's layout",
-              "Do not strip a facility's stock for personal projects"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "How bad behaviour breaks facilities",
-        "body": [
-          "Hoarding output, draining inputs, blocking access, or carelessly altering shared builds can collapse a facility that many players relied on.",
-          "One inconsiderate player can undo days of collective work."
-        ]
-      },
-      {
-        "heading": "When to build private versus public",
-        "body": [
-          "If you want full control, contribute to a clearly private regiment facility with its owners' agreement. If you use public facilities, accept the shared rules that come with them.",
-          "Know which kind you are using and behave accordingly."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This extends How to Not Waste Supplies into facility play, alongside the Facilities Overview and Production Chains."
+          "Yellow means paused. Hover over the switch to read the cause. If a public order lacks an input, ask whether the crew wants it replenished. The order can resume once its requirements are met. For a recent change, open View Actions Log to see who placed orders or modified the building.",
+          "Leaving the wiring alone and asking before drawing stock are courtesies we recommend. Siege Camp’s Code of Conduct prohibits griefing and deliberate harm to teammates. A paused order or a full queue alone tells you nothing about anyone’s intent."
         ]
       }
     ],
-    "mistake": "Treating a public facility as a personal supply depot — taking its output while contributing nothing back.",
-    "tip": "If you draw from a shared facility, give back: resources, labour, or maintenance. Shared industry runs on reciprocity.",
+    "mistake": "Choosing Public for a private pickup can use materials another player already brought for a different delivery.",
+    "tip": "Try a specific request. “I brought my own inputs and see four orders running. Is anyone waiting for the last spot?”",
+    "scope": "Foxhole on PC, Update 68. This example covers solid inputs at a Materials Factory. Power plants have different order limits.",
+    "lastUpdated": "2026-12-26",
     "related": [
       "facilities/overview",
       "facilities/production-chains",
       "guides/how-to-not-waste-supplies",
       "logistics/public-stockpiles"
     ],
-    "sources": [
-      "official-wiki",
-      "discord"
-    ],
-    "updateNotes": "Facility ownership and access mechanics are adjusted between updates."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Materials_Factory",
+        "label": "Reservation, stockpile access, order controls and log"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-56-release-notes",
+        "label": "Siege Camp · Production orders and public release timer"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Facilities",
+        "label": "Order limits by facility type"
+      },
+      {
+        "url": "https://www.foxholegame.com/codeofconduct",
+        "label": "Siege Camp · Code of Conduct"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 release notes"
+      }
+    ]
   },
   {
     "slug": "common-facility-mistakes",

@@ -70,64 +70,80 @@
     "section": "weapons",
     "icon": "rifle",
     "title": "SMGs",
-    "seoTitle": "Foxhole SMG Guide: Close-Quarters Weapons",
-    "metaDescription": "Foxhole SMG guide: the close-range role of submachine guns, when to use them, and ammo considerations.",
+    "seoTitle": "Foxhole SMGs | Compare slots and 9mm inventory space",
+    "metaDescription": "Compare Foxhole’s Fiddler, Liar, Lionclaw and Pitch Gun. Check which fits beside a Trauma Kit and how much backpack space spare 9mm magazines take.",
     "tagline": "Close-quarters firepower.",
-    "summary": "Submachine guns dominate close range — towns, trenches, and base interiors — but fall off badly at distance. They are a situational tool, not a default.",
-    "teaches": [
-      "The close-range role of SMGs",
-      "When to choose an SMG over a rifle",
-      "What to avoid",
-      "Ammo notes"
-    ],
+    "summary": "If you need to keep a Trauma Kit equipped, look for the Colonial Pitch Gun. It uses the secondary slot. The other three Foxhole SMGs use the same primary slot as the kit. All four take the 9mm item, so matching ammo alone cannot tell you which one fits.",
     "sections": [
       {
-        "heading": "What role SMGs fill",
+        "heading": "Which slot is free?",
         "body": [
-          "SMGs deliver a high volume of fire at short range, which makes them strong in the cramped fighting of towns, trench clearing, and assaulting structures.",
-          "Their effectiveness drops sharply with distance — they are a specialist's close-range tool."
+          "The Colonial “Lionclaw” mc.VIII goes in slot 1 and holds 20 rounds in the game. “The Pitch Gun” mc.V goes in slot 2 and holds 15. If a teammate asks for the smaller Colonial SMG to carry beside a primary item, check the slot number before leaving the stockpile.",
+          "The two Warden models, the Fiddler Submachine Gun Model 868 and the No.1 “The Liar” Submachine Gun, both use slot 1 and hold 25 rounds. The Fiddler weighs less in your inventory. The Liar has a longer effective range in the game, 24 metres compared with 22 for the Fiddler."
         ]
       },
       {
-        "heading": "When to choose an SMG",
+        "heading": "Why the same 9mm icon gives different counts",
         "body": [
-          "Reach for an SMG when you know the fight will be close: assaulting a town, clearing a trench, or storming a base. For open ground or general use, a rifle remains better.",
-          "Many players carry an SMG situationally rather than as their everyday weapon."
+          "Foxhole treats 9mm as a magazine item. Imagine three players each taking one full magazine for a different SMG. The player with the Fiddler gets 25 rounds, the one with the Lionclaw gets 20 and the one with the Pitch Gun gets 15. Each has used one stockpile item. If someone asks for “20 more,” ask whether they mean rounds or magazines."
         ]
       },
       {
-        "heading": "What to avoid",
+        "heading": "Will four spare magazines fit?",
         "body": [
-          "Do not carry an SMG into long-range fights and expect to compete. Trying to skirmish across open ground with one wastes both the weapon and your position.",
-          "Match the weapon to the range you expect."
-        ]
-      },
-      {
-        "heading": "Ammo notes",
-        "body": [
-          "SMGs burn through ammunition quickly because of their fire rate, so carry generous spare magazines and plan resupply accordingly.",
-          "That ammo appetite is part of the cost of bringing one."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "SMGs complement Rifles and pair with Infantry Basics for close-quarters positioning."
+          "The standard Soldier Uniform has eight inventory slots and stacks up to three 9mm magazines in one slot. Suppose six slots are occupied by other items. Put three spares in the seventh slot and the fourth in the eighth. The next two fit in that last stack. A seventh spare would need another slot.",
+          "With a uniform that gives no 9mm stacking bonus, the same four spares take four slots. If you have only two slots free, you can carry two spares. Check the uniform and the backpack before taking extra magazines for a teammate."
         ]
       }
     ],
-    "mistake": "Using an SMG as an all-rounder and losing every medium-range exchange. It is a close-range specialist.",
-    "tip": "Bring an SMG when you already know the fight is close — town assaults and trench clearing. Otherwise default to a rifle.",
+    "mistake": "A free secondary slot will not help you equip the Lionclaw alongside a Trauma Kit. Both need the primary slot.",
+    "tip": "When answering a stockpile request, give the model and the count of spare 9mm magazines separately. The loaded magazine is easy to count twice.",
+    "scope": "Foxhole on PC, Update 68. The backpack example counts spare magazines and starts with no 9mm stacks. Weight can still limit what you want to carry.",
+    "lastUpdated": "2026-12-26",
     "related": [
       "weapons/rifles",
       "weapons/machine-guns",
       "combat/infantry-basics",
       "combat/trenches-and-cover"
     ],
-    "sources": [
-      "official-wiki"
-    ],
-    "updateNotes": "SMG performance and variants differ by faction and are tuned between updates."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Submachine_Gun",
+        "label": "Foxhole SMG roster and in-game magazine sizes"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Fiddler_Submachine_Gun_Model_868",
+        "label": "Fiddler equipment slot and capacity"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/No.1_%E2%80%9CThe_Liar%E2%80%9D_Submachine_Gun",
+        "label": "Liar equipment slot, weight and range"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/%E2%80%9CLionclaw%E2%80%9D_mc.VIII",
+        "label": "Lionclaw equipment slot and capacity"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/%E2%80%9CThe_Pitch_Gun%E2%80%9D_mc.V",
+        "label": "Pitch Gun secondary slot and capacity"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Trauma_Kit",
+        "label": "Trauma Kit primary slot"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/9mm",
+        "label": "9mm inventory stacking by uniform"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Uniform",
+        "label": "Default inventory size and stacking"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 release notes"
+      }
+    ]
   },
   {
     "slug": "machine-guns",
