@@ -234,78 +234,65 @@
     "section": "maps",
     "icon": "mappin",
     "title": "Supply Lines",
-    "seoTitle": "Foxhole Supply Lines Guide",
-    "metaDescription": "Foxhole supply lines guide: how supply routes connect production to the front and why cutting them wins wars.",
+    "seoTitle": "Foxhole Supply Lines | Check stockpiles and map coverage",
+    "metaDescription": "Trace a Foxhole delivery from a Depot to a friendly base. Check the stockpile, spot a coverage gap at a border and avoid duplicating an incoming load.",
     "tagline": "The routes that feed the war.",
-    "summary": "Supply lines are the routes that carry materials and equipment from backline production to the front. Protecting your own and cutting the enemy's is one of the most decisive things players do.",
-    "teaches": [
-      "What supply lines are",
-      "Why cutting them is decisive",
-      "How to protect your own",
-      "Reading supply lines on the map"
-    ],
+    "summary": "Start at the friendly base that needs supplies. Hover over it on the map to see what it holds. Work back to a Storage Depot or Seaport, then check the road between them for gaps in your faction’s map intelligence.",
     "sections": [
       {
-        "heading": "What supply lines are",
+        "heading": "Is the request still open?",
         "body": [
-          "A supply line is the chain of roads, rail, and sea routes that moves supply from where it is produced to the bases that consume it.",
-          "Every active front sits at the end of one or more supply lines."
+          "A text Map Post can outlast the player who wrote it. Read the comments and ask what has already arrived. At the source, cycle through the stockpiles you can access. Confirm which one you plan to use before telling a second driver to meet you there.",
+          "Suppose a player requested 12 crates of one item. A driver confirms 5 arrived after the request, and another has 4 on the way. That leaves 3 crates to assign. If the second driver turns back with the load, the amount still needed rises to 7. Keep the 4 separate from the delivered count until someone confirms they arrived."
         ]
       },
       {
-        "heading": "Why cutting them is decisive",
+        "heading": "Why does the road look empty?",
         "body": [
-          "A front cut off from supply collapses even if its defenders are skilled — they simply run out of shirts, ammo, and equipment. Cutting an enemy supply line can win a region without assaulting it.",
-          "Supply denial is one of the most powerful strategies in the game."
+          "Check the last intelligence update in the lower left of the map. Interact with a base to refresh it, or equip a Radio for repeated updates. The Radio receives your faction’s reports. A fresh timestamp cannot tell you what is happening beyond their coverage.",
+          "Turn on Intel Coverage in the map legend. Look for the white circle around a Watch Tower. Even if the tower stands next to a region border, it can gather information only in its own region. Inspect the far side separately."
         ]
       },
       {
-        "heading": "Protecting your own",
+        "heading": "Two routes share the same crossing",
         "body": [
-          {
-            "list": [
-              "Watch the regions and routes your supply passes through",
-              "Respond quickly to raids and partisans on your lines",
-              "Keep alternate routes in mind if a line is threatened",
-              "Treat a quiet supply route as something to guard, not ignore"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Reading supply lines",
-        "body": [
-          "On the map, trace how supply must travel from backline production to each front. The chokepoints — borders, key regions, single routes — are where the war is most vulnerable.",
-          "Both attacking and defending those chokepoints is high-value work."
-        ]
-      },
-      {
-        "heading": "When to focus on supply lines",
-        "body": [
-          "Focus on supply lines when a front is stable and the war is grinding — that is when logistics, not firefights, decides the outcome. Partisan and recon players especially should think in supply lines.",
-          "Find the chokepoint and you find the decisive ground."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This ties together the Maps section with Recon and Partisans, Trains, and the Logistics section."
+          "Imagine the main road and a longer track merge at a bridge. If the problem is on the main road before the junction, the track may help. If the problem is at the bridge, both routes lead straight to it.",
+          "Ask a recent driver when they crossed and which side they reached. Check for a different crossing or a source already on the receiving side before taking the longer road."
         ]
       }
     ],
-    "mistake": "Focusing only on the firefight at the front while the supply line behind it goes unwatched and gets cut.",
-    "tip": "Trace your faction's supply lines on the map and find the chokepoints. That is where both attack and defence pay off most.",
+    "mistake": "An old request for crates and a current stockpile count can refer to different units. Confirm the unit with the requester before subtracting anything.",
+    "tip": "When you leave, comment on the request with the item, quantity and destination. Update it again once the load arrives.",
+    "scope": "Foxhole on PC, Update 68. The request and road layout are examples. All quantities refer to crates of the same item.",
+    "lastUpdated": "2026-12-26",
     "related": [
       "maps/world-map",
       "combat/recon-and-partisans",
       "logistics/trains",
       "maps/backline-regions"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Region connections and route layouts vary by war; the principle of supply denial is constant."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Map_Screen",
+        "label": "Stockpile tooltips, accessible reserves and map legend"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Map_Post",
+        "label": "Player comments and persistence after logout"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Map_Intelligence",
+        "label": "Intel timestamps, updates and region boundaries"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Watch_Tower",
+        "label": "Watch Tower coverage and regional limits"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Radio",
+        "label": "Receiving intelligence while equipped"
+      }
+    ]
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);

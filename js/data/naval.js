@@ -6,72 +6,73 @@
     "section": "naval",
     "icon": "ship",
     "title": "Naval Overview",
-    "seoTitle": "Foxhole Naval Guide: An Overview",
-    "metaDescription": "Foxhole naval guide: why sea lanes are supply lines, the role of water in the war, and how naval play fits in.",
+    "seoTitle": "Foxhole Naval Overview | Pick a ship for your first trip",
+    "metaDescription": "Choose a barge, freighter or gunboat in Foxhole. Count passengers, plan the crane handoff and compare sailing time with the complete road trip.",
     "tagline": "The war reaches across the water.",
-    "summary": "Foxhole's map includes water, and water is not a barrier so much as another battlefield. Sea lanes are supply lines, coasts are vulnerable, and naval play opens routes and threats the land war cannot.",
-    "teaches": [
-      "Why water matters in Foxhole",
-      "Sea lanes as supply lines",
-      "The threats naval play creates",
-      "How naval fits the wider war"
-    ],
+    "summary": "Ask what has to come off the boat at the other end. For a group walking onto a beach, look for a BMS - Aquatipper. For a load of Shipping Containers between Seaports, look for a BMS - Ironship.",
     "sections": [
       {
-        "heading": "Why water matters",
+        "heading": "Can everyone cross on one barge?",
         "body": [
-          "Large stretches of the Foxhole map are water. Rather than dividing the war into separate theatres, water connects them — for whoever controls it.",
-          "Ignoring the naval dimension means leaving coasts and sea routes unguarded."
+          "An Aquatipper carries a driver and up to six passengers. If eight people are waiting and one will drive, seven need deck space. You are one place short. Arrange a second crossing or find another boat before anyone boards.",
+          "If the ramp will not come up, count the passengers again. An overloaded barge cannot retract its ramp. For the landing, look for a beach or a Seaport dock. You cannot lower the ramp at every stretch of shoreline."
         ]
       },
       {
-        "heading": "Sea lanes are supply lines",
+        "heading": "Where will you unload the freighter?",
         "body": [
-          "Ships can move large quantities of supply across water faster than any land detour. A controlled sea lane is a logistics artery; a contested one is a vulnerability.",
-          "Naval logistics can supply coastal regions that are awkward to reach overland."
+          "The Ironship carries up to five eligible shippables in its hold. Ask for a crane at each end. At the receiving Seaport, find someone to move the Shipping Containers onto the loading area so the crew can transfer the crates. A crane on a remote shore could lift a container off your boat and still leave you without a way to retrieve the crates there.",
+          "Time the handoff before deciding that sailing is quicker. Suppose the road trip takes 24 minutes. The boat needs 5 minutes to load, 12 to sail and 4 to unload at the same destination. That saves 3 minutes. A 3-minute wait for a crane erases the gain. If your real destination is inland, include the drive from the port as well."
         ]
       },
       {
-        "heading": "Threats naval play creates",
+        "heading": "What if the crew wants an escort?",
         "body": [
-          "Naval forces can raid coastlines, threaten coastal bases, and support or oppose landings. A coast that feels safe can become a front the moment the enemy commits ships.",
-          "Coastal regions need to account for the sea, not just the land."
-        ]
-      },
-      {
-        "heading": "How naval fits the war",
-        "body": [
-          "Naval is a supporting dimension: it enables logistics, landings, and coastal pressure that shape the land war rather than replacing it.",
-          "Even players who never crew a ship should understand that the coast is a real axis."
-        ]
-      },
-      {
-        "heading": "Getting started with naval",
-        "body": [
-          "Naval play is crew-intensive and benefits from coordination. Start by helping with naval logistics before moving to combat ships.",
-          "As with everything in Foxhole, learn the supporting roles first."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Continue with Naval Logistics, Landing Operations, and Large Ships."
+          "A gunboat has a mortar turret and mounts for tripod weapons. If a crew asks for a gunboat alongside the freighter, ask which position needs a player. You may be more useful staying at the dock to unload if the boat is already staffed.",
+          "At the helm, use the mouse wheel to adjust the ship’s throttle and watch the speedometer. Try a small adjustment in open water to see how the vessel responds before approaching a busy dock."
         ]
       }
     ],
-    "mistake": "Assuming a coastal region is safe because the land front is quiet. The sea is its own approach.",
-    "tip": "Treat the coastline of any region you defend as a real frontier. Watch the water the way you watch the roads.",
+    "mistake": "Counting only the players on shore can leave an extra passenger stranded. Include anyone already standing on the barge.",
+    "tip": "Before leaving, get a name for each job. Who is steering, who has the crane at the far end and who is taking the cargo inland?",
+    "scope": "Foxhole on PC, Update 68. The barge example assumes a clear deck. Travel times are invented for comparison and include no onward drive.",
+    "lastUpdated": "2026-12-26",
     "related": [
       "naval/logistics",
       "naval/landing-operations",
       "naval/large-ships",
       "maps/world-map"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Naval mechanics and ship types are adjusted between updates."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/BMS_-_Aquatipper",
+        "label": "Barge capacity, ramp limits and landing sites"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/BMS_-_Ironship",
+        "label": "Freighter hold and crane access"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Shipping_Container",
+        "label": "Transferring container contents at a loading area"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Seaport",
+        "label": "Stationary cranes and loading areas"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Gunboat",
+        "label": "Gunboat turret and mounts"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 ship throttle"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/devblog-update-68-engines-of-war",
+        "label": "Siege Camp · Mouse wheel and speedometer"
+      }
+    ]
   },
   {
     "slug": "logistics",
@@ -236,78 +237,58 @@
     "section": "naval",
     "icon": "ship",
     "title": "Large Ships",
-    "seoTitle": "Foxhole Large Ships Guide",
-    "metaDescription": "Foxhole large ships guide: crewing major naval vessels, their cost, and why they need coordination and support.",
+    "seoTitle": "Foxhole Large Ships | Stop flooding and use a Dry Dock",
+    "metaDescription": "Trace a flooded room, patch a leak and check a stalled Dry Dock repair. Learn why a Large Ship can stay damaged after the water is gone.",
     "tagline": "Capital vessels and their crews.",
-    "summary": "Large ships are among Foxhole's most powerful and expensive assets. They project force across water — but only with a full crew, real coordination, and support. A large ship lost is a serious blow.",
-    "teaches": [
-      "What large ships do",
-      "Why they need a full crew",
-      "The cost and risk involved",
-      "When large ships are worth committing"
-    ],
+    "summary": "If you find water below deck, tell the crew which room is filling. Close the bulkhead doors to limit the spread, check the hull and bring a Water Bucket. A dry room can still have a damaged hull.",
     "sections": [
       {
-        "heading": "What large ships do",
+        "heading": "The next compartment is filling too",
         "body": [
-          "Large ships project naval power: they can fight other vessels, threaten coastlines, support landings, and dominate sea lanes.",
-          "A capital vessel in play reshapes the naval situation of a region."
+          "A hole below the waterline lets water into the room beside it. An open bulkhead door lets the water reach the next room. Close it early. A large difference in water levels can keep a closed door from opening again.",
+          "Before sealing a door, make sure the people inside know how to get back to the stairs. Have one player check the adjoining compartment. If it stays dry, that player can bring tools or help bail."
         ]
       },
       {
-        "heading": "Why they need a full crew",
+        "heading": "The water keeps coming back",
         "body": [
-          "Large ships are heavily crew-dependent. Steering, gunnery, damage control, and coordination all need players, and an undercrewed ship is slow, blind, and easy to defeat.",
-          "Never take a large ship out without the crew to run it."
+          "Reload a Water Bucket in the flooded room, carry it to the deck and throw the water overboard. If the level rises again, look for an unsealed hole or an open connection to another flooded room.",
+          "Use a Hammer and Basic Materials on an ordinary hole. A large breach needs Metal Beams. Even after the flow stops, the large breach can reopen if the same compartment takes another hole. Plan to take the ship to a Dry Dock for a full repair."
         ]
       },
       {
-        "heading": "Cost and risk",
+        "heading": "The Dry Dock will not start",
         "body": [
-          "Large ships represent an enormous amount of logistics and facility work. Losing one is a major loss, so they should be committed deliberately, not casually sailed into danger.",
-          "Treat a large ship as a faction asset, not a personal vehicle."
-        ]
-      },
-      {
-        "heading": "Support and coordination",
-        "body": [
-          {
-            "list": [
-              "Crew every essential station before sailing",
-              "Coordinate with escorts and supporting vessels",
-              "Plan resupply, repair, and a route home",
-              "Have a withdrawal plan before committing to a fight"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "When to commit a large ship",
-        "body": [
-          "Commit large ships for significant operations — major landings, breaking a sea lane, decisive naval engagements — with the crew and support to back them.",
-          "Do not sail a capital ship for sightseeing or solo experiments."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Large ships tie into the Naval Overview, Landing Operations, and How to Not Waste Supplies given their cost."
+          "Check that the ship is centered, its starboard side faces the dock and its anchor is raised. Close the dock, confirm it has power and check its supply of Naval Shell Plating.",
+          "Starting a repair consumes 10 plating even for light damage. If two ships need a repair each and the crew has 16 plating, starting the first leaves 6. Ask for 4 more before promising the second crew a repair.",
+          "Starting the repair clears the holes and water. Health recovers over time. Check the progress bar before telling the crew the ship is ready."
         ]
       }
     ],
-    "mistake": "Taking an expensive large ship out undercrewed or alone. It performs poorly and its loss sets the faction back badly.",
-    "tip": "A large ship is a faction asset. Crew it fully, escort it, and never commit it without a way to withdraw.",
+    "mistake": "A Hammer can patch an ordinary hole. Using it on the ship will not restore the missing health on its own.",
+    "tip": "Give the driver two separate reports. Say whether the leak is sealed and whether the room is still flooded.",
+    "scope": "Foxhole on PC, Update 68. This guide covers Large Ships. The example counts one Dry Dock repair start per ship, excluding construction costs.",
+    "lastUpdated": "2026-12-26",
     "related": [
       "naval/overview",
       "naval/landing-operations",
       "naval/logistics",
       "guides/how-to-not-waste-supplies"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Large ship types and naval combat balance are adjusted between updates."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Large_Ships",
+        "label": "Floodable rooms, bulkhead doors, leak repairs and dock alignment"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Water_Bucket",
+        "label": "Bailing water from a flooded room"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Dry_Dock",
+        "label": "Repair conditions, plating and progress"
+      }
+    ]
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);
