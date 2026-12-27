@@ -6,234 +6,224 @@
     "section": "facilities",
     "icon": "factory",
     "title": "Facilities Overview",
-    "seoTitle": "Foxhole Facilities Guide: An Overview",
-    "metaDescription": "Foxhole facilities guide: what player-built facilities are, why they are advanced logistics, and why beginners should not overbuild.",
+    "seoTitle": "Foxhole Facilities Overview | Where to take Salvage",
+    "metaDescription": "Choose between a Refinery and a Materials Factory in Foxhole. Split one load of Salvage between two requests and check where the finished materials go.",
     "tagline": "Advanced industry, not a beginner toy.",
-    "summary": "Facilities are large player-built industrial sites that produce the war's advanced equipment. They are powerful and important — and they are an advanced project, not something a new player should start solo.",
-    "teaches": [
-      "What facilities are",
-      "Why they are advanced logistics",
-      "Why beginners should not overbuild",
-      "How to get involved safely"
-    ],
+    "summary": "Ask the builder for the full item name before you leave the Salvage field. A request for Basic Materials sends you to a Refinery. A request for Construction Materials can take you to a player-built Materials Factory. Both start with Salvage.",
     "sections": [
       {
-        "heading": "What facilities are",
+        "heading": "What does a facility do?",
         "body": [
-          "Facilities are player-constructed industrial complexes that process resources and produce advanced materials and equipment beyond what standard refineries and factories make.",
-          "They are infrastructure projects: large, ongoing, and central to a faction's high-end production."
+          "Players build facilities to make materials, structures and vehicles. The easiest way to learn how one works is to follow a single request. Ask a crew which building takes your load and who will pick up the output.",
+          "If a builder asks for “bmats” for a repair, they mean Basic Materials. At a Refinery, two Salvage make one Basic Material. If they ask for “cmats” for a facility upgrade, the basic Materials Factory recipe takes ten Salvage and 2 MW of power for one unit of Construction Materials."
         ]
       },
       {
-        "heading": "Why they are advanced logistics",
+        "heading": "Split a load between two builders",
         "body": [
-          "A facility is not a single building. It is a system of connected production, power, and resource flow that has to be planned, maintained, and supplied continuously.",
-          "Running one well requires understanding the whole logistics chain it sits inside."
+          "Suppose you have 300 Salvage. One builder needs 100 bmats and another wants ten cmats. Set aside 200 Salvage for the Refinery. The other 100 go to the Materials Factory. That fills both requests exactly.",
+          "Now suppose you only have 240 Salvage and the repair comes first. After you set aside 200, the factory can make four cmats. Tell the second builder that six are still missing. Another 60 Salvage would cover them."
         ]
       },
       {
-        "heading": "Why beginners should not overbuild",
+        "heading": "Check the handoff",
         "body": [
-          "New players sometimes start ambitious facilities they cannot finish, supply, or maintain. The result is a half-built site that consumes resources and produces nothing.",
-          "Facilities you cannot sustain are a drain, not an asset."
-        ]
-      },
-      {
-        "heading": "How to get involved safely",
-        "body": [
-          {
-            "list": [
-              "Join an existing facility run by experienced players first",
-              "Learn power, pipelines, and production flow before building",
-              "Contribute resources and labour to a working facility",
-              "Only start your own once you understand the full system"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Why facilities matter",
-        "body": [
-          "Despite the caution, facilities are vital. They produce advanced equipment that decides late-war fights. The point is to respect their complexity, not avoid them.",
-          "Learn them properly and facility work becomes one of the most rewarding logistics roles."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Continue with Power and Pipelines, Production Chains, and Facility Etiquette."
+          "At the Materials Factory, hover over Facility Recipe to confirm the inputs and output. If the crew asks you to run an order, agree on the quantity first. Production repeats while the requirements are met. Watch the count and switch off your order when you have enough.",
+          "Before moving the goods, check whether the crew wants them delivered to a builder or kept for another recipe. Construction Materials can go straight into a facility upgrade or become an ingredient at the next building."
         ]
       }
     ],
-    "mistake": "Starting a large solo facility as a new player. You will most likely leave behind a half-built, resource-draining site.",
-    "tip": "Join a working facility before building your own. Contributing to an established one teaches the whole system safely.",
+    "mistake": "Refining the entire load into Basic Materials leaves no Salvage for the Construction Materials order.",
+    "tip": "Repeat the two pickup points back to the drivers. “One hundred bmats at the Refinery, ten cmats at the Materials Factory” gives each driver a destination and a count.",
+    "scope": "Foxhole on PC, Update 68. This example uses existing buildings and the standard Salvage recipes. The factory has power and both orders start with no finished stock.",
+    "lastUpdated": "2026-12-27",
     "related": [
       "facilities/power-and-pipelines",
       "facilities/production-chains",
       "facilities/facility-etiquette",
       "logistics/refinery-factory-loop"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Facility mechanics are complex and frequently adjusted between updates."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Facilities",
+        "label": "Player-built production sites and technology requirements"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Basic_Materials",
+        "label": "Bmats, repair uses and the Refinery recipe"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Refinery",
+        "label": "Salvage conversion at the Refinery"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Construction_Materials",
+        "label": "Cmats, upgrades and standard recipe"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Materials_Factory",
+        "label": "Power requirement, recipe display and repeating orders"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 release notes"
+      }
+    ]
   },
   {
     "slug": "power-and-pipelines",
     "section": "facilities",
     "icon": "wrench",
     "title": "Power and Pipelines",
-    "seoTitle": "Foxhole Facility Power and Pipelines Guide",
-    "metaDescription": "Foxhole guide to facility power and pipelines: keeping advanced production running with energy and resource flow.",
+    "seoTitle": "Foxhole Power and Pipelines | Trace a stalled factory",
+    "metaDescription": "Check a Foxhole diesel supply, compare power demand with generation and find the right inlet when a pipeline has liquid but a plant runs dry.",
     "tagline": "Keeping the lights on and the resources moving.",
-    "summary": "Facilities do not run on their own. Power keeps production buildings working, and pipelines move resources between them. Get either wrong and the whole facility stalls.",
-    "teaches": [
-      "Why facilities need power",
-      "How pipelines move resources",
-      "Planning facility layout",
-      "Avoiding bottlenecks"
-    ],
+    "summary": "Follow two routes when a factory slows down. Trace the Power Line from the building to the generator through the Power Poles. Then follow the fuel supply to the generator’s inlet. A full pipeline tells you little about the power reaching a factory.",
     "sections": [
       {
-        "heading": "Why facilities need power",
+        "heading": "Can the plant cover both jobs?",
         "body": [
-          "Many facility buildings require power to operate. Without an adequate, steady supply, production slows or stops regardless of how much raw material is on hand.",
-          "Power generation and fuel for it are part of the facility's ongoing logistics."
+          "Suppose one Diesel Power Plant supplies a Metalworks Factory making Pipes. The plant supplies 5 MW and the recipe needs all 5 MW. Now start a standard Construction Materials order in a separate Materials Factory on the same network. It needs another 2 MW.",
+          "The two buildings now need 7 MW between them. With only 5 MW available, production slows. Check the power figures at a Power Pole. If the Pipes are urgent, ask the other operator to wait until the Pipes are ready, or arrange more generation."
         ]
       },
       {
-        "heading": "How pipelines work",
+        "heading": "How long will the diesel last?",
         "body": [
-          "Pipelines carry resources — such as liquids and processed materials — between facility buildings, replacing the need to haul everything by hand inside the site.",
-          "A facility laid out with sensible pipeline runs is far more efficient than one that is not."
+          "At full demand, the standard plant burns 25 litres of Diesel in 45 seconds. With exactly 100 litres in the tank and no refills, four cycles give you 180 seconds, or three minutes.",
+          "If the factories finish early, the same fuel can last longer. The plant uses less when supply exceeds demand and stops consuming fuel at zero demand. Check the active orders before using that three-minute estimate to schedule a delivery."
         ]
       },
       {
-        "heading": "Planning layout",
+        "heading": "The pipe is full but the tank is empty",
         "body": [
-          "Facility layout should be planned before construction: where power is generated, how pipelines connect production, and how trucks and trains reach the site to deliver and collect.",
-          "Retrofitting a badly planned facility is painful, so plan first."
-        ]
-      },
-      {
-        "heading": "Avoiding bottlenecks",
-        "body": [
-          {
-            "list": [
-              "Ensure power keeps up with the buildings that need it",
-              "Route pipelines so no production stage starves",
-              "Keep fuel and inputs flowing, not just stockpiled once",
-              "Leave access for vehicles to load and unload"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "When this matters",
-        "body": [
-          "Power and pipeline planning matters the moment a facility grows beyond a couple of buildings. Small additions can be informal; real facilities need design.",
-          "Treat it as engineering, because that is what it is."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This connects to the Facilities Overview, Production Chains, and the broader Logistics section."
+          "Open a pipeline segment and check which liquid it contains. A full line of the wrong liquid is no help to a plant expecting Diesel. Follow the connection to the plant’s inlet. Check the filter before filling an empty network.",
+          "Connected pipeline segments share their liquid. Three ordinary segments at 100 litres each can hold 300 litres in total. That is storage capacity. Check the tank at the plant itself to see whether fuel is arriving. Solid goods such as Construction Materials need a separate delivery."
         ]
       }
     ],
-    "mistake": "Adding production buildings without scaling power and pipelines. The new buildings sit idle and the materials are wasted.",
-    "tip": "Plan power and pipeline routes before you build. A facility is an engineering project, so design it like one.",
+    "mistake": "Building a longer pipeline adds storage space. It cannot increase the generator’s 5 MW output.",
+    "tip": "When asking for help, report the liquid in the line, the fuel in the tank and the supply and demand at the pole. That gives the next player three separate readings to check.",
+    "scope": "Foxhole on PC, Update 68. The examples use an unmodified Diesel Power Plant, one order per factory and no other loads. The storage example excludes silos and facility tanks.",
+    "lastUpdated": "2026-12-27",
     "related": [
       "facilities/overview",
       "facilities/production-chains",
       "facilities/facility-etiquette",
       "logistics/refinery-factory-loop"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Power and pipeline mechanics are complex and adjusted between updates."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Facilities",
+        "label": "Power distribution, pole readings and liquid networks"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Diesel_Power_Plant",
+        "label": "Diesel consumption, inlet and reduced demand"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Facility_Power",
+        "label": "Power output and cycle duration"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Materials_Factory",
+        "label": "Standard Construction Materials load"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Metalworks_Factory",
+        "label": "Pipe production load"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Pipeline",
+        "label": "Liquid gauge, filters, connections and segment storage"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-56-release-notes",
+        "label": "Siege Camp · Production under limited power"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-61-release-notes",
+        "label": "Siege Camp · Shared pipe systems"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 release notes"
+      }
+    ]
   },
   {
     "slug": "production-chains",
     "section": "facilities",
     "icon": "factory",
     "title": "Production Chains",
-    "seoTitle": "Foxhole Facility Production Chains Guide",
-    "metaDescription": "Foxhole production chains guide: how facility output is built from multi-stage processing of resources.",
+    "seoTitle": "Foxhole Production Chains | Materials for two Pipes",
+    "metaDescription": "Work backwards from two Pipes in Foxhole. Count the processed materials, Components and Salvage to bring, then adjust the order for supplies already on site.",
     "tagline": "Multi-stage industry, planned end to end.",
-    "summary": "Facility output comes from production chains: resources processed through several stages into advanced materials and equipment. Understanding the chain is what lets a facility actually produce something useful.",
-    "teaches": [
-      "What a production chain is",
-      "Why each stage depends on the last",
-      "Planning output around need",
-      "Keeping a chain flowing"
-    ],
+    "summary": "For two Pipes from scratch, bring 180 Salvage to a Materials Factory and 120 Components to a Metalworks Factory. The two loads meet at the Metalworks Factory after the first crew turns the Salvage into Construction Materials.",
     "sections": [
       {
-        "heading": "What a production chain is",
+        "heading": "Start with the construction plan",
         "body": [
-          "A production chain is a sequence of processing steps. Raw and refined resources pass through multiple facility buildings, each adding a stage, until the final advanced product emerges.",
-          "Nothing high-end appears in one step; it is the end of a chain."
+          "Check that your faction has unlocked Tier 2 Facilities and the crew has both factories available. An ordinary Pipeline segment costs one Pipe. For two new segments, ask for two individual Pipes.",
+          "At the Metalworks Factory, hover over Facility Recipe on the Pipe line. Each Pipe takes three Processed Construction Materials, often called pcons. Two Pipes need six pcons. Check the word “Processed” before counting anything in storage."
         ]
       },
       {
-        "heading": "Why stages depend on each other",
+        "heading": "Work back to the two deliveries",
         "body": [
-          "Each stage consumes the output of the previous one. If any stage stalls — from missing inputs, no power, or no labour — everything downstream stops with it.",
-          "A chain is only as fast as its slowest or most-starved stage."
+          "Each pcon takes three Construction Materials and 20 Components on the standard recipe. Six pcons therefore need 18 Construction Materials and 120 Components.",
+          "The basic Materials Factory recipe uses ten Salvage per unit of Construction Materials. Run it 18 times using 180 Salvage. Bring those 18 units to the Metalworks Factory. Make the six pcons there, then switch to the Pipe recipe.",
+          "Both Metalworks recipes need 5 MW. If you only have 5 MW available, finish the 2 MW Materials Factory job before you start the Metalworks run on that network."
         ]
       },
       {
-        "heading": "Planning output around need",
+        "heading": "What if some parts are already there?",
         "body": [
-          "Decide what the war actually needs before committing a facility's chain to producing it. Producing advanced equipment nobody is using wastes enormous upstream effort.",
-          "Coordinate facility output with frontline demand."
-        ]
-      },
-      {
-        "heading": "Keeping a chain flowing",
-        "body": [
-          {
-            "list": [
-              "Keep every stage supplied with its inputs",
-              "Watch for the bottleneck stage and reinforce it",
-              "Maintain power and pipelines feeding the chain",
-              "Move finished output forward instead of letting it pile up"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "When chains matter",
-        "body": [
-          "Production chains matter most for advanced equipment that frontline factories cannot make. For everyday gear, the standard refinery-factory loop is simpler and sufficient.",
-          "Use facilities for what only facilities can produce."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This builds on the Facilities Overview and Power and Pipelines, and connects back to the Refinery and Factory Loop."
+          "Suppose the crew has one spare pcon and four ordinary Construction Materials. You need five more pcons. That cuts the Components order to 100 and the Construction Materials requirement to 15.",
+          "Subtract the four ordinary units already on hand. The Materials Factory now needs to make 11, so send 110 Salvage. Check the result with the driver before they set out. Compared with starting from scratch, the two loads are lighter by 70 Salvage and 20 Components."
         ]
       }
     ],
-    "mistake": "Running a full production chain to make advanced equipment that no one at the front is asking for. The whole chain's effort is wasted.",
-    "tip": "Identify the bottleneck stage and feed it first. A chain only moves as fast as its most-starved step.",
+    "mistake": "Counting a spare pcon as one ordinary Construction Material misses the Components it already contains.",
+    "tip": "Ask for stock counts in the order you will use them for planning. Count finished Pipes first, then pcons, then ordinary Construction Materials.",
+    "scope": "Foxhole on PC, Update 68. Standard recipes at existing powered facilities. Totals exclude building costs, fuel and insulation. The stock example assumes the crew can use the spare materials.",
+    "lastUpdated": "2026-12-27",
     "related": [
       "facilities/overview",
       "facilities/power-and-pipelines",
       "logistics/refinery-factory-loop",
       "facilities/facility-etiquette"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Production recipes and chain stages are complex and frequently adjusted."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Pipe",
+        "label": "Tier 2 requirement, recipe and use"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Pipeline",
+        "label": "One Pipe for each standard segment"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Processed_Construction_Materials",
+        "label": "Standard pcon recipe and upgrade alternatives"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Metalworks_Factory",
+        "label": "Recipe display, inputs and power for both steps"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Construction_Materials",
+        "label": "Standard Salvage conversion"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Materials_Factory",
+        "label": "Power for standard Construction Materials"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 release notes"
+      }
+    ]
   },
   {
     "slug": "facility-etiquette",
