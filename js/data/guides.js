@@ -101,80 +101,69 @@
     "section": "guides",
     "icon": "crosshair",
     "title": "Frontline Basics",
-    "seoTitle": "Foxhole Frontline Basics: How to Behave at the Front",
-    "metaDescription": "Foxhole frontline guide: cover, fallback bases, supply discipline, and how to be useful in a fight without wasting resources.",
+    "seoTitle": "Foxhole Frontline Basics | Where can you respawn?",
+    "metaDescription": "Set a Home Base and a Forward Base in Foxhole, compare their supplies and decide where to regroup if the front runs out of shirts.",
     "tagline": "How to be useful once you arrive.",
-    "summary": "The front is not a place to test your aim in the open. It is a place to hold ground, support a group, and keep the base behind you supplied and intact.",
-    "teaches": [
-      "How to read a frontline",
-      "Using cover and fallback bases",
-      "Supply discipline under fire",
-      "When to hold and when to retreat"
-    ],
+    "summary": "Set a fallback spawn before you head to the front. A Town Base and a Bunker Base can both be assigned at the same time. If the bunker runs out of shirts, you can still come back at the town as long as it remains friendly, intact and supplied.",
     "sections": [
       {
-        "heading": "What a frontline is",
+        "heading": "Set the two spawns on the way in",
         "body": [
-          "A frontline is the contested edge between two factions' controlled territory. It is anchored by bases, trenches, and towns, and it moves as those positions are captured or lost.",
-          "The front is rarely a clean line. Expect pockets, flanks, and quiet stretches next to brutal ones."
+          "At a friendly Town Base, open the base menu and choose Assign Spawn Point. That sets your Home Base. Repeat at the Bunker Base near the fight to set your Forward Base. Both slots stay assigned because they are different types. An Encampment also uses the Forward slot, so assigning one later replaces the bunker.",
+          "Open the map and hover over each friendly base to see what it has in stock. Pin the first tooltip with Ctrl+A under the default controls, then hover over the other. Compare Soldier Supplies, the item players call shirts. Leave them in the stockpile for respawns."
         ]
       },
       {
-        "heading": "Why behaviour matters here",
+        "heading": "Three players, two shirts",
         "body": [
-          "At the front, your value is measured in ground held and supplies preserved, not kills. A position only stays friendly while players are in it and it has shirts to respawn from.",
-          "A disciplined squad of average shooters will hold against a sloppy group of good ones."
+          "Suppose you and two teammates share those two assigned spawns. The bunker has two shirts left and the town has eight. Each ordinary respawn consumes one shirt at the base you use. If your teammates respawn at the bunker first, the count there falls to zero.",
+          "When your timer ends, pick the town. Your respawn there leaves seven shirts in town and zero at the bunker. Tell the group where you are returning from and agree on a meeting point. Recheck the counts if anyone else has spawned or a delivery has arrived."
         ]
       },
       {
-        "heading": "Step-by-step at the front",
+        "heading": "When to pull back",
         "body": [
-          "Find the nearest friendly base and note it — that is your fallback and resupply point.",
-          {
-            "list": [
-              "Move between cover; never cross open ground you do not have to",
-              "Stay near friendlies so a medic can reach you",
-              "Resupply at the base before you run dry, not after",
-              "Watch the map for flanks and incoming armour"
-            ]
-          },
-          "If the base behind you falls, the whole position can collapse. Defending it is often more important than pushing forward."
-        ]
-      },
-      {
-        "heading": "Common mistakes",
-        "body": [
-          "Holding a position with no shirts left, so every death is permanent until logistics arrives. Check base supply, not just your own.",
-          "Chasing kills past your support and getting cut off. The front behind you can close while you are distracted."
-        ]
-      },
-      {
-        "heading": "When to hold, when to fall back",
-        "body": [
-          "Hold when the base has supplies, you have numbers, and the enemy has no armour you cannot answer. Fall back when shirts run out, when armour arrives unanswered, or when your flank is gone.",
-          "A planned retreat to a stocked base is a win compared to a heroic last stand at an empty one."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Pair this with Trenches and Cover for fighting positions, the Medic Guide for keeping squads alive, and Map, Intel, and Radio for situational awareness."
+          "If you are still alive when the bunker runs dry, ask who can bring shirts and whether someone can meet returning teammates on the road. If help is close and the group can cover the approach, you might stay. If the route back is closing, move together to a position the group can still reach from town.",
+          "If the death screen offers the nearest Safe House, check where it puts you. This fallback requires a Home spawn in the same region and an eligible friendly Safe House with shirts and Provisional Garrison. Using that option changes your Forward assignment. Set the bunker again on your next visit if you want to return there."
         ]
       }
     ],
-    "mistake": "Treating the front as a shooting gallery. Kills do not hold ground; players in cover near a stocked base do.",
-    "tip": "Every time you reach a new position, locate the nearest friendly base first. Knowing your fallback changes every decision you make.",
+    "mistake": "Reading a friendly base icon as a guaranteed spawn can leave your group waiting at the wrong place. Check your assignment and the shirts remaining.",
+    "tip": "Give a precise update when the last shirt goes. “Bunker empty, town has seven. Meet at the road junction.” That gives the next player a place to regroup.",
+    "scope": "Foxhole on PC, Update 68. The example uses two intact friendly bases in one region, ordinary respawns, no other stock changes and no medical spawn.",
+    "lastUpdated": "2026-12-27",
     "related": [
       "combat/trenches-and-cover",
       "combat/medic-guide",
       "guides/map-intel-radio",
       "guides/first-deployment"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Frontline behaviour is broadly stable, though base mechanics and maintenance rules are periodically adjusted."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Base",
+        "label": "Assign Spawn Point and base types"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Health",
+        "label": "Respawn choices, Safe House conditions and reassignment"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Supplies",
+        "label": "Stockpile use and cost per respawn"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Map_Screen",
+        "label": "Friendly stockpiles and pinned tooltips"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-56-release-notes",
+        "label": "Siege Camp · Nearest Safe House selection"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 release notes"
+      }
+    ]
   },
   {
     "slug": "logistics-quickstart",

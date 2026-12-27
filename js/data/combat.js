@@ -103,79 +103,57 @@
     "section": "combat",
     "icon": "trench",
     "title": "Trenches and Cover",
-    "seoTitle": "Foxhole Trenches and Cover Guide",
-    "metaDescription": "Foxhole guide to trenches and cover: using fighting positions effectively and why bad trenches help the enemy.",
+    "seoTitle": "Foxhole Trenches and Cover | Why the shield disappears",
+    "metaDescription": "Check why your Foxhole cover shield drops or flashes red. Read a trench layout, spot an unwired approach and see how a berm changes the view after capture.",
     "tagline": "Fighting positions, used correctly.",
-    "summary": "Trenches and cover turn a thin line of infantry into a hard defensive position. Used well they save lives and shirts; placed badly they can shelter the enemy instead of you.",
-    "teaches": [
-      "How cover changes infantry fights",
-      "Using trenches as a fighter",
-      "Why bad trenches backfire",
-      "Holding and falling back through positions"
-    ],
+    "summary": "Look for the shield before you settle into a trench. If it disappears when you turn, check which edge you are facing. If it flashes red while you hold still, check for suppression. Those signals call for different responses.",
     "sections": [
       {
-        "heading": "Why cover decides fights",
+        "heading": "The shield never appeared",
         "body": [
-          "Foxhole infantry are fragile in the open and durable behind cover. Most engagements are decided by who is using terrain and fortifications and who is exposed.",
-          "Cover is not optional decoration — it is the primary survival tool of infantry."
+          "Move close to the obstacle and face it. Crouch if you are behind a low wall. Standing beside a crouch-height obstacle gives no cover bonus. Allow about a second for the shield and the bonus to appear.",
+          "Cover has three levels. It helps aim stability recover and can absorb some shots. A full shield still leaves you vulnerable, so choose a place where you can step back from the edge."
         ]
       },
       {
-        "heading": "Using trenches as a fighter",
+        "heading": "The shield changed while I was watching a flank",
         "body": [
-          "Trenches let infantry fire while protected and move along the line without exposure. Fight from them, reposition within them, and use their connections to reinforce threatened sections.",
-          "A manned trench network is one of the most cost-effective defences in the game."
+          "Suppose your trench faces a road and a teammate calls out movement behind you. Turning your back to the edge removes the cover benefit from that edge. Move to the opposite side, face the new approach and check the shield again.",
+          "A red flash on the shield means you are being suppressed. Incoming rounds from an enemy player can cause this even when they miss. If the shield flashes while you hold the same angle, try moving along the trench to another opening."
         ]
       },
       {
-        "heading": "Why bad trenches help the enemy",
+        "heading": "Read a trench before you commit to it",
         "body": [
-          "Trenches are terrain. If they are dug in the wrong place, the enemy can capture and fight from them just as easily as you can.",
-          {
-            "list": [
-              "Trenches too far forward become enemy staging positions",
-              "Trenches with no friendly fire support are easy to take",
-              "Disconnected trenches cannot be reinforced or retreated through",
-              "Trenches blocking friendly movement slow your own counterattacks"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Holding through positions",
-        "body": [
-          "Layered positions let defenders trade space for time: hold the forward trench, fall back to the next, and make every metre cost the attacker.",
-          "Defenders should know the next position back before they need it."
-        ]
-      },
-      {
-        "heading": "When to dig and when not to",
-        "body": [
-          "Dig when a line needs to be held and a builder has thought about fields of fire and supply access. Do not dig reflexively — an unplanned trench can be worse than open ground.",
-          "If you are not a builder, ask one before placing fortifications."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This connects to Infantry Basics, and on the construction side to Building Trenches and Common Building Mistakes."
+          "Imagine a trench with a long side facing the road. Each barbed wire modification covers one third of that side and slows enemy infantry. Two sections on different thirds still leave one third unwired. Check which stretch is open before telling teammates the approach is covered.",
+          "Now picture the enemy taking the trench. A berm limits the view out in one direction, so check whether someone inside could see your fallback position. Look for stairs to get out and a connected trench you could use to move back. If neither route works for your group, tell the builder what you need before extending the line."
         ]
       }
     ],
-    "mistake": "Digging a trench wherever feels right. A trench in the wrong place is free cover handed to the enemy.",
-    "tip": "Before you fight from a trench, find the next position back. A defence works because there is always somewhere to retreat to.",
+    "mistake": "A soldier can turn away from cover while still standing in the same spot. Check the shield again after changing direction.",
+    "tip": "If a truck needs to cross, look for a Bridge modification. A Trench Roof and a Bridge serve different purposes. The roof does not provide a vehicle crossing.",
+    "scope": "Foxhole on PC, Update 68. The layout example uses one long side of a regular trench. Wire slows infantry and can leave gaps.",
+    "lastUpdated": "2026-12-27",
     "related": [
       "combat/infantry-basics",
       "building/trenches",
       "building/common-mistakes",
       "combat/medic-guide"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Trench and fortification mechanics are periodically adjusted; placement principles are stable."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Cover_%26_Suppression",
+        "label": "Shield levels, posture, timing, aim stability and suppression"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Trench",
+        "label": "Connected trenches, wire coverage, berm, stairs, roof and bridge"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 release notes"
+      }
+    ]
   },
   {
     "slug": "anti-tank",
@@ -357,79 +335,77 @@
     "section": "combat",
     "icon": "crosshair",
     "title": "Recon and Partisans",
-    "seoTitle": "Foxhole Recon and Partisan Guide",
-    "metaDescription": "Foxhole recon and partisan guide: scouting, gathering intel, and operating behind enemy lines to cut supply.",
+    "seoTitle": "Foxhole Recon and Partisans | How to report a sighting",
+    "metaDescription": "Turn a map icon into a useful Foxhole scout report. Choose a Radio or Radio Backpack, check a sighting with binoculars and avoid counting one truck twice.",
     "tagline": "Win the war the enemy cannot see.",
-    "summary": "Recon and partisan play happens away from the main line. Scouts gather intelligence; partisans operate behind enemy territory, cutting supply and creating chaos. Both are excellent solo-friendly roles.",
-    "teaches": [
-      "The difference between recon and partisan work",
-      "Why behind-the-lines play matters",
-      "How to operate alone effectively",
-      "Staying alive deep in enemy territory"
-    ],
+    "summary": "Before leaving the front, ask which question your teammates need answered. A scout can check whether a road is in use. A partisan tries to interrupt enemy deliveries behind the line. If your group needs a traffic count, keep watching long enough to give them one.",
     "sections": [
       {
-        "heading": "Recon versus partisan work",
+        "heading": "What did the icon actually tell you?",
         "body": [
-          "Recon is information work: scouting enemy positions, tracking movements, and reporting them so your faction can react. Partisan work is action: striking enemy logistics, infrastructure, and supply behind the front.",
-          "Both operate away from the main line and reward patience over aggression."
+          "The Logistics Vehicle symbol covers several vehicle types, including engineering vehicles and locomotives. If all you have is the symbol, report the category and location. Calling it a loaded supply truck adds two guesses about the vehicle and its cargo.",
+          "Use binoculars for a closer look. They extend your view and show distance and bearing at the cursor. If a hill hides the road beyond the junction, give the last place you saw the vehicle. A map icon can linger after the vehicle drops out of detection."
         ]
       },
       {
-        "heading": "Why behind-the-lines play matters",
+        "heading": "One truck or two?",
         "body": [
-          "An enemy supply line cut by a partisan can starve a front more effectively than winning a firefight on it. Recon that reveals an enemy build-up can save an entire region.",
-          "These roles punch far above the number of players doing them."
+          "Imagine you see an enemy truck heading east past a fork in H7. Two minutes later you see a truck heading west at the same fork. You have two sightings. The number of different trucks you saw could be one or two.",
+          "Try this report to your group, adding the region name first. “H7 fork, truck east two minutes ago, truck west just now. Could be the same truck. Cargo unknown.” If you switch to partisan work, tell the group when you stop counting so they know when your watch ended."
         ]
       },
       {
-        "heading": "Operating alone",
+        "heading": "Choose the radio for the job",
         "body": [
-          "Recon and partisan work suit solo players because the jobs are self-contained.",
-          {
-            "list": [
-              "Travel light and quiet; avoid fights you do not need",
-              "Carry a radio so your intel actually reaches someone",
-              "Target supply, infrastructure, and isolated logistics, not patrols",
-              "Plan an exit route before you go in"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Staying alive deep in enemy land",
-        "body": [
-          "Deep in enemy territory there is no friendly base to fall back to. Survival means avoidance: use night, terrain, and timing, and disengage rather than win firefights.",
-          "A scout who is seen has usually already failed; the goal is to observe and act unnoticed."
-        ]
-      },
-      {
-        "heading": "When this role helps most",
-        "body": [
-          "Recon and partisan work matter most when the front is stable and the war is being decided by supply and intelligence. When your own region is collapsing, the most useful place is usually the defence.",
-          "Read the war and pick the role it currently needs."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This connects strongly to Map, Intel, and Radio, and to Supply Lines for choosing partisan targets."
+          "Equip a Radio to keep receiving map updates while away from a base. If you need to gather local ground intel for your faction, choose the Radio Backpack instead. Look under the stamina bar for the broadcasting icon. If it turns grey while you are riding in a vehicle, get out when safe and check it again.",
+          "A working receiver still needs a source watching the road. A Watch Tower only gathers intel in its own region, and Update 68 added vehicles that can jam enemy intel gathering. A blank stretch across the border deserves another look before you send an all-clear."
         ]
       }
     ],
-    "mistake": "Treating partisan play as a kill hunt. Killing a few stragglers achieves little; cutting a supply route achieves a lot.",
-    "tip": "Always carry a radio and plan your exit. Intel you cannot report and a raid you cannot escape are both wasted.",
+    "mistake": "Counting a fading map icon and a binocular sighting as separate vehicles can double your estimate.",
+    "tip": "Agree on a landmark before you start. Two scouts reporting the same truck from opposite ends of a bridge can sound like a convoy.",
+    "scope": "Foxhole on PC, Update 68. This example covers ground vehicles. The Radio Backpack does not gather air intel.",
+    "lastUpdated": "2026-12-27",
     "related": [
       "guides/map-intel-radio",
       "maps/supply-lines",
       "guides/regiments-and-communication",
       "vehicles/armored-cars"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Intel structures and detection were expanded by Airborne; specifics are tuned between updates."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Slang",
+        "label": "Partisan role in Foxhole"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Map_Screen",
+        "label": "Map grid and Logistics Vehicle symbol"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Binoculars",
+        "label": "View, distance and bearing"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Radio",
+        "label": "Receiving intel updates"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Radio_Backpack",
+        "label": "Ground intel and the broadcasting icon"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Watch_Tower",
+        "label": "Region boundary for detection"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Map_Intelligence",
+        "label": "Fading icons and intel disruption"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Jamming vehicles and Radio Backpack air intel"
+      }
+    ]
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);
