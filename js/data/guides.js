@@ -349,152 +349,130 @@
     "section": "guides",
     "icon": "radio",
     "title": "Map, Intel, and Radio Guide",
-    "seoTitle": "Foxhole Map and Intel Guide: Reading the War",
-    "metaDescription": "A Foxhole guide to the map, intelligence, watchtowers, and radio: how to know where the enemy is and where the front will move.",
+    "seoTitle": "Foxhole Map and Radio | How to check a quiet road",
+    "metaDescription": "Check the age of your Foxhole intel, restore hidden icons and find a gap between two Watch Towers before choosing a route for a delivery.",
     "tagline": "Information wins more fights than aim.",
-    "summary": "Foxhole gives you a living strategic map, but it only shows what your faction can see. Understanding intel — watchtowers, radio, and scouting — is how you stop being surprised.",
-    "teaches": [
-      "How the map and fog of war work",
-      "What watchtowers and radar reveal",
-      "How radio supports intel",
-      "How to act on what you see"
-    ],
+    "summary": "If a road looks empty on your map, check the timestamp, the legend and the tower circles before taking a truck through. Two drivers looking at the same stretch of road can have different information.",
     "sections": [
       {
-        "heading": "What the map shows",
+        "heading": "When did your map last update?",
         "body": [
-          "The strategic map shows regions, towns, bases, and front lines, but enemy positions are hidden unless your faction has intelligence on them. What you see is not the whole picture.",
-          "Reading the map well means noticing where information is missing as much as where it is present."
+          "Look in the lower left of the map for the last intelligence update. Compare that time with the world clock there. If you just left a Town Base and your passenger has an equipped Radio, ask them to check their timestamp too.",
+          "Opening the interface of a Home Base or Forward Base refreshes your intel. An equipped Radio in the Extra Equipment slot keeps updating it about every five or six seconds. Check that you equipped yours before you leave. A Radio sitting in your backpack cannot do that job."
         ]
       },
       {
-        "heading": "Why intel matters",
+        "heading": "What can you see with the legend open?",
         "body": [
-          "Most lost fights are lost before the shooting: an unseen flank, an unnoticed armour push, a supply line cut without anyone watching it.",
-          "A player who calls out enemy movement on the map can save a region without firing a shot."
+          "If your passenger sees markers that you cannot find, compare your legend settings. Turn on Intelligence and check the individual icons. An icon you hid earlier can stay out of view even when you have fresh information.",
+          "Turn on Intel Coverage to see where your faction gathers reports. Look for the pale circle around each friendly Watch Tower along your route. The ground detection radius is 80 metres and stops at the region border."
         ]
       },
       {
-        "heading": "Watchtowers, radar, and scouting",
+        "heading": "A gap between two towers",
         "body": [
-          "Watchtowers and intelligence structures reveal enemy activity in their area, turning fog into visible markers. Aircraft made radar and air-detection part of normal planning.",
-          "Scouting on foot or by light vehicle fills the gaps the towers do not cover. Reconnaissance is a real job."
-        ]
-      },
-      {
-        "heading": "Using radio",
-        "body": [
-          "Radios extend communication and intel beyond shouting distance. Carrying a radio lets you report and receive enemy positions across a region.",
-          "Radio backpacks and radio-equipped vehicles make a scout far more useful than one operating silently."
-        ]
-      },
-      {
-        "heading": "Acting on information",
-        "body": [
-          "Intel is only worth something if someone acts on it. Mark enemy positions, warn the relevant base, and adjust where your squad fights.",
-          "When you see a flank forming, the right move is usually to redeploy early, not to wait for confirmation."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Combine this with Recon and Partisans, the Regiments and Communication guide, and the Maps section for reading supply lines and regions."
+          "Imagine two Watch Towers beside a straight road, 180 metres apart. For this check, put both centres on the road line. Going from the first tower to the second, the first circle ends at 80 metres and the second begins at 100. That leaves 20 metres between them.",
+          "Move the towers 20 metres closer together on paper and their circles just touch. A road that curves away from that point can still leave coverage. Check the route itself and ask a teammate about the blind stretch before choosing a detour."
         ]
       }
     ],
-    "mistake": "Trusting an empty map. No enemy markers means no information, not no enemy.",
-    "tip": "Carry a radio whenever you can. The ability to report what you see multiplies the value of every other player near you.",
+    "mistake": "An equipped Radio can show a recent update even when your faction has no one watching the bend ahead.",
+    "tip": "When comparing maps with another driver, name the region and a town. Use the search box in the upper right to make sure you are both looking at the same junction.",
+    "scope": "Foxhole on PC, Update 68. The example assumes two working Watch Towers in one region, no other intel sources and no jamming. Coverage alone cannot guarantee a detection.",
+    "lastUpdated": "2026-12-27",
     "related": [
       "combat/recon-and-partisans",
       "guides/regiments-and-communication",
       "maps/world-map",
       "maps/supply-lines"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Airborne and Update 64 expanded air detection and radar; specific intel ranges are tuned between patches."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Map_Screen",
+        "label": "Timestamp, search, legend and intel coverage"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Base",
+        "label": "Refreshing intel at a Home or Forward Base"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Radio",
+        "label": "Equipment slot and map update interval"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Watch_Tower",
+        "label": "Detection radius, coverage circle and region limits"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Map changes and jamming vehicles"
+      }
+    ]
   },
   {
     "slug": "regiments-and-communication",
     "section": "guides",
     "icon": "radio",
     "title": "Regiment and Communication Guide",
-    "seoTitle": "Foxhole Regiments and Communication Guide",
-    "metaDescription": "A Foxhole guide to regiments, squads, and communication: how to coordinate, find a group, and stay useful as a solo player.",
+    "seoTitle": "Foxhole Regiments and Squads | Joining and using chat",
+    "metaDescription": "Join a Foxhole squad, switch the active group and choose a chat channel. Learn who can invite you into a regiment and who reads Local messages.",
     "tagline": "The war is won by groups, not individuals.",
-    "summary": "Foxhole is a cooperative war. Regiments organise large efforts, squads coordinate small ones, and clear communication is what turns a crowd of strangers into a force.",
-    "teaches": [
-      "What regiments and squads are",
-      "How to communicate clearly",
-      "How to find a group",
-      "How to be useful solo"
-    ],
+    "summary": "For a single delivery, look for a squad working in your region. If you want to play with the same group across wars, ask about their regiment. Joining a squad today leaves that choice open.",
     "sections": [
       {
-        "heading": "What regiments and squads are",
+        "heading": "Which group can you join now?",
         "body": [
-          "A regiment is a player organisation that runs operations, manages logistics, and holds territory over a war. A squad is a smaller in-game group for moment-to-moment coordination.",
-          "You do not need to join a regiment to matter, but coordinating with one multiplies what you can do."
+          "Open Show Squad List if you already belong to a squad. The Regional list includes squads with a member in your region. Right-click a name and choose Join Squad. For a private squad you can send a request or message its leader.",
+          "A squad disbands when a new war or Resistance Phase starts. A regiment can carry on between wars. If you want to join one, contact a Commander or Officer for an invitation and accept it when it arrives."
         ]
       },
       {
-        "heading": "Why communication matters",
+        "heading": "Why is the wrong crew highlighted?",
         "body": [
-          "Foxhole's scale means no single player sees the whole war. Communication is how separate efforts add up instead of cancelling out.",
-          "Most failures — an undefended flank, a missed resupply, friendly fire — are communication failures, not skill failures."
+          "You can belong to four squads at once. Suppose you already belong to three and two drivers invite you to different squads. You have room for one more. Pick the crew you intend to drive with or leave an old squad to make room for both.",
+          "Only one squad can be active. Open the crew’s tab, press Make Active Squad and look for the check mark. Opening the tab alone lets you read the list. Update 68 also highlights nearby members of your active squad on the map."
         ]
       },
       {
-        "heading": "Communicating clearly",
+        "heading": "Choose who should read the message",
         "body": [
-          "Be specific and brief. Say what, where, and what you need.",
-          {
-            "list": [
-              "Use map markers for enemy positions and rally points",
-              "Report supply needs by item and base, not vaguely",
-              "Confirm when you have completed a task so others can plan",
-              "Stay calm; panicked chat spreads bad decisions"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Finding a group",
-        "body": [
-          "Watch local and squad chat, follow players heading the same way, and ask politely where help is needed. The official Discord and subreddit are good places to find a regiment that fits your timezone and playstyle.",
-          "Pick a group for its people and schedule first, not its reputation."
-        ]
-      },
-      {
-        "heading": "Being useful solo",
-        "body": [
-          "Solo players are valuable doing self-contained jobs: logistics runs, scouting, repairs, maintenance, and partisan work. None of these require a clan.",
-          "Even solo, narrate what you are doing on the map so others can build around it."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Pair this with the Map, Intel, and Radio guide and, for solo-friendly frontline work, Recon and Partisans."
+          "With the default controls, press Enter and use Tab to change text channels. Read the channel name beside your message. Nearby enemies can read Local. Keep delivery details in a channel meant for your teammates.",
+          "Try “I can take the next delivery. Who is loading?” in Squad. For a request to allies across the region, choose Region (Team). For a question about the next regiment operation, choose Regiment. If you need a driver from another region, use Logi (Team) and include the destination."
         ]
       }
     ],
-    "mistake": "Going silent. A capable player who never communicates is far less useful than an average one who reports clearly.",
-    "tip": "When you ask for help, include the location and the specific need. 'Need bmats at the eastern base' beats 'we need stuff'.",
+    "mistake": "A squad leader can bring you into the squad. Check their regiment role before asking them to send a regiment invitation.",
+    "tip": "Before switching groups, tell the first crew which job you finished and which still needs a driver. Give the new crew a meeting point.",
+    "scope": "Foxhole on PC, Update 68. Channel audiences here apply to text chat. Siege Camp limits in-game communication tools to gameplay.",
+    "lastUpdated": "2026-12-27",
     "related": [
       "guides/map-intel-radio",
       "combat/recon-and-partisans",
-      "contact",
+      "guides/frontline-basics",
       "logistics/public-stockpiles"
     ],
-    "sources": [
-      "discord",
-      "subreddit",
-      "official-wiki"
-    ],
-    "updateNotes": "Regiment and squad tools are refined over time; the communication principles here are stable."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Squad",
+        "label": "Joining, membership limits, active squad and disbanding"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Regiment",
+        "label": "Officer and Commander invitations and persistence"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Chat",
+        "label": "Text channels, default keys and Local visibility"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Nearby active squad members on the map"
+      },
+      {
+        "url": "https://www.foxholegame.com/codeofconduct",
+        "label": "Siege Camp · Communication rules"
+      }
+    ]
   },
   {
     "slug": "best-role-for-beginners",
@@ -571,99 +549,37 @@
     "section": "guides",
     "icon": "crosshair",
     "title": "Common Beginner Mistakes",
-    "seoTitle": "Foxhole Common Beginner Mistakes: What New Players Should Avoid",
-    "metaDescription": "Foxhole beginner mistakes guide covering wasted shirts, bad logistics habits, over-equipping, silence, poor facility starts, and frontline tunnel vision.",
+    "seoTitle": "Foxhole Beginner Mistakes | Starter gear and bandages",
+    "metaDescription": "Check the gear you already have in Foxhole, recover from an interrupted stockpile pickup and learn why using a bandage can leave a soldier injured.",
     "tagline": "Most early mistakes are not about aim.",
-    "summary": "New Foxhole players usually hurt their faction by accident, not malice. They take too much gear, die with no plan, ignore supply, build things they cannot maintain, or stay silent when the map needs information.",
-    "teaches": [
-      "Why beginner mistakes usually cost logistics work",
-      "How to avoid wasting shirts and equipment",
-      "Why communication matters more than solo heroics",
-      "When to slow down and ask for help"
-    ],
+    "summary": "Before you draw anything at a base, open your inventory. Check what you spawned with, decide what you want to keep and make sure each item you pick up actually reaches your backpack.",
     "sections": [
       {
-        "heading": "Overview",
+        "heading": "Taking a second kit by accident",
         "body": [
-          "Foxhole does not punish beginners with a tutorial failure screen. It lets them make real mistakes in a live war. That is exciting, but it means your first bad habit can consume resources another player spent time producing and delivering.",
-          "The good news is that most beginner mistakes are easy to avoid once you understand what veterans are watching for: shirts, supply flow, map awareness, and whether a player communicates."
+          "On a normal spawn you get a hammer, an unloaded pistol and two 8mm magazines. If you want to keep the pistol, remember to load it. If you want to help a builder, check for the hammer before taking another.",
+          "At the base, Submit Starter Kit returns the hammer, pistol and magazines together. It leaves your uniform on. If the crew needs you to bring that hammer, use Submit to Stockpile on the items you want to return individually."
         ]
       },
       {
-        "heading": "Why It Matters",
+        "heading": "Walking away before the pickup finishes",
         "body": [
-          "A death in Foxhole is not just a death. It consumes a spawn supply, loses your carried gear, and may force someone else to rescue, replace, or resupply what you lost. One careless player is not fatal, but a whole front of careless players can empty a base faster than logistics can fill it.",
-          "The real beginner goal is not to become a perfect soldier. It is to become predictable, cheap to support, and useful enough that nearby veterans want to keep teaching you."
+          "Suppose you want one bandage. You click the stockpile icon, see the assembly begin and take a step toward the door. Movement can cancel the retrieval. Check your inventory before you try again.",
+          "If you need to collect one bandage each for three people, allow three free backpack slots in the standard Soldier Uniform. With only two slots free you can carry two there. Ask the third player to collect their own or return an item you can spare."
         ]
       },
       {
-        "heading": "Practical Uses",
+        "heading": "Waiting for a bandage to heal you",
         "body": [
-          "Use this page as a pre-deployment checklist. Before you leave a base, ask whether your loadout is cheap, whether you know your fallback, and whether you understand what the front needs. If the answer is no, slow down.",
-          {
-            "list": [
-              "Take a basic loadout until you understand expensive gear",
-              "Check base shirts before repeatedly respawning into a doomed fight",
-              "Carry bandages and use cover instead of relying on medics to fix every mistake",
-              "Ask in local, region, or logistics chat before draining stockpiles",
-              "Mark and report enemy movement rather than assuming someone else saw it"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Strengths",
-        "body": [
-          "The strongest beginner habits are boring on paper: cheap loadouts, clear communication, paying attention to supply, and sticking near experienced players. These habits make you easier to support and much more likely to survive long enough to learn.",
-          "A new player who asks what a base needs will often be more valuable than a confident player who grabs a rare weapon and charges into a machine gun."
-        ]
-      },
-      {
-        "heading": "Weaknesses",
-        "body": [
-          "The weakness of careful play is that it feels slow. Foxhole has long drives, quiet stretches, and defensive work that does not produce immediate excitement. Beginners sometimes assume they are doing nothing when they are actually holding a position, watching a flank, or preserving supplies.",
-          "Do not confuse slow with useless. The war is full of slow jobs that decide whether the exciting jobs can happen at all."
-        ]
-      },
-      {
-        "heading": "Community Opinions",
-        "body": [
-          "Community discussions repeat the same themes: new players should ask questions, avoid over-equipping, respect public logistics, and learn why shirts and basic supplies matter. Logistics players in particular are sensitive to waste because they know exactly how much time sits behind a base inventory.",
-          "Facilities are another recurring complaint. Veterans often criticize overbuilt personal facilities because they consume maintenance and resource attention while producing little. The lesson for beginners is not never touch facilities; it is join and learn before you build."
-        ]
-      },
-      {
-        "heading": "Common Mistakes",
-        "body": [
-          {
-            "list": [
-              "Taking expensive gear without understanding its role",
-              "Dying repeatedly at an empty or undersupplied base",
-              "Driving supplies to the loudest front instead of the neediest one",
-              "Pulling from public stockpiles for private projects",
-              "Building facilities, trenches, or bases that block friendlies or require maintenance you will not provide",
-              "Going silent when you see tanks, partisans, or a flank forming"
-            ]
-          },
-          "Most of these mistakes share one cause: acting as if Foxhole is a solo shooter. It is not. Every action touches the faction economy and someone else has to live with the results."
-        ]
-      },
-      {
-        "heading": "Recommendations",
-        "body": [
-          "Start cheap, communicate early, and learn one complete logistics loop even if you mostly want to fight. If you are unsure whether something is valuable, do not take it. If you are unsure whether a base needs a delivery, ask or check nearby stockpiles. If you are unsure whether to build something, do not build it yet.",
-          "The fastest way to stop making beginner mistakes is to follow a veteran for thirty minutes and ask why they are doing each step. Foxhole rewards judgment, and judgment comes from watching decisions, not memorizing stat tables."
-        ]
-      },
-      {
-        "heading": "Related Articles",
-        "body": [
-          "Read First Deployment Guide for the first hour, How to Not Waste Supplies for stockpile discipline, Public Stockpiles for logistics etiquette, Facility Etiquette for shared industry, and Frontline Basics for combat behaviour."
+          "If you see the blood drop under your stamina bar, get somewhere you can stand still. Applying a bandage to yourself stops bleeding. You can still be hurt afterward. Ask a player with a First Aid Kit to heal you.",
+          "For a teammate who has collapsed and is waiting for a revive, call for someone with a Trauma Kit. You can carry a wounded player to the medic. Their death timer pauses while you carry them and resumes when you put them down."
         ]
       }
     ],
-    "mistake": "Treating every death and every item as free. In Foxhole, another player usually paid for your mistake in time.",
-    "tip": "If you are not sure what to do, ask what the base needs. That one question prevents half of all beginner waste.",
+    "mistake": "Choosing Submit All to Stockpile when you meant to return one item can leave you without the gear you picked for this trip.",
+    "tip": "Before leaving the base, tell your group what you have in hand. “I have the hammer and two bandages. Can someone grab the third?”",
+    "scope": "Foxhole on PC, Update 68. The backpack example counts spare bandages in the standard uniform. The spawn example assumes you kept the default kit.",
+    "lastUpdated": "2026-12-27",
     "related": [
       "guides/first-deployment",
       "guides/how-to-not-waste-supplies",
@@ -671,12 +587,36 @@
       "facilities/facility-etiquette",
       "guides/frontline-basics"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit",
-      "discord"
-    ],
-    "updateNotes": "The exact economy changes over time, but these beginner mistakes remain relevant in every war."
+    "references": [
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Inventory",
+        "label": "Starting equipment and Submit Starter Kit"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Base",
+        "label": "Base inventory and stockpile retrieval"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Stockpile",
+        "label": "Cancelling retrieval and returning selected items"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Bandages",
+        "label": "Self-use, backpack stacking and limits"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Soldier_Uniform",
+        "label": "Standard uniform inventory"
+      },
+      {
+        "url": "https://foxhole.wiki.gg/wiki/Health",
+        "label": "Bleeding, healing, reviving and carrying wounded players"
+      },
+      {
+        "url": "https://www.foxholegame.com/post/update-68-release-notes",
+        "label": "Siege Camp · Update 68 release notes"
+      }
+    ]
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);
