@@ -6,64 +6,77 @@
     "section": "weapons",
     "icon": "rifle",
     "title": "Rifles",
-    "seoTitle": "Foxhole Rifles Guide: Role and Beginner Use",
-    "metaDescription": "Foxhole rifles guide: what role rifles fill, the best beginner choice, and ammo and logistics notes.",
     "tagline": "The default weapon of the war.",
-    "summary": "Rifles are the standard infantry weapon and the right choice for almost every new player. They are cheap, effective at range, and gentle on logistics.",
-    "teaches": [
-      "The role rifles fill",
-      "Why rifles suit beginners",
-      "What not to waste",
-      "Ammo and logistics notes"
-    ],
+    "seoTitle": "Foxhole rifles | How many shots per 7.62mm magazine?",
+    "metaDescription": "Compare the Loughcaster, Argenti, Blakerow and Fuscina in Foxhole. Count full bursts and check what an early reload costs with one spare magazine.",
+    "summary": "Start with the Warden No.2 Loughcaster or the Colonial Argenti r.II. Each holds 12 rounds. A spare 7.62mm magazine works in either rifle, but put that same item into a Blakerow or a Fuscina and the round count changes.",
     "sections": [
       {
-        "heading": "What role rifles fill",
+        "heading": "How many times can you fire?",
         "body": [
-          "Rifles are general-purpose infantry weapons effective at medium to long range. They reward positioning and aim over volume of fire and form the core of any infantry line.",
-          "If you are unsure what to carry, a rifle is the answer."
+          "The Loughcaster cycles a bolt between shots. The Argenti is semi-automatic. With either standard rifle you can take 12 single shots from a full magazine. If you are learning the sights, stop moving and crouch before trying to judge your aim. Moving quickly costs rifle stability.",
+          "The Warden Blakerow 871 is semi-automatic and holds 15 rounds. The Colonial Fuscina pi.I holds 18 but fires three rounds per burst. That gives you six full bursts. Choose the Blakerow if you want to decide exactly when to spend each round."
         ]
       },
       {
-        "heading": "Beginner recommendation",
+        "heading": "One spare and a half-used Fuscina",
         "body": [
-          "Start with your faction's standard rifle. It is inexpensive, widely stocked, and teaches the fundamentals of Foxhole infantry combat without burdening logistics.",
-          "Master the basic rifle before reaching for anything specialised."
+          "Suppose you fired three full bursts. Nine rounds remain in the rifle, enough for three more bursts. Reloading discards the old magazine, including those nine rounds.",
+          "With one spare, finishing the current magazine first gives you three bursts now and another six after reloading. Reload immediately and you have only six bursts left. You give up three in exchange for having all six ready without a break."
         ]
       },
       {
-        "heading": "What not to waste",
+        "heading": "Decide before you leave cover",
         "body": [
-          "Scoped and specialised rifle variants exist, but they cost more and are wasted in the hands of a new player or in close-range fights they are not built for.",
-          "Carry the standard rifle until you have a specific reason not to."
-        ]
-      },
-      {
-        "heading": "Ammo and logistics",
-        "body": [
-          "A rifle is only useful with its matching ammunition, so always carry spare magazines and resupply before you run dry.",
-          "Standard rifle ammo is among the cheapest things logistics produces, which is part of why the rifle is the responsible default."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Use rifles alongside Infantry Basics for positioning, and see SMGs and Machine Guns for the close-range and suppression roles rifles do not cover."
+          "If a teammate can cover your next reload, keep the half magazine for now. If you expect to need four bursts in succession, reload before moving out. Either way, make the call while you can still check your remaining ammunition.",
+          "Also check your uniform before allocating space. A Soldier Uniform lets you stack three spare 7.62mm magazines in one slot. Count the loaded magazine separately from those spares."
         ]
       }
     ],
-    "mistake": "Grabbing a scoped or specialist rifle as a new player because it sounds better. You will mostly waste a costlier weapon.",
-    "tip": "Carry the standard rifle plus several spare magazines. It handles the large majority of infantry situations.",
+    "mistake": "Seeing 18 rounds and budgeting for 18 separate bursts. On a Fuscina, divide the rounds by three to count full bursts.",
+    "tip": "When handing over a rifle, tell your teammate the model, the rounds still loaded and the number of unopened magazines.",
+    "scope": "Foxhole on PC, Update 68. Four rifles using 7.62mm. The example assumes full three-round bursts and one unused spare.",
+    "lastUpdated": "2026-12-28",
     "related": [
       "combat/infantry-basics",
       "weapons/smgs",
       "weapons/machine-guns",
       "guides/first-deployment"
     ],
-    "sources": [
-      "official-wiki"
-    ],
-    "updateNotes": "Rifle stats and variants are tuned between updates and differ by faction; check current values on the official wiki."
+    "references": [
+      {
+        "label": "Rifle comparison · handling, capacity and firing modes",
+        "url": "https://foxhole.wiki.gg/wiki/Rifle"
+      },
+      {
+        "label": "Compatible rifles and uniform stacking",
+        "url": "https://foxhole.wiki.gg/wiki/7.62mm"
+      },
+      {
+        "label": "Magazine capacity and discarded rounds when reloading",
+        "url": "https://foxhole.wiki.gg/wiki/Ammunition"
+      },
+      {
+        "label": "Loughcaster · bolt action",
+        "url": "https://foxhole.wiki.gg/wiki/No.2_Loughcaster"
+      },
+      {
+        "label": "Argenti · semi-automatic action",
+        "url": "https://foxhole.wiki.gg/wiki/Argenti_r.II_Rifle"
+      },
+      {
+        "label": "Blakerow · 15-round magazine",
+        "url": "https://foxhole.wiki.gg/wiki/Blakerow_871"
+      },
+      {
+        "label": "Fuscina · three-round bursts",
+        "url": "https://foxhole.wiki.gg/wiki/Fuscina_pi.I"
+      },
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ]
   },
   {
     "slug": "smgs",
@@ -150,64 +163,83 @@
     "section": "weapons",
     "icon": "rifle",
     "title": "Machine Guns",
-    "seoTitle": "Foxhole Machine Guns Guide: Suppression and Support",
-    "metaDescription": "Foxhole machine gun guide: the suppression and support role, crew and setup considerations, and ammo logistics.",
     "tagline": "Suppression that wins ground.",
-    "summary": "Machine guns are about suppression, not headshots. They pin the enemy in place so the rest of the squad can move. Used as a team weapon they are decisive; used solo they are awkward.",
-    "teaches": [
-      "The suppression role",
-      "Setup and positioning",
-      "Why MGs are team weapons",
-      "Heavy ammo logistics"
-    ],
+    "seoTitle": "Foxhole machine guns | Gast, Malone and Catara setup",
+    "metaDescription": "Why won’t your Foxhole machine gun fire while standing? Check Gast and Malone support requirements, the Catara exception and how long a full magazine lasts.",
+    "summary": "If a loaded Gast or Malone MK.2 will not fire in the open, crouch or go prone. To fire standing, rest the gun on suitable cover in front of you. The Colonial Catara mo.II light machine gun can fire standing without that support.",
     "sections": [
       {
-        "heading": "What role machine guns fill",
+        "heading": "Which gun needs a reload first?",
         "body": [
-          "Machine guns put out sustained fire that suppresses the enemy — forcing them into cover and pinning them so friendly infantry can advance or hold.",
-          "Their value is measured in enemy movement denied, not in kills."
+          "All three use the 12.7mm magazine item. To compare them, imagine firing continuously from a full magazine at the listed rate. These are ammunition budgets. Pauses and reloads change the timing in play.",
+          {
+            "list": [
+              "Colonial KRN886-127 Gast. At 240 rounds per minute, 75 rounds buy about 19 seconds of fire.",
+              "Warden Malone MK.2. At 300 rounds per minute, 125 rounds buy 25 seconds.",
+              "Colonial Catara mo.II. At 240 rounds per minute, 40 rounds buy 10 seconds."
+            ]
+          },
+          "The Malone fires faster than the Gast but lasts longer on one magazine. The Catara gives you the freedom to stand and fire, at the cost of a shorter run between reloads."
         ]
       },
       {
-        "heading": "Setup and positioning",
+        "heading": "Plan a handoff for a crossing",
         "body": [
-          "Machine guns are most effective from a prepared, stable position with good fields of fire, and some require setting up rather than firing on the move.",
-          "Pick a position that covers an avenue of approach and has cover and a fallback."
+          "Suppose a teammate wants 15 seconds of covering fire. At four rounds per second, the Gast and Catara each need 60 rounds. A full Gast has 15 to spare. The Catara falls 20 short, so ask a second gunner to take over before you run dry.",
+          "A full Malone can cover the same interval at five rounds per second and still have 50 left. Count spare magazines separately. Each 12.7mm spare takes its own inventory slot, and reloading early throws away the rest of the old magazine."
         ]
       },
       {
-        "heading": "Why they are team weapons",
+        "heading": "What suppression changes",
         "body": [
-          "A machine gun alone suppresses but cannot exploit. The value appears when the suppressed enemy is then assaulted or outmanoeuvred by the rest of the squad.",
-          "Coordinate: the gun pins, the squad moves."
-        ]
-      },
-      {
-        "heading": "Heavy ammo logistics",
-        "body": [
-          "Machine guns consume ammunition fast and use heavier ammo types, so a gunner needs a generous supply and ideally a teammate or nearby base to resupply from.",
-          "Running an MG dry at the wrong moment can collapse a suppression plan."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Machine guns work with Infantry Basics and Trenches and Cover, where prepared positions make them especially strong."
+          "Enemy rounds passing less than three metres away can suppress a player. Machine gun suppression reduces infantry accuracy, slows stability recovery and weakens cover bonuses. A player behind cover can see the shield flash red.",
+          "Give the crossing player a clear start signal and warn them when you need to reload. Suppressed opponents can still return fire. Choose a stopping point behind cover in case the crossing takes longer than planned."
         ]
       }
     ],
-    "mistake": "Treating a machine gun as a personal kill weapon. Its job is suppression that lets the squad move — not a high score.",
-    "tip": "Set up where you cover an approach the enemy must use, and coordinate so your suppression actually buys movement for someone.",
+    "mistake": "Assuming every 12.7mm weapon behaves like a Catara. Both the Gast and the Malone MK.2 need support to fire standing.",
+    "tip": "Call out the gun model when requesting relief. A second Catara buys a different amount of time from a second Malone.",
+    "scope": "Foxhole on PC, Update 68. Handheld weapons only. Estimates use listed rates and full magazines, with no promise of uninterrupted suppression.",
+    "lastUpdated": "2026-12-28",
     "related": [
-      "combat/infantry-basics",
-      "combat/trenches-and-cover",
       "weapons/rifles",
-      "building/trenches"
+      "combat/infantry-basics",
+      "weapons/smgs"
     ],
-    "sources": [
-      "official-wiki"
-    ],
-    "updateNotes": "Machine gun handling, setup rules, and ammo are tuned between updates and vary by faction."
+    "references": [
+      {
+        "label": "Handheld machine guns · stance and feed comparison",
+        "url": "https://foxhole.wiki.gg/wiki/Machine_Gun"
+      },
+      {
+        "label": "Gast · support and firing rate",
+        "url": "https://foxhole.wiki.gg/wiki/KRN886-127_Gast_Machine_Gun"
+      },
+      {
+        "label": "Malone MK.2 · capacity and stance",
+        "url": "https://foxhole.wiki.gg/wiki/Malone_MK.2"
+      },
+      {
+        "label": "Catara · light machine gun exception",
+        "url": "https://foxhole.wiki.gg/wiki/Catara_mo.II"
+      },
+      {
+        "label": "12.7mm · compatible weapons and inventory space",
+        "url": "https://foxhole.wiki.gg/wiki/12.7mm"
+      },
+      {
+        "label": "Magazine capacity and discarded rounds when reloading",
+        "url": "https://foxhole.wiki.gg/wiki/Ammunition"
+      },
+      {
+        "label": "Suppression indicators and penalties",
+        "url": "https://foxhole.wiki.gg/wiki/Cover_%26_Suppression"
+      },
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ]
   },
   {
     "slug": "explosives",
