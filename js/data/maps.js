@@ -78,156 +78,147 @@
     "section": "maps",
     "icon": "mappin",
     "title": "Frontline Regions",
-    "seoTitle": "Foxhole Frontline Regions Guide",
-    "metaDescription": "Foxhole frontline regions guide: how contested regions behave, border travel, and region queues at a high level.",
     "tagline": "Where the war is actively fought.",
-    "summary": "Frontline regions are the contested areas where factions clash directly. They behave differently from the backline: faster, more dangerous, and more demanding of supply and coordination.",
-    "teaches": [
-      "What makes a region a frontline",
-      "How frontline regions behave",
-      "Border travel and region queues",
-      "Choosing where to fight"
-    ],
+    "seoTitle": "Foxhole Frontline Regions | Deployment diamonds and queues",
+    "metaDescription": "Read Foxhole’s reinforcement circles and deployment diamonds. Find out why a quiet region can have a queue and how a group crosses a border together.",
+    "summary": "To find a front that needs help, open the deployment screen in the Home Region. Look for a blinking circle around a black diamond. Red signals an urgent call for reinforcements. Hover over the diamond to check the region before committing.",
     "sections": [
       {
-        "heading": "What a frontline region is",
-        "body": [
-          "A frontline region is one where the two factions' controlled territory meets and is actively contested. The front line runs through it, anchored by towns and bases.",
-          "These regions consume supply and players fastest."
-        ]
-      },
-      {
-        "heading": "How they behave",
-        "body": [
-          "Frontline regions are volatile. Towns and bases change hands, supply drains quickly, and the situation can shift in an hour. They reward coordination and punish carelessness.",
-          "Expect harder fighting and a greater need for logistics here than anywhere else."
-        ]
-      },
-      {
-        "heading": "Border travel and region queues",
-        "body": [
-          "Moving between regions happens at borders, and busy regions can have a queue to enter when they are at capacity. This is worth knowing so a border crossing does not surprise you.",
-          "Plan movement between regions with travel and possible queues in mind."
-        ]
-      },
-      {
-        "heading": "Choosing where to fight",
+        "heading": "What the three signals tell you",
         "body": [
           {
             "list": [
-              "A hot frontline region needs fighters and supply but is unforgiving",
-              "A region one step back is a gentler place to learn",
-              "Watch which frontline regions are decisive, not just loud",
-              "Go where the war needs help, not just where it is exciting"
+              "Contested means the enemy holds at least one zone in the region. Ask your squad which town needs help before assuming there is fighting at the selected base.",
+              "The friendly population rating shows a recent average for the region. Even a quiet front can have a queue if the game limits how many players your side can bring in to balance the two factions.",
+              "The size of the diamond reflects Garrison Size at that particular point. A larger diamond gives you more deployments there, even if a smaller one sits closer to the fighting."
             ]
           }
         ]
       },
       {
-        "heading": "When to commit",
+        "heading": "Can three friends take the same point?",
         "body": [
-          "Commit to a frontline region when you are equipped, have a fallback, and ideally are with others. Avoid wandering into the hottest region alone and unprepared.",
-          "Frontline regions reward preparation."
+          "Each deployment uses one point of Garrison Size. Suppose a base has exactly two left. With no other arrivals or changes, the first two friends can deploy there. The third cannot. The diamond only shows relative size. Agree on a fallback before anyone clicks.",
+          "If that point runs out, check another diamond in the same region and agree where to meet. If the delay is a region queue, switching bases within it can still leave you waiting. For a quicker start, look for a reinforcement call in another region."
         ]
       },
       {
-        "heading": "Related systems",
+        "heading": "When the queue clears",
         "body": [
-          "Pair this with World Map Basics, Backline Regions, and Frontline Basics."
+          "If you queued from home, stay in the Home Region. You can leave the deployment area and the game will send you to your destination automatically when you get a spot.",
+          "At a land crossing, wait by the border and follow the travel prompt when your spot opens. A driver can queue everyone in a vehicle together. Wait until all passengers have spots. If one passenger wants to leave the queue alone, they should get out first and then exit the queue."
         ]
       }
     ],
-    "mistake": "Wandering into the hottest frontline region alone and unequipped, then feeding the enemy easy kills.",
-    "tip": "As a newer player, fight one region back from the worst front. It is a more forgiving classroom and still useful work.",
+    "mistake": "Treating a failed crossing as proof the region is full. An obstacle on the far side can also block travel. Check the game’s message before moving the vehicle.",
+    "tip": "Give your squad both the region name and a fallback base. If you split up, nearby members of your active squad are highlighted on the map.",
+    "scope": "Foxhole on PC, Update 68. Home Region deployment and land crossings. The three-player example isolates Garrison Size and assumes the region can admit everyone.",
+    "lastUpdated": "2026-12-28",
     "related": [
       "maps/world-map",
       "maps/backline-regions",
       "guides/frontline-basics",
       "maps/supply-lines"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Border travel and region queue behaviour are adjusted between updates."
+    "references": [
+      {
+        "label": "Deployment screen, reinforcement signals and Garrison Size",
+        "url": "https://foxhole.wiki.gg/wiki/Deployment"
+      },
+      {
+        "label": "Finding the deployment area and reading urgent requests",
+        "url": "https://foxhole.wiki.gg/wiki/Home_Region"
+      },
+      {
+        "label": "Border travel, obstacles and faction balance",
+        "url": "https://foxhole.wiki.gg/wiki/Regions"
+      },
+      {
+        "label": "Siege Camp · vehicle group queues and individual exits",
+        "url": "https://www.foxholegame.com/post/update-63-release-notes"
+      },
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ]
   },
   {
     "slug": "backline-regions",
     "section": "maps",
     "icon": "mappin",
     "title": "Backline Regions",
-    "seoTitle": "Foxhole Backline Regions Guide",
-    "metaDescription": "Foxhole backline regions guide: the safe regions where production and logistics happen, and why they matter.",
     "tagline": "Where the war is supplied.",
-    "summary": "Backline regions are the safer areas away from the fighting where production, refining, and logistics happen. They are not where the war is fought, but they are where it is won or lost.",
-    "teaches": [
-      "What backline regions are for",
-      "Why they are strategically vital",
-      "Good jobs for the backline",
-      "How backlines can still be threatened"
-    ],
+    "seoTitle": "Foxhole Backline Regions | Choose a town for a supply run",
+    "metaDescription": "Choose a Foxhole backline town for a Basic Materials order. Read the map, calculate Salvage per crate and deliver to the right Storage Depot reserve.",
+    "summary": "Choose a backline region by the job you can finish there. For a request for crates of Basic Materials, find the receiving Storage Depot first. Then look for a working Refinery and a nearby Salvage Field. You can fill this order without a Factory.",
     "sections": [
       {
-        "heading": "What backline regions are",
+        "heading": "Compare two towns on the map",
         "body": [
-          "Backline regions sit behind the front, away from direct combat. They host salvage fields, refineries, factories, facilities, and the rail and road networks that feed the war.",
-          "They are the industrial heart of a faction."
+          "Use the Resources filter to find fields and the Structures filter to find buildings. Hover over a Salvage Field in a friendly zone to check how many nodes remain. Field locations can change between wars, so check this war’s map before setting off.",
+          "Imagine one town has a Factory beside the depot but the nearest Refinery is across the border. A second town has a Refinery and a field with Salvage left, both on the depot side of the border. For this order I would start in the second town. A Factory is useful for turning materials into equipment, while the Refinery itself can supply the crates you need."
         ]
       },
       {
-        "heading": "Why they are vital",
+        "heading": "How much Salvage for three crates?",
         "body": [
-          "Every shirt, shell, and vehicle at the front came from the backline. A faction with a productive, well-run backline can sustain heavy fighting; one with a neglected backline cannot.",
-          "The backline is quiet, but it is decisive."
+          "The Refinery makes one Basic Material from two Salvage. A crate holds 100 Basic Materials, so budget 200 Salvage per crate. Three full crates need 600 Salvage.",
+          "Suppose you return with 450 Salvage and start with no finished materials. That makes 225 Basic Materials. You can send two full crates now and keep 25 materials toward the third. You still need 75 materials, so ask the next collector for 150 Salvage."
         ]
       },
       {
-        "heading": "Good backline jobs",
+        "heading": "Keep the crates eligible for the reserve",
         "body": [
-          {
-            "list": [
-              "Gathering scrap and resources at salvage fields",
-              "Running refineries and factories",
-              "Contributing to facilities",
-              "Loading and running trains and bulk shipments"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Backlines can still be threatened",
-        "body": [
-          "A backline is safer, not invulnerable. Partisans, raids, naval landings, and aircraft can all reach behind the lines. A backline that assumes it is safe can be disrupted badly.",
-          "Even backline regions need some awareness and defence."
-        ]
-      },
-      {
-        "heading": "When to play the backline",
-        "body": [
-          "Play the backline when production or logistics is short, when you want lower-pressure but high-impact work, or when you are learning systems before facing the front.",
-          "It is a perfect place for new and solo players to be genuinely useful."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "This connects to World Map Basics, the Logistics section, and Trains for bulk transport."
+          "If the order is for a Reserve Stockpile, choose Personal at the Refinery before submitting the Salvage. Use Retrieve All as Crates on the finished output. This gives you reservable crates. Public refining sends the output to the Refinery’s public stockpile.",
+          "At the Storage Depot, select the agreed reserve from the stockpile list before submitting. Ask the receiving driver to confirm they can access that reserve. A reserve belongs to a specific depot, so include the town in your pickup message."
         ]
       }
     ],
-    "mistake": "Dismissing the backline as boring. The backline is where the war is supplied, and supply decides wars.",
-    "tip": "If the front feels overwhelming, spend time in the backline. Production and logistics work there is high-impact and lower-pressure.",
+    "mistake": "Counting 225 materials as three crates because the last one has been started. The driver can collect only two full crates from that batch.",
+    "tip": "Send a short handoff message such as “Two crates of bmats ready at the west depot in our reserve. Still need 150 Salvage for the third.” Replace the example location with the actual depot and check the road with a recent driver.",
+    "scope": "Foxhole on PC, Update 68. Example towns and quantities. The order uses Personal refining with enough room for the output and access to the destination reserve.",
+    "lastUpdated": "2026-12-28",
     "related": [
       "maps/world-map",
       "logistics/scrap-to-frontline",
       "logistics/trains",
       "maps/supply-lines"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Region roles shift as a war develops; backline and frontline status is not fixed."
+    "references": [
+      {
+        "label": "Map filters and field tooltips",
+        "url": "https://foxhole.wiki.gg/wiki/Map_Screen"
+      },
+      {
+        "label": "Field locations and gathering Salvage",
+        "url": "https://foxhole.wiki.gg/wiki/Salvage_Field"
+      },
+      {
+        "label": "Equipment production at a Factory",
+        "url": "https://foxhole.wiki.gg/wiki/Factory"
+      },
+      {
+        "label": "Refining modes, recipe and reservable crates",
+        "url": "https://foxhole.wiki.gg/wiki/Refinery"
+      },
+      {
+        "label": "Salvage conversion and crate size",
+        "url": "https://foxhole.wiki.gg/wiki/Basic_Materials"
+      },
+      {
+        "label": "Crate storage and pickup",
+        "url": "https://foxhole.wiki.gg/wiki/Storage_Depot"
+      },
+      {
+        "label": "Depot-specific reserves, selection and access",
+        "url": "https://foxhole.wiki.gg/wiki/Reserve_Stockpile"
+      },
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ]
   },
   {
     "slug": "supply-lines",
