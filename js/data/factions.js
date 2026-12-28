@@ -6,207 +6,203 @@
     "section": "factions",
     "icon": "flag",
     "title": "The Colonials",
-    "seoTitle": "Foxhole Colonials Guide: Faction Overview",
-    "metaDescription": "A practical overview of the Colonials in Foxhole: identity, equipment character, and culture for new players choosing a side.",
     "tagline": "One of the war's two great powers.",
-    "summary": "The Colonials are one of Foxhole's two factions. They fight the same war as the Wardens with their own equipment line and community culture. Pick them for the people you will fight alongside, not for a balance claim.",
-    "teaches": [
-      "Who the Colonials are",
-      "The character of their equipment",
-      "What their culture feels like",
-      "How to decide if they suit you"
-    ],
+    "seoTitle": "Foxhole Colonials | Supply an Argenti rifle squad",
+    "metaDescription": "Learn how the Colonial Argenti handles, then plan a Foxhole Factory order for rifles and 7.62mm magazines without wasting Basic Materials on surplus crates.",
+    "summary": "The Colonials issue the Argenti r.II, a semi-automatic rifle that fires faster than the Warden Loughcaster. For a first Colonial supply run, ask how many rifles and how many 7.62mm magazines the destination already has. Those requests come in different crate sizes.",
     "sections": [
       {
-        "heading": "Who they are",
+        "heading": "What the Argenti gives a rifleman",
         "body": [
-          "The Colonials are a faction defined in-fiction by a long struggle for self-determination. In gameplay terms they are a full faction with their own infantry, vehicles, artillery, naval, and aviation lines.",
-          "Everything the war offers — logistics, combat, building, facilities — is available to Colonial players."
+          "The Argenti holds 12 rounds and has a listed effective range of 25 metres. Movement costs stability. Try stopping before you fire, then watch the crosshair settle between shots. Use the faster follow-up shot when you have a clear target."
         ]
       },
       {
-        "heading": "Equipment character",
+        "heading": "Plan a Factory order for 20 players",
         "body": [
-          "Foxhole's factions are asymmetric. The Colonials field their own weapons and vehicles that often differ from Warden counterparts in handling, role emphasis, and feel rather than being simple recolours.",
-          "Exact performance shifts with balance updates, so learn the role each piece of Colonial equipment fills rather than memorising numbers."
+          "Suppose the group asks for one rifle and two magazines each. You need 20 rifles and 40 magazines. At a regular Factory, one crate of 20 Argentis costs 100 Basic Materials. One crate of 40 magazines costs another 80. A budget of 180 Basic Materials covers the two crates exactly.",
+          "If the base already has 20 spare rifles and no ammunition, make only the magazine crate. That leaves 100 Basic Materials for another order. Ask the receiving player to confirm the count again before you queue production."
         ]
       },
       {
-        "heading": "Community and culture",
+        "heading": "When the numbers do not divide evenly",
         "body": [
-          "Each faction develops its own culture, regiments, and habits across wars. The Colonial community has its own identity, in-jokes, and veteran expectations.",
-          "That culture matters more to your day-to-day experience than any stat line."
-        ]
-      },
-      {
-        "heading": "Is this faction for you",
-        "body": [
-          "Choose the Colonials if your friends or chosen regiment play Colonial, or if their equipment style appeals after you have seen both.",
-          "Do not choose based on which side is 'winning' — wars reset, and balance changes."
-        ]
-      },
-      {
-        "heading": "Related reading",
-        "body": [
-          "Compare directly with the Wardens, then read Choosing a Faction for a clear decision process."
+          "For 12 players with the same request and an empty base, you still need both crates. After issuing 12 rifles and 24 magazines, eight rifles and 16 magazines remain. Submit the crates to the base stockpile and tell the next group what is left."
         ]
       }
     ],
-    "mistake": "Picking Colonials because of a balance rumour. Asymmetry is real but it is tuned every update, and culture outlasts any patch.",
-    "tip": "If your friends already play Colonial, the decision is made. Shared comms and a regiment matter more than equipment preference.",
+    "mistake": "Forty magazines and forty rounds are very different requests. Confirm the unit before loading up.",
+    "tip": "If you already have rifles, identify their ammunition in the stockpile before ordering more. Both the Argenti and the Loughcaster take 7.62mm magazines.",
+    "scope": "Foxhole on PC, Update 68. Illustrative squad requests using the standard Factory recipes. The two-magazine allowance is a planning choice.",
+    "lastUpdated": "2026-12-28",
     "related": [
       "factions/wardens",
       "factions/choosing-a-faction",
+      "weapons/rifles",
       "getting-started"
     ],
-    "sources": [
-      "official-wiki",
-      "discord"
-    ],
-    "updateNotes": "Faction balance, including Colonial equipment, is actively tuned around Update 64."
+    "references": [
+      {
+        "label": "Argenti r.II Rifle · Colonial issue, ammunition and production",
+        "url": "https://foxhole.wiki.gg/wiki/Argenti_r.II_Rifle"
+      },
+      {
+        "label": "Rifle comparison · action, range, magazine size and rate of fire",
+        "url": "https://foxhole.wiki.gg/wiki/Rifle"
+      },
+      {
+        "label": "7.62mm magazine compatibility and quantities",
+        "url": "https://foxhole.wiki.gg/wiki/7.62mm"
+      },
+      {
+        "label": "Crate sizes, Basic Materials costs and stockpile submission",
+        "url": "https://foxhole.wiki.gg/wiki/Factory"
+      },
+      {
+        "label": "Reading the crosshair and recovering stability",
+        "url": "https://foxhole.wiki.gg/wiki/Community_Guides/Aiming_Guide"
+      },
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ]
   },
   {
     "slug": "wardens",
     "section": "factions",
     "icon": "flag",
     "title": "The Wardens",
-    "seoTitle": "Foxhole Wardens Guide: Faction Overview",
-    "metaDescription": "A practical overview of the Wardens in Foxhole: identity, equipment character, and culture for new players choosing a side.",
     "tagline": "The war's other great power.",
-    "summary": "The Wardens are Foxhole's other faction, fighting the same persistent war as the Colonials with a distinct equipment line and culture. As with any faction choice, pick for the people first.",
-    "teaches": [
-      "Who the Wardens are",
-      "The character of their equipment",
-      "What their culture feels like",
-      "How to decide if they suit you"
-    ],
+    "seoTitle": "Foxhole Wardens | Using the No.2 Loughcaster",
+    "metaDescription": "Compare the Warden Loughcaster with the Colonial Argenti in Foxhole. Use a 26-metre example to separate effective range from accuracy and diagnose missed shots.",
+    "summary": "The Wardens issue the No.2 Loughcaster, a bolt-action rifle with a little more effective range than the Colonial Argenti. If you have just run up to a firing position, let the crosshair tighten before you take advantage of that extra reach.",
     "sections": [
       {
-        "heading": "Who they are",
+        "heading": "What two metres change",
         "body": [
-          "The Wardens are defined in-fiction as a faction fighting to defend their homeland. In gameplay terms they are a complete faction with their own full equipment line.",
-          "Like the Colonials, Wardens can pursue every role the war offers, from logistics to aviation."
+          "Imagine an exposed target 26 metres away on level ground. The Loughcaster has 27 metres of listed effective range, so you are one metre inside it. The Argenti has 25 metres, putting the same target one metre beyond its effective range.",
+          "Both rifles have a listed maximum range of 40 metres. The Argenti can still reach that target. The comparison tells you where the effective ranges differ, without predicting which player will hit."
         ]
       },
       {
-        "heading": "Equipment character",
+        "heading": "Why did the shot miss?",
         "body": [
-          "Warden weapons and vehicles are asymmetric to their Colonial equivalents. They tend to have their own handling and role emphasis, and the distinctions are meaningful rather than cosmetic.",
-          "Because balance changes between updates, focus on what each Warden item is for, not on a specific stat you read once."
+          "Watch the crosshair after you move. A wider crosshair indicates lower accuracy. Stop, crouch if you can still see the target and wait for it to narrow. Crouching helps you recover stability faster than standing.",
+          "If your aim has settled but the target is behind cover, consider a different angle. A trench can protect someone from your current position even when the cursor looks well placed. Check the new line of sight before spending another shot."
         ]
       },
       {
-        "heading": "Community and culture",
+        "heading": "What to try on your first outing",
         "body": [
-          "The Warden community has developed its own identity, regiments, and traditions over many wars. That culture shapes how operations are run and how new players are received.",
-          "Spend a war with the community before deciding it is or is not for you."
-        ]
-      },
-      {
-        "heading": "Is this faction for you",
-        "body": [
-          "Choose the Wardens if your friends or regiment are Warden, or if their equipment and culture appeal once you have experienced both sides.",
-          "A faction you enjoy playing with beats a faction that looks stronger on paper."
-        ]
-      },
-      {
-        "heading": "Related reading",
-        "body": [
-          "Compare with the Colonials, then read Choosing a Faction to make the call deliberately."
+          "Take 7.62mm magazines for the Loughcaster. Each holds 12 rounds in this rifle. Compare the reticle after running with the same view after crouching and waiting. Then watch it open again with recoil after a shot. That gives you a visual cue for when to fire again."
         ]
       }
     ],
-    "mistake": "Switching factions every war chasing the 'stronger' side. You lose your regiment, your contacts, and the culture you were learning.",
-    "tip": "Try a full war on one side before judging. First impressions of asymmetric equipment are usually wrong.",
+    "mistake": "Trying to match the cadence of a semi-automatic Argenti can distract you from the Loughcaster’s recoil and your next aiming window.",
+    "tip": "When a friend calls out a distance, ask whether the target is in the open. That detail can change where you want to stand.",
+    "scope": "Foxhole on PC, Update 68. The example uses the two standard rifles on level ground. The quoted distances are weapon statistics, with no hit guarantee.",
+    "lastUpdated": "2026-12-28",
     "related": [
       "factions/colonials",
       "factions/choosing-a-faction",
+      "weapons/rifles",
       "getting-started"
     ],
-    "sources": [
-      "official-wiki",
-      "discord"
-    ],
-    "updateNotes": "Faction balance, including Warden equipment, is actively tuned around Update 64."
+    "references": [
+      {
+        "label": "No.2 Loughcaster · Warden issue, ammunition and handling",
+        "url": "https://foxhole.wiki.gg/wiki/No.2_Loughcaster"
+      },
+      {
+        "label": "Rifle comparison · action, range, magazine size and rate of fire",
+        "url": "https://foxhole.wiki.gg/wiki/Rifle"
+      },
+      {
+        "label": "Argenti r.II Rifle · Colonial issue, ammunition and production",
+        "url": "https://foxhole.wiki.gg/wiki/Argenti_r.II_Rifle"
+      },
+      {
+        "label": "Crosshair size, stance and target cover",
+        "url": "https://foxhole.wiki.gg/wiki/Community_Guides/Aiming_Guide"
+      },
+      {
+        "label": "Movement and recoil effects on stability",
+        "url": "https://foxhole.wiki.gg/wiki/Weapon_Accuracy"
+      },
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ]
   },
   {
     "slug": "choosing-a-faction",
     "section": "factions",
     "icon": "flag",
     "title": "Choosing a Faction",
-    "seoTitle": "Foxhole Warden vs Colonial: How to Choose a Faction",
-    "metaDescription": "Foxhole Warden vs Colonial: a practical decision guide for new players on how to pick a faction and why friends matter more than balance.",
     "tagline": "Warden vs Colonial, decided properly.",
-    "summary": "Both factions play the same war. They differ in equipment and culture, not in whether they can win. The right choice is almost always the faction your friends or regiment already play.",
-    "teaches": [
-      "What actually differs between factions",
-      "Why friends outrank balance",
-      "How to evaluate equipment fairly",
-      "A simple decision process"
-    ],
+    "seoTitle": "Foxhole faction choice | Can you switch sides?",
+    "metaDescription": "Check your shard before joining friends in Foxhole. Learn when faction selection locks, who can still switch and how to compare Warden and Colonial equipment.",
+    "summary": "Ask friends for the shard name and the faction they joined before you pick a side. A Colonial on one shard and a Colonial on another are playing in separate wars. Match both details before arranging a meeting point.",
     "sections": [
       {
-        "heading": "What the choice is",
+        "heading": "How long do you have to change sides?",
         "body": [
-          "Choosing a faction means choosing an equipment line, a community, and which side of the front you spawn on. It does not mean choosing a different game — the core systems are shared.",
-          "It is a meaningful choice, but not one to agonise over before you have played."
+          "The normal grace period is six minutes of in-game time after committing to a faction. If you chose the wrong side, log out and return to faction selection immediately. Once the window closes, expect to stay with that side until the war ends.",
+          "There is a one-time switch for players below level 5. Level 5 itself falls outside that exception. If you already belong to a regiment, check with its officers before changing sides. Regiment membership can affect the choice."
         ]
       },
       {
-        "heading": "Why friends come first",
+        "heading": "We picked the same faction but cannot meet",
         "body": [
-          "Foxhole is a coordination game. Playing with people you can talk to, on a schedule that fits yours, is worth more than any equipment advantage.",
-          "If you know anyone who plays, join their faction. The decision ends there."
+          "Compare the shard shown at the top right of the main menu. If you have several to choose from, agree on one before anyone deploys. You can play opposite factions on different shards, so check which side you joined on the intended shard.",
+          "Suppose a friend asks you to join the Wardens and you discover you are already locked to the Colonials on their shard. Picking Warden elsewhere would put you in a different war. If you have no switch available, agree to join the same side when the next war starts."
         ]
       },
       {
-        "heading": "Evaluating equipment honestly",
+        "heading": "Choosing alone",
         "body": [
-          "The factions are asymmetric, so their gear feels different. But balance is tuned every update, and a faction's perceived edge rarely survives a patch cycle.",
-          "Judge equipment by which roles and playstyles appeal to you, not by which faction a stranger called stronger."
-        ]
-      },
-      {
-        "heading": "A simple decision process",
-        "body": [
-          {
-            "list": [
-              "Do friends or a regiment play one side? Join them. Done.",
-              "No connections? Pick the faction whose look and community appeal to you.",
-              "Still unsure? Pick either, commit for one full war, and reassess.",
-              "Never base the choice on current war scores or balance rumours."
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "After you choose",
-        "body": [
-          "Once chosen, invest in the community: learn its habits, find a regiment, and build contacts. That investment is what makes future wars rewarding.",
-          "Switching sides resets all of that, so switch rarely and deliberately."
-        ]
-      },
-      {
-        "heading": "Related reading",
-        "body": [
-          "Read the Colonials and Wardens overviews for the flavour of each, and Getting Started for your first steps after deciding."
+          "Consider a task you would like to learn. For infantry, the standard Colonial Argenti is semi-automatic. The Warden Loughcaster trades a slower bolt action for a little more effective range. If you want to learn logistics, ask a group who can show you a delivery route during your usual play hours."
         ]
       }
     ],
-    "mistake": "Spending an hour researching 'the best faction' before playing. There is no best faction — there is the faction your friends are on.",
-    "tip": "When in doubt, flip a coin and commit. A full war on either side teaches you more than any comparison article.",
+    "mistake": "Counting on a faction switch after a long training session can leave you separated from your friends for the rest of the war.",
+    "tip": "Ask one player to send the group a short message with the shard, faction and planned meeting place.",
+    "scope": "Foxhole on PC, Update 68. The switching advice covers ordinary faction selection. Check the current in-game warning before confirming a change.",
+    "lastUpdated": "2026-12-28",
     "related": [
       "factions/colonials",
       "factions/wardens",
       "getting-started",
       "guides/regiments-and-communication"
     ],
-    "sources": [
-      "official-wiki",
-      "discord",
-      "subreddit"
-    ],
-    "updateNotes": "Balance shifts every update; the advice to prioritise community over balance does not."
+    "references": [
+      {
+        "label": "Shard selection and the in-game grace period",
+        "url": "https://foxhole.wiki.gg/wiki/Player"
+      },
+      {
+        "label": "Faction selection, lock rules and equipment differences",
+        "url": "https://foxhole.wiki.gg/wiki/Factions"
+      },
+      {
+        "label": "Joining a war and the one-time switch below level 5",
+        "url": "https://foxhole.wiki.gg/wiki/Community_Guides/Getting_Started"
+      },
+      {
+        "label": "Argenti r.II Rifle · Colonial issue, ammunition and production",
+        "url": "https://foxhole.wiki.gg/wiki/Argenti_r.II_Rifle"
+      },
+      {
+        "label": "No.2 Loughcaster · Warden issue, ammunition and handling",
+        "url": "https://foxhole.wiki.gg/wiki/No.2_Loughcaster"
+      },
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ]
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);
