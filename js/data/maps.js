@@ -6,72 +6,73 @@
     "section": "maps",
     "icon": "mappin",
     "title": "World Map Basics",
-    "seoTitle": "Foxhole World Map Guide: Reading the War",
-    "metaDescription": "Foxhole world map guide: regions, victory towns, and how to read the strategic state of the war.",
     "tagline": "Learn to read the whole war.",
-    "summary": "Foxhole's world map is not decoration — it is the war. Understanding regions, victory towns, and the strategic picture matters more for new players than memorising any weapon stat.",
-    "teaches": [
-      "How the world map is structured",
-      "What victory towns are",
-      "How to read the strategic picture",
-      "Why map sense beats trivia"
-    ],
+    "seoTitle": "Foxhole World Map | Region control, victory towns and grids",
+    "metaDescription": "Read Foxhole’s world map, distinguish zone ownership from victory progress and send a precise grid reference to a squadmate in the same region.",
+    "summary": "Your squad takes a base. The map changes color, but the war score stays put. Check which base changed hands, whether it carries the victory marker and which upgrades it has.",
     "sections": [
       {
-        "heading": "How the map is structured",
+        "heading": "Find the right hex",
         "body": [
-          "The Foxhole world is divided into connected regions. Each region is its own playable area, and they link together into a single continuous war.",
-          "The strategic map shows these regions, who controls what, and where the fronts are."
+          "Type the town or region name into the search box at the top right of the map. Turn on Locations, Bases and Region Zones in the legend. Each named hex is a region. The smaller areas outlined inside it are zones.",
+          "Check the region name at the bottom left before giving anyone a grid reference. The orange arrow marks your position. If you searched for a town in a different hex, your local grid will not locate it."
         ]
       },
       {
-        "heading": "Victory towns",
+        "heading": "Read the color change",
         "body": [
-          "Certain towns are victory towns — the strategic objectives that decide the war. Capturing enough of them is how a faction wins.",
-          "Knowing which towns matter tells you where the war is really being decided, as opposed to where the loudest fighting is."
+          "Each zone belongs to the faction holding its World Base, either a Town Base or a Relic Base. With the default colors, blue means Wardens and green means Colonials. An unclaimed zone has no faction color.",
+          "Suppose your squad takes a Relic Base in a zone that still says Friendly Starting Territory when you hover over it. That label records who started with the territory. It stays fixed even if the enemy takes the base and your squad later recaptures it."
         ]
       },
       {
-        "heading": "Reading the strategic picture",
+        "heading": "Check the victory marker",
         "body": [
-          "A glance at the map should tell you where your faction is pushing, where it is under pressure, and which regions are quiet. That picture should shape where you choose to play.",
-          "The map shows only what your faction has intel on, so read it knowing parts are hidden."
+          "In World Conquest, look for the marked Town Base in each active region. Your faction needs to hold that base with Provisional Garrison unlocked for it to count. A Relic Base can change a zone’s color without adding a victory town.",
+          "Use the target shown at the upper left of the map for this war. Suppose it reads 30 and your faction has 28. Taking a Relic Base leaves the gap at two. If you then secure a new marked town and finish Provisional Garrison, the gap drops to one, assuming nothing else changes."
         ]
       },
       {
-        "heading": "Why map sense beats trivia",
+        "heading": "Give a teammate a grid reference",
         "body": [
-          "A player who understands the map can be useful anywhere — they go where they are needed. A player who memorised weapon stats but cannot read the war often ends up where they are not.",
-          "Strategy is the skill that scales."
-        ]
-      },
-      {
-        "heading": "Using the map day to day",
-        "body": [
-          "Check the map when you log in, before you pick a region, and when deciding whether to hold or move. Let it guide your contribution.",
-          "The map is the closest thing Foxhole has to orders."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Continue with Frontline Regions, Backline Regions, and Supply Lines, and pair this with Map, Intel, and Radio."
+          "Inside your current region, hold Ctrl and left-click the location on the map to insert its coordinates into chat. Add the region name and explain what you want your teammate to do.",
+          "For practice, read H8k5 as column H, row 8, keypad square 5. Each large square measures 125 meters per side and contains nine smaller squares. If two trucks are waiting in H8, include the keypad number and a visible landmark.",
+          "Try this fictional pickup request. “Umbral Wildwood H8k5, pick up the driver beside the truck with its lights on.” The recipient can narrow the search from an entire hex to one small square and still has a way to tell the trucks apart."
         ]
       }
     ],
-    "mistake": "Ignoring the map and playing wherever you happen to spawn. You may be grinding a quiet sector while the war is decided elsewhere.",
-    "tip": "Check the world map every time you log in. Let where the war needs you decide where you play.",
+    "mistake": "Counting every newly friendly zone toward victory. Check the marker and the upgrade before reporting a change in the score.",
+    "tip": "If two teammates disagree on a color, compare the faction names first. Players can change the map palette in their graphics settings.",
+    "scope": "Foxhole on PC, Update 68. The score and pickup are practice examples. Check your current World Conquest map for the active regions and target.",
+    "lastUpdated": "2026-12-30",
     "related": [
       "maps/frontline-regions",
       "maps/backline-regions",
       "maps/supply-lines",
       "guides/map-intel-radio"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Map regions and victory conditions are stable in structure but specific layouts vary by war and update."
+    "references": [
+      {
+        "label": "Foxhole Wiki · Map controls, legend and coordinates",
+        "url": "https://foxhole.wiki.gg/wiki/Map_Screen"
+      },
+      {
+        "label": "Foxhole Wiki · Regions and hexes",
+        "url": "https://foxhole.wiki.gg/wiki/Regions"
+      },
+      {
+        "label": "Foxhole Wiki · Ownership and starting territory",
+        "url": "https://foxhole.wiki.gg/wiki/Region_Zone"
+      },
+      {
+        "label": "Foxhole Wiki · Victory requirements",
+        "url": "https://foxhole.wiki.gg/wiki/World_Conquest"
+      },
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ]
   },
   {
     "slug": "frontline-regions",
