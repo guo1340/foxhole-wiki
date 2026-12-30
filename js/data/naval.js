@@ -79,158 +79,137 @@
     "section": "naval",
     "icon": "ship",
     "title": "Naval Logistics",
-    "seoTitle": "Foxhole Naval Logistics Guide",
-    "metaDescription": "Foxhole naval logistics guide: moving supply by sea, supplying coastal regions, and protecting sea lanes.",
     "tagline": "Supply that travels by sea.",
-    "summary": "Naval logistics moves supply across water. It can sustain coastal regions, open routes the land map cannot, and shorten long detours — as long as the sea lane is protected.",
-    "teaches": [
-      "What naval logistics moves",
-      "Supplying coastal regions",
-      "Protecting sea lanes",
-      "Coordinating sea and land logistics"
-    ],
+    "seoTitle": "Foxhole Naval Logistics | Ferry trucks to a beach",
+    "metaDescription": "Choose a Foxhole ferry route for a shore without a crane. Plan BMS Aquatipper crossings, check the ramp and find out why a loaded barge cannot leave.",
+    "summary": "If the receiving crew needs a truck on a beach with no crane, take a BMS Aquatipper barge and drive the truck aboard. An Ironship can carry packaged cargo, but its hold needs a crane to unload.",
     "sections": [
       {
-        "heading": "What naval logistics is",
+        "heading": "Choose the exit before you load",
         "body": [
-          "Naval logistics uses ships and watercraft to carry crates, containers, materials, and equipment across water to where they are needed.",
-          "It is the sea-going branch of the same supply chain that trucks and trains serve on land."
+          "Ask the receiving driver to pick a coastal beach with a clear route inland. Have the barge driver test the ramp there before you load if the shore is unfamiliar. A Seaport dock is another place the ramp can open.",
+          "Use a standard truck such as the Colonial R-1 Hauler for this crossing. Flatbed Trucks and Heavy-Duty Trucks are too long to park on a barge. If the request is for a shipment of containers instead, arrange a crane at the receiving end and check the Shipping and Containers guide."
         ]
       },
       {
-        "heading": "Supplying coastal regions",
+        "heading": "Two trucks and one barge",
         "body": [
-          "Some regions are far easier to reach by sea than by a long overland route. Naval logistics can keep coastal fronts supplied that would otherwise be starved.",
-          "For those regions, the sea route is the main artery."
-        ]
-      },
-      {
-        "heading": "Protecting sea lanes",
-        "body": [
-          "A supply ship is a rich target. Sea lanes need to be watched and, where contested, escorted, or the cargo and the ship are both lost.",
+          "Suppose both trucks need to stay on the far shore. Start with the barge and both trucks on the near side and carry one truck per crossing.",
           {
             "list": [
-              "Scout routes before sending valuable cargo",
-              "Escort shipments through contested water",
-              "Avoid predictable timing on dangerous lanes",
-              "Coordinate so ships are met and unloaded promptly"
+              "Take the first truck across. Have a driver move it off the beach.",
+              "Bring the barge back empty to collect the second truck.",
+              "Ferry the second truck across and unload it."
             ]
-          }
+          },
+          "That is three crossings for two deliveries. If the barge must finish at the original dock, plan a fourth crossing. Send the truck needed first on the first trip so its driver can start work during the return leg."
         ]
       },
       {
-        "heading": "Coordinating sea and land",
+        "heading": "The truck is aboard but the barge will not move",
         "body": [
-          "Naval logistics rarely delivers all the way to the front. Cargo is typically landed at a port and handed to trucks or trains for the final legs.",
-          "Plan the whole route, including the handoff, before loading a ship."
-        ]
-      },
-      {
-        "heading": "When to use naval logistics",
-        "body": [
-          "Use the sea when it is faster or safer than land, or when a region depends on it. Do not send a ship on a contested lane without protection or a plan.",
-          "A lost supply ship is a heavy loss."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Naval logistics connects to the Naval Overview, Shipping and Containers, and Public Stockpiles."
+          "Check the deck before leaving. A parked vehicle and a shippable loaded by crane together will immobilize the barge. Leave one behind. Also check the passengers. More than six passengers prevent the barge from moving or raising its ramp.",
+          "Raise the ramp to sail. At the destination, lower it before trying to enter the truck. If the driver’s door is hard to reach, use the interaction menu by the pole at the back of the barge and choose Enter Cargo Vehicle."
         ]
       }
     ],
-    "mistake": "Sending a loaded supply ship down a contested sea lane with no escort and no plan to unload it.",
-    "tip": "Plan the full route end to end, including the port handoff to trucks. The sea leg is only part of the journey.",
+    "mistake": "Promising a crane-free delivery after packaging the truck and putting it in an Ironship. Confirm how the driver will get the vehicle onto land before loading.",
+    "tip": "Ask the receiving crew to report when the first truck is off the beach. If it cannot get inland, settle on a different drop point before committing the second truck.",
+    "scope": "Foxhole on PC, Update 68. Single barge with two compatible standard trucks and drivers. The example counts crossings only. It assumes the ramp opens on both shores and excludes scouting trips.",
+    "lastUpdated": "2026-12-30",
     "related": [
       "naval/overview",
       "logistics/shipping",
       "logistics/public-stockpiles",
       "naval/large-ships"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Naval logistics vessels and capacities are adjusted between updates."
+    "references": [
+      {
+        "label": "Barge vehicle limits, ramp controls and Enter Cargo Vehicle",
+        "url": "https://foxhole.wiki.gg/wiki/BMS_-_Aquatipper"
+      },
+      {
+        "label": "Beach landings for vehicles",
+        "url": "https://foxhole.wiki.gg/wiki/Beaches"
+      },
+      {
+        "label": "Colonial standard truck",
+        "url": "https://foxhole.wiki.gg/wiki/R-1_Hauler"
+      },
+      {
+        "label": "Freighter hold and crane requirements",
+        "url": "https://foxhole.wiki.gg/wiki/BMS_-_Ironship"
+      },
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ]
   },
   {
     "slug": "landing-operations",
     "section": "naval",
     "icon": "ship",
     "title": "Landing Operations",
-    "seoTitle": "Foxhole Landing Operations Guide",
-    "metaDescription": "Foxhole landing operations guide: amphibious assaults, why landings need follow-up logistics, and coordination.",
     "tagline": "Assaults from the sea.",
-    "summary": "Landing operations put troops ashore from the water, opening new fronts and flanking entrenched enemies. But a landing without follow-up logistics collapses — getting ashore is only the beginning.",
-    "teaches": [
-      "What a landing operation is",
-      "Why landings open new fronts",
-      "Why follow-up logistics is essential",
-      "Coordinating an amphibious assault"
-    ],
+    "seoTitle": "Foxhole Landing Operations | From a Longhook to the beach",
+    "metaDescription": "Prepare a Foxhole landing from a BMS Longhook. Check spawn supplies, build landing ships and diagnose a ramp that will not lower at the shore.",
+    "summary": "Before your squad boards, check two things on the BMS Longhook. Can you build enough landing ships for the trip to shore? Can returning players respawn on the Longhook for the next trip?",
     "sections": [
       {
-        "heading": "What a landing operation is",
+        "heading": "Check the spawn before the boats",
         "body": [
-          "A landing operation moves infantry, and sometimes vehicles, from water onto a hostile or contested shore. It is a way to attack where the enemy did not expect a front.",
-          "Landings can flank strong defences and pressure undefended coasts."
+          "Open the map and hover over the anchored Longhook to see its stockpiles. Check for Soldier Supplies in the main stockpile. On board, use the ship’s menu to set it as your Forward spawn point. A player who selects it still needs Soldier Supplies there to respawn.",
+          "If the squad has plenty of Basic Materials but no Soldier Supplies, send the shortage to the supply crew first. Building another boat will leave that spawn problem unsolved."
         ]
       },
       {
-        "heading": "Why landings open new fronts",
+        "heading": "Can you build three boats with 27 Basic Materials?",
         "body": [
-          "A successful landing creates a beachhead — a foothold the enemy must now defend against. This can split their attention and relieve pressure elsewhere.",
-          "The threat of a landing alone forces the enemy to garrison coasts."
+          "Anchor the Longhook to enable construction. At one of the four construction spots along its sides, bring up a landing ship blueprint. Use a Hammer and 10 Basic Materials to build it. Wardens get the MacConmara Shorerunner and Colonials get the Interceptor PA-12.",
+          "Suppose three spots are free, three drivers are ready and you have 27 Basic Materials. Two boats cost 20, leaving 7. You need 3 more materials to complete the third. If the squad needs that third boat, ask for the missing materials before the drivers leave."
         ]
       },
       {
-        "heading": "Why follow-up logistics is essential",
+        "heading": "The ramp will not lower",
         "body": [
-          "Troops ashore with no supply behind them are quickly contained and destroyed. A beachhead must be reinforced and supplied or it withers.",
-          {
-            "list": [
-              "Plan reinforcement waves before the first landing",
-              "Establish supply by sea or a forward base quickly",
-              "Build or capture a base so troops can spawn ashore",
-              "Do not land more than you can sustain"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Coordinating the assault",
-        "body": [
-          "Landings are coordination-heavy: ships, troops, supply, and timing all have to align. They are operations for organised groups, not spontaneous solo efforts.",
-          "Communication before and during the landing decides its success."
-        ]
-      },
-      {
-        "heading": "When to attempt a landing",
-        "body": [
-          "Attempt landings when a group can commit the troops, ships, and logistics to sustain a beachhead. A landing nobody can reinforce simply feeds the enemy easy kills.",
-          "Plan the sustain phase before the assault."
-        ]
-      },
-      {
-        "heading": "Related systems",
-        "body": [
-          "Landing operations build on Naval Logistics and Large Ships, and connect to Field Bases for establishing a beachhead."
+          "Have the driver check the shoreline. Both models can lower the ramp at a coastal beach. A stretch of rock at the water’s edge is a poor place to test it. Look for a beach nearby and tell the squad if the pickup point changes.",
+          "Lowering the ramp holds the boat in place. Get everyone clear of the ramp before raising it for the return trip."
         ]
       }
     ],
-    "mistake": "Landing troops on a hostile shore with no reinforcement or supply plan. The beachhead collapses and the assault is wasted.",
-    "tip": "Plan the reinforcement and supply waves before the first boat moves. Getting ashore is the easy part; staying ashore is the operation.",
+    "mistake": "Assuming the crew can lower the ramp anywhere along the coast. Have the first driver confirm the ramp opens before the other boats approach.",
+    "tip": "Ask one player to stay aboard the Longhook and report which boats are ready and whether the spawn still has supplies. Give returning players a specific beach to meet at.",
+    "scope": "Foxhole on PC, Update 68. Existing Longhook, friendly crew and beach landing. The material budget covers only new landing ships.",
+    "lastUpdated": "2026-12-30",
     "related": [
       "naval/logistics",
       "naval/large-ships",
       "building/field-bases",
       "guides/regiments-and-communication"
     ],
-    "sources": [
-      "official-wiki",
-      "subreddit"
-    ],
-    "updateNotes": "Landing craft and amphibious mechanics are adjusted between updates."
+    "references": [
+      {
+        "label": "Longhook anchoring, construction spots and Forward spawn",
+        "url": "https://foxhole.wiki.gg/wiki/BMS_-_Longhook"
+      },
+      {
+        "label": "Landing ship role and faction variants",
+        "url": "https://foxhole.wiki.gg/wiki/Landing_Ship"
+      },
+      {
+        "label": "Warden construction cost and ramp controls",
+        "url": "https://foxhole.wiki.gg/wiki/MacConmara_Shorerunner"
+      },
+      {
+        "label": "Colonial construction cost and ramp controls",
+        "url": "https://foxhole.wiki.gg/wiki/Interceptor_PA-12"
+      },
+      {
+        "label": "Siege Camp · Update 68 release notes",
+        "url": "https://www.foxholegame.com/post/update-68-release-notes"
+      }
+    ]
   },
   {
     "slug": "large-ships",
