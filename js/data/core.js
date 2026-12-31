@@ -868,19 +868,21 @@
       "date": "Update 68",
       "title": "Ask which aircraft the crew means",
       "body": [
-        "Siege Camp lists the Colonial Daimon eO-1 Siren as a torpedo bomber and the Warden Tulka S2 Wyvern as a rocket aircraft. A request for aircraft support leaves the target unclear. Ask whether the crew is looking for a ship or a road convoy, then agree on the last sighting and its age."
+        "Siege Camp lists the Colonial Daimon eO-1 Siren as a torpedo bomber and the Warden Tulka S2 Wyvern as a rocket aircraft. A request for aircraft support leaves the target unclear. Ask whether the crew is looking for a ship or a road convoy, then agree on the last sighting and its age.",
+        "Try this handoff. A spotter reports a road convoy, but a second report describes ships offshore. Keep the two sightings separate. Give the Wyvern crew the road location, direction and time. A Siren crew looking for a naval target needs the ship report. These are examples for opposite factions, so use only the report relevant to your own crew."
       ]
     },
     {
       "date": "Update 64",
       "title": "Recognise a mobile anti-air request",
       "body": [
-        "The Colonial HA-1 Sagaris and Warden Sharkey-Devitt Birdeater Mk. I appear in the release notes as light tanks with anti-air guns. If someone reports a light tank near an airfield, ask for a model or a description of the weapon before assuming its role."
+        "The Colonial HA-1 Sagaris and Warden Sharkey-Devitt Birdeater Mk. I appear in the release notes as light tanks with anti-air guns. If someone reports a light tank near an airfield, ask for a model or a description of the weapon before assuming its role.",
+        "Compare that with a call for protection from aircraft. If the driver confirms a Sagaris or Birdeater, ask where the vehicle can meet the convoy. The older patch describes a ground vehicle defending against aircraft, while the later patch describes aircraft attacking targets below. Mixing up those requests can send the wrong crew to the right map marker."
       ]
     }
   ],
   "patchGuide": {
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-31",
     "references": [
       {
         "label": "Siege Camp — Update 68",

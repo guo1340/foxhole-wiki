@@ -487,7 +487,6 @@
     });
     html += renderBody([{label: "Compare faction roles", route: "/factions"}]) + renderReferences(D.patchGuide);
     document.getElementById("sidebar").innerHTML =
-      adSlot() +
       '<div class="side-card dossier"><h4>Patch Notes</h4>' +
       D.sources.filter(function (s) { return s.id === "steam-news" || s.id === "foxhole-site"; })
         .map(function (s) {
