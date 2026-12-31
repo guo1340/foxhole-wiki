@@ -308,7 +308,7 @@ function pageHtml(route, rendered) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escText(title)}</title>
   <meta name="description" content="${escAttr(description)}" />
-  <link rel="canonical" href="${escAttr(canonical)}" />
+  <link rel="canonical" href="${escAttr(canonical)}" />${route === '/' ? '\n  <link rel="alternate" type="application/rss+xml" title="GameWikiHub news" href="https://gamewikihub.com/news/feed.xml" />' : ''}
   ${route === '/404' ? '<meta name="robots" content="noindex, follow" />\n  ' : ''}<meta name="theme-color" content="#0d1117" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="${escAttr(D.site.name)}" />

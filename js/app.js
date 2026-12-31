@@ -447,6 +447,7 @@
       '<a class="btn btn-primary" href="/guides/first-deployment/" data-link>First Deployment</a>' +
       '<a class="btn btn-ghost" href="/guides/logistics-quickstart/" data-link>First Truck Delivery</a>' +
       '<a class="btn btn-ghost" data-gwh-news="foxhole" href="https://gamewikihub.com/news/#foxhole">Foxhole News &rarr;</a>' +
+      '<a class="btn btn-ghost" href="https://gamewikihub.com/news/feed.xml" type="application/rss+xml">All games RSS</a>' +
       '</div></section>';
 
     html += homeSection("Can one truck cover the request?",
