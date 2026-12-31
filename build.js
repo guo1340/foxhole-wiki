@@ -320,7 +320,7 @@ function pageHtml(route, rendered) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  ${route === DELIVERY_ROUTE ? '<link rel="stylesheet" href="/css/delivery.css" /><script defer src="/js/delivery.js"></script>' : ['/404', '/about', '/privacy-policy', '/contact'].includes(route) ? '' : '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428" crossorigin="anonymous"></script>'}
+  ${route === DELIVERY_ROUTE ? '<link rel="stylesheet" href="/css/delivery.css" /><script defer src="/js/delivery.js"></script>' : ['/', '/404', '/about', '/privacy-policy', '/contact'].includes(route) ? '' : '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428" crossorigin="anonymous"></script>'}
   <style>
     svg{display:block;max-width:100%;flex:none}
     .brand-mark,.brand-mark svg{width:34px;height:34px}

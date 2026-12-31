@@ -16,7 +16,7 @@
       "logistics/public-stockpiles"
     ],
     "scope": "The artillery example uses Update 68 on PC. Check the version on each guide before relying on equipment details.",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-31",
     "references": [
       {
         "label": "Siege Camp · Update 68 release notes",

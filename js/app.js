@@ -414,6 +414,13 @@
       '<a class="btn btn-ghost" data-gwh-news="foxhole" href="https://gamewikihub.com/news/#foxhole">Foxhole News &rarr;</a>' +
       '</div></section>';
 
+    html += homeSection("Can one truck cover the request?",
+      '<p>A base asks for <strong>125 shirts</strong>. Confirm the base name and ask whether that means 125 more Soldier Supplies or a target of 125 in stock. That one question can save a return trip.</p>' +
+      '<div class="card-grid">' +
+      '<div class="side-card"><h3>Send 125 more</h3><p>Ten shirts per crate means 12 crates leave you five short. Round up to <strong>13 crates</strong>. If you have 12 free crate slots, send 120 shirts first and arrange a second load for the last crate.</p></div>' +
+      '<div class="side-card"><h3>Bring stock up to 125</h3><p>With 35 shirts still in stock, the gap is 90. Load <strong>9 crates</strong>. All nine fit in those 12 slots, leaving three free. Check the count again before you leave.</p></div>' +
+      '</div><p>These examples assume one crate per free slot and no other deliveries or respawns while you count. Tell the other drivers what is on the way so nobody orders the same load twice.</p>' +
+      '<p><a href="/logistics/scrap-to-frontline/#delivery">Calculate your own production and loads</a> · <a href="https://foxhole.wiki.gg/wiki/Soldier_Supplies">Check the crate size</a></p>');
     html += homeSection("Plan a Supply Run", cardGrid(D.home.logistics.map(ref)));
 
     var faction = ref("factions/choosing-a-faction");
@@ -445,7 +452,6 @@
       return '<div class="side-list"><a href="/' + s.key + '/" data-link>' + esc(s.label) + '</a></div>';
     }).join("");
     sbHtml += '</div>';
-    sbHtml += adSlot();
     sbHtml += '<div class="side-card"><h4>Field Tip</h4><p style="font-size:.86rem;color:var(--muted);margin:0;">' +
       esc(D.home.tip) + '</p></div>';
     sb.innerHTML = sbHtml;
