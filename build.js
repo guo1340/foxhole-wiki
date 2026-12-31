@@ -421,3 +421,91 @@ function verifySitemapCoverage(routes) {
 verifySitemapCoverage(allRoutes);
 
 console.log(`Foxhole static build complete: ${allRoutes.length} HTML files generated. Sitemap covers ${allRoutes.length - 1} public pages.`);
+
+// Include hand-picked next steps in the static article, even without JavaScript.
+function addFurtherReading() {
+  const links = {
+    "airborne/aircraft-logistics/index.html": [
+      [
+        "https://foxhole.gamewikihub.com/airborne/paratroopers/",
+        "Prepare paratroopers for boarding and jumping"
+      ]
+    ],
+    "artillery/index.html": [
+      [
+        "https://gamewikihub.com/news/foxhole-update-68-artillery/",
+        "Foxhole Update 68 artillery changes"
+      ]
+    ],
+    "artillery/spotting/index.html": [
+      [
+        "https://foxhole.gamewikihub.com/artillery/mortar-basics/",
+        "Learn mortar range and spotting"
+      ]
+    ],
+    "building/bunkers/index.html": [
+      [
+        "https://foxhole.gamewikihub.com/airborne/anti-air/",
+        "Compare radar and anti-air defenses"
+      ]
+    ],
+    "guides/first-deployment/index.html": [
+      [
+        "https://foxhole.gamewikihub.com/guides/best-role-for-beginners/",
+        "Choose a beginner role"
+      ]
+    ],
+    "guides/how-to-not-waste-supplies/index.html": [
+      [
+        "https://foxhole.gamewikihub.com/guides/common-beginner-mistakes/",
+        "Avoid common deployment mistakes"
+      ]
+    ],
+    "logistics/refinery-factory-loop/index.html": [
+      [
+        "https://foxhole.gamewikihub.com/weapons/explosives/",
+        "Calculate Factory orders for grenades"
+      ]
+    ],
+    "logistics/scrap-to-frontline/index.html": [
+      [
+        "https://foxhole.gamewikihub.com/maps/frontline-regions/",
+        "Read frontline reinforcement signals"
+      ]
+    ],
+    "naval/overview/index.html": [
+      [
+        "https://gamewikihub.com/news/foxhole-ocean-travel-67/",
+        "Foxhole Update 67 ocean travel preview"
+      ]
+    ],
+    "weapons/anti-tank-weapons/index.html": [
+      [
+        "https://foxhole.gamewikihub.com/combat/anti-tank/",
+        "Apply anti-tank tactics on foot"
+      ]
+    ],
+    "weapons/machine-guns/index.html": [
+      [
+        "https://foxhole.gamewikihub.com/vehicles/half-tracks/",
+        "Compare half-track options"
+      ]
+    ]
+  };
+  const escapeText = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  for (const [name, items] of Object.entries(links)) {
+    const file = require('path').join(__dirname, name);
+    const doc = fs.readFileSync(file, 'utf8');
+    if (doc.split('</main>').length !== 2 || doc.includes('aria-label="Further reading"')) {
+      throw new Error('Unexpected article layout in ' + name);
+    }
+    const anchors = items.map(([url, label]) =>
+      '<a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="' + url + '">' + escapeText(label) + '</a>'
+    ).join('');
+    const nav = '<nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;box-sizing:border-box;width:min(66rem,92%);margin:2.25rem auto 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong>' + anchors + '</nav>';
+    const marker = '<footer class="sitefooter"';
+    if (doc.split(marker).length !== 2) throw new Error('Missing navigation anchor in ' + name);
+    fs.writeFileSync(file, doc.replace(marker, () => nav + '\n' + marker));
+  }
+}
+addFurtherReading();
