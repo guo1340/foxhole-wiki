@@ -80,16 +80,51 @@
       (isBanner ? '' : 'data-ad-format="auto" ') +
       'data-full-width-responsive="true"></ins></div>';
   }
-  /* In a single-page app, ad units added after navigation must be
-     activated explicitly. Push once per not-yet-filled <ins>. */
+  // Wait for the existing asynchronous loader. Never start it on protected pages.
   function activateAds() {
-    if (window.__GW_STATIC__) return;
-    try {
-      var units = document.querySelectorAll("ins.adsbygoogle:not([data-adsbygoogle-status])");
-      for (var i = 0; i < units.length; i++) {
-        (window.adsbygoogle = window.adsbygoogle || []).push({});
+    const slots = Array.from(document.querySelectorAll('.ad-slot > ins.adsbygoogle:not([data-adsbygoogle-status]):not([data-ad-requested])'));
+    if (!slots.length) return;
+    const script = document.querySelector('script[src^="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]');
+    if (!script) return;
+
+    function start() {
+      if (!window.adsbygoogle) return;
+      // A push uses the first unfilled unit in DOM order. Park units in
+      // collapsed sidebars until their original containers have room.
+      const pending = new Map();
+      for (const slot of slots) {
+        if (!slot.isConnected || slot.hasAttribute('data-adsbygoogle-status') || slot.hasAttribute('data-ad-requested')) continue;
+        pending.set(slot.parentElement, slot);
+        slot.remove();
       }
-    } catch (e) { /* AdSense unavailable (e.g. blocked) — ignore */ }
+      const observer = window.ResizeObserver && new ResizeObserver(requestVisible);
+      function requestVisible() {
+        for (const [box, slot] of pending) {
+          if (!box.isConnected) {
+            pending.delete(box);
+            if (observer) observer.unobserve(box);
+            continue;
+          }
+          if (!box.clientWidth || getComputedStyle(box).visibility === 'hidden') continue;
+          box.appendChild(slot);
+          if (!slot.offsetWidth) {
+            slot.remove();
+            continue;
+          }
+          pending.delete(box);
+          if (observer) observer.unobserve(box);
+          slot.setAttribute('data-ad-requested', 'true');
+          try { window.adsbygoogle.push({}); }
+          catch (error) { console.warn('Ad request failed', error); }
+        }
+        if (!pending.size) window.removeEventListener('resize', requestVisible);
+      }
+      requestVisible();
+      if (observer) pending.forEach((slot, box) => observer.observe(box));
+      else if (pending.size) window.addEventListener('resize', requestVisible);
+    }
+    if (window.adsbygoogle) start();
+    else script.addEventListener('load', start, { once: true });
   }
 
   /* ---------------- Page registry ---------------- */
