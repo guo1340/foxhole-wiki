@@ -294,7 +294,10 @@ function pageHtml(route, rendered) {
     url: canonical,
     isPartOf: { '@type': 'WebSite', name: D.site.name, url: BASE_URL + '/' }
   });
-  const header = renderPartial('header', {});
+  const home = route === '/';
+  const header = renderPartial('header', {}).replace('<div class="topbar-actions">', (actions) =>
+    home ? actions + '<a class="section-jump" href="#sidenav">Sections</a>' : actions
+  );
   const sidebars = renderPartial('sidebar', {
     nav: rendered.nav,
     sidebar: rendered.sidebar
@@ -331,21 +334,32 @@ function pageHtml(route, rendered) {
     .search-input-row svg{width:20px;height:20px}
   </style>
   <link rel="stylesheet" href="/css/style.css?v=foxhole-static-5" />
-  <noscript><style>body.is-loading .site-loader{display:none}body.is-loading .content{opacity:1;transform:none;pointer-events:auto}</style></noscript>
+  ${home ? `<style>
+    /* The prerendered homepage stays usable while the search and menu scripts start. */
+    body.is-loading .content { opacity: 1; transform: none; pointer-events: auto; }
+    .section-jump, body:not(.is-ready) .nav-toggle, body:not(.is-ready) .search-btn { display: none; }
+    @media (max-width: 820px) {
+      body:not(.is-ready) .section-jump { display: inline-flex; align-items: center; min-height: 44px; }
+      body:not(.is-ready) .sidenav {
+        position: static; grid-row: 2; width: auto; transform: none;
+        scroll-margin-top: calc(var(--topbar-h) + 12px);
+      }
+    }
+  </style>` : '<noscript><style>body.is-loading .site-loader{display:none}body.is-loading .content{opacity:1;transform:none;pointer-events:auto}</style></noscript>'}
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230d1117'/%3E%3Cpath d='M14 40 L32 14 L50 40 Z' fill='none' stroke='%23c9a45c' stroke-width='4'/%3E%3Cline x1='32' y1='22' x2='32' y2='40' stroke='%236f8f72' stroke-width='4'/%3E%3C/svg%3E" />
 </head>
-<body class="is-loading">
+<body${home ? '' : ' class="is-loading"'}>
   <a class="skip-link" href="#main">Skip to content</a>
   ${header}
   <div class="layout">
-    ${sidebars.split('\n').join('\n    ')}
+    ${sidebars.split('\n').join('\n    ')}${home ? '' : `
     <div class="site-loader" id="siteLoader" role="status" aria-live="polite">
       <div class="loader-card">
         <span class="loader-kicker">Field Manual</span>
         <strong>Establishing supply line</strong>
         <span class="loader-bar" aria-hidden="true"><i></i></span>
       </div>
-    </div>
+    </div>`}
     <main id="main" class="content" tabindex="-1">${rendered.main}</main>
   </div>
   ${footer}
