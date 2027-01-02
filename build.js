@@ -394,7 +394,37 @@ function directPageLinks(html) {
 }
 
 function writeRoute(route) {
-  const rendered = renderRoute(route === '/404' ? '/not-found' : route);
+  if (route === '/404') {
+    // Stay usable at any path, including when the SPA router cannot start.
+    fs.writeFileSync(outputPath(route), `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Page not found — Foxhole Field Manual</title>
+  <style>
+    body{margin:0;background:#0d1117;color:#edf2f7;font:1.125rem/1.6 system-ui,sans-serif}
+    main{max-width:38rem;margin:12vh auto;padding:0 1.5rem;border-left:.25rem solid #e2b66b}
+    strong{font-size:.85rem;letter-spacing:.12em;color:#e2b66b}
+    h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin:.5em 0}
+    a{color:#9dceff;text-underline-offset:.25em;display:inline-block;padding:.6rem 1rem .6rem 0}
+    a:focus-visible{outline:2px solid currentColor}
+  </style>
+</head>
+<body>
+  <main>
+    <strong>FOXHOLE FIELD MANUAL / 404</strong>
+    <h1>Page not found</h1>
+    <p>This link may be outdated. Open the field manual to find the guide you need, or send us the broken link.</p>
+    <nav aria-label="Find a guide"><a href="/">Foxhole Field Manual</a><a href="/contact/">Report a broken link</a></nav>
+  </main>
+</body>
+</html>
+`);
+    return;
+  }
+  const rendered = renderRoute(route);
   const file = outputPath(route);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, directPageLinks(pageHtml(route, rendered)).replace(/[ \t]+$/gm, ''));
