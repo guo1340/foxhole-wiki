@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-gwh-static>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -30,8 +30,17 @@
   <link rel="stylesheet" href="/css/style.css?v=foxhole-static-5" />
   <noscript><style>body.is-loading .site-loader{display:none}body.is-loading .content{opacity:1;transform:none;pointer-events:auto}</style></noscript>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230d1117'/%3E%3Cpath d='M14 40 L32 14 L50 40 Z' fill='none' stroke='%23c9a45c' stroke-width='4'/%3E%3Cline x1='32' y1='22' x2='32' y2='40' stroke='%236f8f72' stroke-width='4'/%3E%3C/svg%3E" />
+<style id="gwh-static">
+    html[data-gwh-static] .site-loader { display: none !important; }
+    html[data-gwh-static] #main { min-width: 0; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+    html[data-gwh-static]:not(.gwh-bound) :is(.nav-toggle, .search-btn) { display: none; }
+    #main .gwh-collection { display: block; margin: 2rem 0 1rem; padding: 1rem 1.15rem; border-inline-start: .22rem solid currentColor; background: color-mix(in srgb,currentColor 5%,transparent); font: inherit; line-height: 1.55; overflow-wrap: anywhere; }
+    #main .gwh-collection a { display: inline-block; padding: .25rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    #main .gwh-collection a:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    #main .gwh-collection p { margin: .3rem 0 0; color: inherit; }
+  </style>
 </head>
-<body class="is-loading">
+<body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar">
   <div class="topbar-inner">
@@ -91,7 +100,7 @@
     <script src="/js/data/maps.js"></script>
     <script src="/js/data/search-index.js"></script>
     <script src="/js/data.js"></script>
-    <script src="/js/app.js"></script>
+    <script src="/js/app.js?v=static-20270102"></script>
 
 </body>
 </html>

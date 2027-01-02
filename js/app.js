@@ -807,8 +807,15 @@
 
   /* ---------------- Init ---------------- */
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-  setPageLoading(true);
   buildNav();
   buildFooter();
-  route();
+  if (window.__GW_STATIC__ && document.documentElement.hasAttribute('data-gwh-static')) {
+    // The static page already has its article. Keep links, controls and URL fragments intact.
+    highlightNav(location.pathname.replace(/\/+$/, '') || '/');
+    setPageLoading(false);
+    activateAds();
+  } else {
+    route();
+  }
+  if (document.documentElement?.hasAttribute?.('data-gwh-static')) document.documentElement.classList.add('gwh-bound');
 })();

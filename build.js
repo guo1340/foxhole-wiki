@@ -427,7 +427,7 @@ function writeRoute(route) {
   const rendered = renderRoute(route);
   const file = outputPath(route);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, directPageLinks(pageHtml(route, rendered)).replace(/[ \t]+$/gm, ''));
+  fs.writeFileSync(file, staticArticle(route, directPageLinks(pageHtml(route, rendered)).replace(/[ \t]+$/gm, '')), 'utf8');
 }
 
 routeList().forEach(writeRoute);
@@ -553,3 +553,29 @@ function addFurtherReading() {
   }
 }
 addFurtherReading();
+
+// Serve the article immediately. Only interactive navigation waits for app.js.
+function staticArticle(route, html) {
+  const key = route.replace(/\/+$/, '');
+  if (!key || key === '/404' || /<meta name="robots" content="noindex/i.test(html)) return html;
+  const collections = {
+    "/guides/best-role-for-beginners": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=foxhole.guides.best-role-for-beginners,foxhole.logistics.scrap-to-frontline,foxhole.logistics.public-stockpiles\">Soldier supplies in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Choose a job, turn a shirt request into truckloads and check where to unload.</p></nav>",
+    "/logistics/scrap-to-frontline": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=foxhole.guides.best-role-for-beginners,foxhole.logistics.scrap-to-frontline,foxhole.logistics.public-stockpiles\">Soldier supplies in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Choose a job, turn a shirt request into truckloads and check where to unload.</p></nav>",
+    "/logistics/public-stockpiles": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=foxhole.guides.best-role-for-beginners,foxhole.logistics.scrap-to-frontline,foxhole.logistics.public-stockpiles\">Soldier supplies in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Choose a job, turn a shirt request into truckloads and check where to unload.</p></nav>"
+  };
+  const pack = collections[key];
+  const styles = `<style id="gwh-static">
+    html[data-gwh-static] .site-loader { display: none !important; }
+    html[data-gwh-static] #main { min-width: 0; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+    html[data-gwh-static]:not(.gwh-bound) :is(.nav-toggle, .search-btn) { display: none; }
+    #main .gwh-collection { display: block; margin: 2rem 0 1rem; padding: 1rem 1.15rem; border-inline-start: .22rem solid currentColor; background: color-mix(in srgb,currentColor 5%,transparent); font: inherit; line-height: 1.55; overflow-wrap: anywhere; }
+    #main .gwh-collection a { display: inline-block; padding: .25rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    #main .gwh-collection a:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    #main .gwh-collection p { margin: .3rem 0 0; color: inherit; }
+  </style>`;
+  return html.replace('<html lang="en">', '<html lang="en" data-gwh-static>')
+    .replace(/<body class="(?:is-loading|pzw-loading|site-loading)">/, '<body>')
+    .replace('</head>', () => styles + '\n</head>')
+    .replace('src="/js/app.js"', 'src="/js/app.js?v=static-20270102"')
+    .replace('</main>', () => (pack || '') + '</main>');
+}
